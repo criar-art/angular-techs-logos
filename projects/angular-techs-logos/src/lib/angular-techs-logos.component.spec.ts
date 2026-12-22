@@ -3,7 +3,7 @@ import { AngularTechsLogosComponent } from './angular-techs-logos.component';
 import { AngularTechsLogosModule } from './angular-techs-logos.module';
 import { techs } from './techs/techs-data';
 import { techCategories } from './techs/meta';
-import { filterTechs } from './techs/filter';
+import { filterTechs, getTech } from './techs/filter';
 import { Tech } from './techs/techs-data';
 import { loadLogo, loadedLogo } from './techs/logo-loader';
 
@@ -61,6 +61,17 @@ describe('AngularTechsLogosComponent', () => {
   it('renders only the techs of list, in the default order, ignoring name', () => {
     set({ name: 'vue', list: ['vue', 'Angular', 'react'] });
     expect(captions()).toEqual(['Vue', 'React', 'Angular']);
+  });
+
+  it('keeps the old names of merged logos working', () => {
+    expect(getTech('HTML5')?.name).toBe('HTML');
+    expect(getTech('turbo')?.name).toBe('Turborepo');
+    expect(filterTechs({ list: ['Linux Tux'] }).map((t) => t.name)).toEqual(['Linux']);
+  });
+
+  it('has no repeated logos', () => {
+    const names = techs.map((t) => t.name.toLowerCase());
+    expect(new Set(names).size).toBe(names.length);
   });
 
   it('hides the techs of hiddenLogos (case insensitive)', () => {
