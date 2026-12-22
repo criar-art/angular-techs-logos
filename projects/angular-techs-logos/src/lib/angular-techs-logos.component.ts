@@ -8,7 +8,8 @@ import {
   ViewContainerRef,
   Type,
   ViewEncapsulation,
-  signal
+  signal,
+  ChangeDetectionStrategy
 } from '@angular/core';
 
 import { techs, Tech } from './techs/techs-data';
@@ -18,6 +19,7 @@ import { techs, Tech } from './techs/techs-data';
     templateUrl: './angular-techs-logos.component.html',
     styleUrls: ['./angular-techs-logos.component.scss'],
     encapsulation: ViewEncapsulation.None,
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class AngularTechsLogosComponent implements OnInit, OnChanges {

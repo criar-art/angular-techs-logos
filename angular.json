@@ -101,20 +101,21 @@
     "angular-techs-logos": {
       "projectType": "library",
       "root": "projects/angular-techs-logos",
-      "sourceRoot": "projects/angular-techs-logos/src",
+      "sourceRoot": "projects/angular-techs-logos",
       "prefix": "lib",
       "architect": {
         "build": {
-          "builder": "@angular/build:ng-packagr",
+          "builder": "@angular/build:library",
           "options": {
-            "project": "projects/angular-techs-logos/ng-package.json"
+            "tsConfig": "projects/angular-techs-logos/tsconfig.lib.json",
+            "outputPath": "dist/angular-techs-logos"
           },
           "configurations": {
             "production": {
               "tsConfig": "projects/angular-techs-logos/tsconfig.lib.prod.json"
             },
             "development": {
-              "tsConfig": "projects/angular-techs-logos/tsconfig.lib.json"
+              "compilationMode": "full"
             }
           },
           "defaultConfiguration": "production"

@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { NucleusAngularApp } from 'nucleus-angular';
 
 import pkg from '../../package.json';
@@ -10,6 +10,7 @@ import { ListTechsComponent } from './list-techs/list-techs.component';
     selector: 'app-root',
     imports: [NucleusAngularApp, ListTechsComponent],
     templateUrl: './app.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './app.component.scss'
 })
 export class AppComponent {

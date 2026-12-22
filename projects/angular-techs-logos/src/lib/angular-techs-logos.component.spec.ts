@@ -1,6 +1,7 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { By } from '@angular/platform-browser';
 import { AngularTechsLogosComponent } from './angular-techs-logos.component';
+import { AngularTechsLogosModule } from './angular-techs-logos.module';
 
 import { AngularComponent } from './techs/angular/angular.component';
 import { VueComponent } from './techs/vue/vue.component';
@@ -20,7 +21,7 @@ describe('AngularTechsLogosComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [AngularTechsLogosComponent],
+      imports: [AngularTechsLogosModule],
     }).compileComponents();
 
     fixture = TestBed.createComponent(AngularTechsLogosComponent);
@@ -54,9 +55,9 @@ describe('AngularTechsLogosComponent', () => {
     expect(techContainers[1].nativeElement.style.width).toBe('100px');
     expect(techContainers[2].nativeElement.style.width).toBe('100px');
     const figcaptions = fixture.debugElement.queryAll(By.css('figcaption'));
-    expect(figcaptions[0].nativeElement.textContent.trim()).toBe('angular');
-    expect(figcaptions[1].nativeElement.textContent.trim()).toBe('react');
-    expect(figcaptions[2].nativeElement.textContent.trim()).toBe('vue');
+    expect(figcaptions[0].nativeElement.textContent.trim()).toBe('Angular');
+    expect(figcaptions[1].nativeElement.textContent.trim()).toBe('Vue');
+    expect(figcaptions[2].nativeElement.textContent.trim()).toBe('React');
   });
 
   it('should apply correct ngClass bindings', () => {

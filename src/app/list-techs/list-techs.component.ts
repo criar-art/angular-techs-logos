@@ -1,4 +1,4 @@
-import { Component, effect, signal, OnInit } from '@angular/core';
+import { Component, effect, signal, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { NucleusBox } from 'nucleus-angular';
 import {
@@ -11,6 +11,7 @@ import {
     selector: 'list-techs',
     imports: [AngularTechsLogosModule, FormsModule, NucleusBox],
     templateUrl: './list-techs.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './list-techs.component.scss'
 })
 export class ListTechsComponent implements OnInit {
