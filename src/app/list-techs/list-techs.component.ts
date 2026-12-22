@@ -27,7 +27,6 @@ const stored = (key: Option) => JSON.parse(localStorage.getItem(key) || 'false')
   imports: [AngularTechsLogosComponent, NucleusBox],
   templateUrl: './list-techs.component.html',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  styleUrl: './list-techs.component.scss',
 })
 export class ListTechsComponent {
   private readonly sanitizer = inject(DomSanitizer);

@@ -2,8 +2,7 @@
   @if (logo(tech); as component) {
     <ng-container *ngComponentOutlet="component" />
   } @else {
-    <!-- same box as the logo while its file downloads, so nothing moves -->
-    <span class="tech-icon-placeholder" aria-hidden="true"></span>
+    <span class="tech-icon-placeholder" [techLoadLogo]="tech" [eager]="!!single() || !lazy()" aria-hidden="true"></span>
   }
 </ng-template>
 
@@ -19,7 +18,7 @@
 <ng-template #itemsTpl>
   @for (tech of items(); track tech.name) {
     @if (link()) {
-      <a class="tech-link" [href]="tech.url" target="_blank" rel="noopener noreferrer">
+      <a class="tech-link" [href]="tech.url" [attr.aria-label]="raw() ? tech.name : null" target="_blank" rel="noopener noreferrer">
         <ng-container *ngTemplateOutlet="raw() ? iconTpl : figureTpl; context: { $implicit: tech }" />
       </a>
     } @else {
