@@ -1,8 +1,11 @@
 {
   "name": "angular-techs-logos-spa",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "author": "lucasferreiralimax (https://github.com/lucasferreiralimax)",
-  "repository": "https://github.com/criar-art/angular-techs-logos",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/criar-art/angular-techs-logos.git"
+  },
   "bugs": {
     "url": "https://github.com/criar-art/angular-techs-logos/issues"
   },
