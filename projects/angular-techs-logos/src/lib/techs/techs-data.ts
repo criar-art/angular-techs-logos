@@ -217,6 +217,126 @@ import { UnrealComponent } from './unreal/unreal.component';
 import { GodotComponent } from './godot/godot.component';
 import { BlenderComponent } from './blender/blender.component';
 import { ArduinoComponent } from './arduino/arduino.component';
+import { NubankComponent } from './nubank/nubank.component';
+import { PicPayComponent } from './picpay/picpay.component';
+import { PixComponent } from './pix/pix.component';
+import { MercadoPagoComponent } from './mercadopago/mercadopago.component';
+import { PagSeguroComponent } from './pagseguro/pagseguro.component';
+import { IFoodComponent } from './ifood/ifood.component';
+import { TOTVSComponent } from './totvs/totvs.component';
+import { VTEXComponent } from './vtex/vtex.component';
+import { VivoComponent } from './vivo/vivo.component';
+import { EBANXComponent } from './ebanx/ebanx.component';
+import { SamsungComponent } from './samsung/samsung.component';
+import { SonyComponent } from './sony/sony.component';
+import { LGComponent } from './lg/lg.component';
+import { DellComponent } from './dell/dell.component';
+import { LenovoComponent } from './lenovo/lenovo.component';
+import { AsusComponent } from './asus/asus.component';
+import { AcerComponent } from './acer/acer.component';
+import { IntelComponent } from './intel/intel.component';
+import { QualcommComponent } from './qualcomm/qualcomm.component';
+import { TeslaComponent } from './tesla/tesla.component';
+import { NASAComponent } from './nasa/nasa.component';
+import { UberComponent } from './uber/uber.component';
+import { AirbnbComponent } from './airbnb/airbnb.component';
+import { BookingComponent } from './booking/booking.component';
+import { VisaComponent } from './visa/visa.component';
+import { MastercardComponent } from './mastercard/mastercard.component';
+import { PayPalComponent } from './paypal/paypal.component';
+import { AmexComponent } from './amex/amex.component';
+import { WiseComponent } from './wise/wise.component';
+import { RevolutComponent } from './revolut/revolut.component';
+import { KlarnaComponent } from './klarna/klarna.component';
+import { AdyenComponent } from './adyen/adyen.component';
+import { CoinbaseComponent } from './coinbase/coinbase.component';
+import { BinanceComponent } from './binance/binance.component';
+import { BitcoinComponent } from './bitcoin/bitcoin.component';
+import { EthereumComponent } from './ethereum/ethereum.component';
+import { SalesforceComponent } from './salesforce/salesforce.component';
+import { SAPComponent } from './sap/sap.component';
+import { AdobeComponent } from './adobe/adobe.component';
+import { ZoomComponent } from './zoom/zoom.component';
+import { WixComponent } from './wix/wix.component';
+import { HubSpotComponent } from './hubspot/hubspot.component';
+import { MailchimpComponent } from './mailchimp/mailchimp.component';
+import { TwilioComponent } from './twilio/twilio.component';
+import { SnapchatComponent } from './snapchat/snapchat.component';
+import { ShopeeComponent } from './shopee/shopee.component';
+import { AliExpressComponent } from './aliexpress/aliexpress.component';
+import { NikeComponent } from './nike/nike.component';
+import { AdidasComponent } from './adidas/adidas.component';
+import { PumaComponent } from './puma/puma.component';
+import { ZaraComponent } from './zara/zara.component';
+import { CocaColaComponent } from './cocacola/cocacola.component';
+import { McDonaldsComponent } from './mcdonalds/mcdonalds.component';
+import { BurgerKingComponent } from './burgerking/burgerking.component';
+import { StarbucksComponent } from './starbucks/starbucks.component';
+import { LangChainComponent } from './langchain/langchain.component';
+import { GrokComponent } from './grok/grok.component';
+import { QwenComponent } from './qwen/qwen.component';
+import { V0Component } from './v0/v0.component';
+import { LovableComponent } from './lovable/lovable.component';
+import { BoltComponent } from './bolt/bolt.component';
+import { ReplitComponent } from './replit/replit.component';
+import { WindsurfComponent } from './windsurf/windsurf.component';
+import { ZedComponent } from './zed/zed.component';
+import { WebStormComponent } from './webstorm/webstorm.component';
+import { VimComponent } from './vim/vim.component';
+import { ObsidianComponent } from './obsidian/obsidian.component';
+import { JupyterComponent } from './jupyter/jupyter.component';
+import { NumPyComponent } from './numpy/numpy.component';
+import { PyTorchComponent } from './pytorch/pytorch.component';
+import { KafkaComponent } from './kafka/kafka.component';
+import { RabbitMQComponent } from './rabbitmq/rabbitmq.component';
+import { ElasticsearchComponent } from './elasticsearch/elasticsearch.component';
+import { PrometheusComponent } from './prometheus/prometheus.component';
+import { DatadogComponent } from './datadog/datadog.component';
+import { HelmComponent } from './helm/helm.component';
+import { ArgoComponent } from './argo/argo.component';
+import { HerokuComponent } from './heroku/heroku.component';
+import { RailwayComponent } from './railway/railway.component';
+import { HomebrewComponent } from './homebrew/homebrew.component';
+import { NixOSComponent } from './nixos/nixos.component';
+import { FreeBSDComponent } from './freebsd/freebsd.component';
+import { CComponent } from './c/c.component';
+import { ScalaComponent } from './scala/scala.component';
+import { HaskellComponent } from './haskell/haskell.component';
+import { ClojureComponent } from './clojure/clojure.component';
+import { JuliaComponent } from './julia/julia.component';
+import { RComponent } from './r/r.component';
+import { PerlComponent } from './perl/perl.component';
+import { RailsComponent } from './rails/rails.component';
+import { DotNetComponent } from './dotnet/dotnet.component';
+import { WebAssemblyComponent } from './webassembly/webassembly.component';
+import { VulkanComponent } from './vulkan/vulkan.component';
+import { RemixComponent } from './remix/remix.component';
+import { GatsbyComponent } from './gatsby/gatsby.component';
+import { PreactComponent } from './preact/preact.component';
+import { JQueryComponent } from './jquery/jquery.component';
+import { LitComponent } from './lit/lit.component';
+import { AlpineJSComponent } from './alpinejs/alpinejs.component';
+import { TanStackComponent } from './tanstack/tanstack.component';
+import { ShadcnComponent } from './shadcnui/shadcnui.component';
+import { MUIComponent } from './mui/mui.component';
+import { EsbuildComponent } from './esbuild/esbuild.component';
+import { BabelComponent } from './babel/babel.component';
+import { HonoComponent } from './hono/hono.component';
+import { FastifyComponent } from './fastify/fastify.component';
+import { TRPCComponent } from './trpc/trpc.component';
+import { DrizzleComponent } from './drizzle/drizzle.component';
+import { SQLiteComponent } from './sqlite/sqlite.component';
+import { Neo4jComponent } from './neo4j/neo4j.component';
+import { CassandraComponent } from './cassandra/cassandra.component';
+import { StrapiComponent } from './strapi/strapi.component';
+import { SanityComponent } from './sanity/sanity.component';
+import { Auth0Component } from './auth0/auth0.component';
+import { ClerkComponent } from './clerk/clerk.component';
+import { N8nComponent } from './n8n/n8n.component';
+import { ZapierComponent } from './zapier/zapier.component';
+import { SwaggerComponent } from './swagger/swagger.component';
+import { InsomniaComponent } from './insomnia/insomnia.component';
+import { MarkdownComponent } from './markdown/markdown.component';
 
 export interface Tech {
   name: string;
@@ -443,4 +563,124 @@ export const techs: Tech[] = [
   { name: 'Godot',        icon: GodotComponent,          url: 'https://godotengine.org' },
   { name: 'Blender',      icon: BlenderComponent,        url: 'https://www.blender.org' },
   { name: 'Arduino',      icon: ArduinoComponent,        url: 'https://www.arduino.cc' },
+  { name: 'Nubank',       icon: NubankComponent,         url: 'https://nubank.com.br' },
+  { name: 'PicPay',       icon: PicPayComponent,         url: 'https://picpay.com' },
+  { name: 'Pix',          icon: PixComponent,            url: 'https://www.bcb.gov.br/estabilidadefinanceira/pix' },
+  { name: 'MercadoPago',  icon: MercadoPagoComponent,    url: 'https://www.mercadopago.com.br' },
+  { name: 'PagSeguro',    icon: PagSeguroComponent,      url: 'https://pagseguro.uol.com.br' },
+  { name: 'iFood',        icon: IFoodComponent,          url: 'https://www.ifood.com.br' },
+  { name: 'TOTVS',        icon: TOTVSComponent,          url: 'https://www.totvs.com' },
+  { name: 'VTEX',         icon: VTEXComponent,           url: 'https://vtex.com' },
+  { name: 'Vivo',         icon: VivoComponent,           url: 'https://www.vivo.com.br' },
+  { name: 'EBANX',        icon: EBANXComponent,          url: 'https://www.ebanx.com' },
+  { name: 'Samsung',      icon: SamsungComponent,        url: 'https://www.samsung.com' },
+  { name: 'Sony',         icon: SonyComponent,           url: 'https://www.sony.com' },
+  { name: 'LG',           icon: LGComponent,             url: 'https://www.lg.com' },
+  { name: 'Dell',         icon: DellComponent,           url: 'https://www.dell.com' },
+  { name: 'Lenovo',       icon: LenovoComponent,         url: 'https://www.lenovo.com' },
+  { name: 'Asus',         icon: AsusComponent,           url: 'https://www.asus.com' },
+  { name: 'Acer',         icon: AcerComponent,           url: 'https://www.acer.com' },
+  { name: 'Intel',        icon: IntelComponent,          url: 'https://www.intel.com' },
+  { name: 'Qualcomm',     icon: QualcommComponent,       url: 'https://www.qualcomm.com' },
+  { name: 'Tesla',        icon: TeslaComponent,          url: 'https://www.tesla.com' },
+  { name: 'NASA',         icon: NASAComponent,           url: 'https://www.nasa.gov' },
+  { name: 'Uber',         icon: UberComponent,           url: 'https://www.uber.com' },
+  { name: 'Airbnb',       icon: AirbnbComponent,         url: 'https://www.airbnb.com' },
+  { name: 'Booking',      icon: BookingComponent,        url: 'https://www.booking.com' },
+  { name: 'Visa',         icon: VisaComponent,           url: 'https://www.visa.com' },
+  { name: 'Mastercard',   icon: MastercardComponent,     url: 'https://www.mastercard.com' },
+  { name: 'PayPal',       icon: PayPalComponent,         url: 'https://www.paypal.com' },
+  { name: 'Amex',         icon: AmexComponent,           url: 'https://www.americanexpress.com' },
+  { name: 'Wise',         icon: WiseComponent,           url: 'https://wise.com' },
+  { name: 'Revolut',      icon: RevolutComponent,        url: 'https://www.revolut.com' },
+  { name: 'Klarna',       icon: KlarnaComponent,         url: 'https://www.klarna.com' },
+  { name: 'Adyen',        icon: AdyenComponent,          url: 'https://www.adyen.com' },
+  { name: 'Coinbase',     icon: CoinbaseComponent,       url: 'https://www.coinbase.com' },
+  { name: 'Binance',      icon: BinanceComponent,        url: 'https://www.binance.com' },
+  { name: 'Bitcoin',      icon: BitcoinComponent,        url: 'https://bitcoin.org' },
+  { name: 'Ethereum',     icon: EthereumComponent,       url: 'https://ethereum.org' },
+  { name: 'Salesforce',   icon: SalesforceComponent,     url: 'https://www.salesforce.com' },
+  { name: 'SAP',          icon: SAPComponent,            url: 'https://www.sap.com' },
+  { name: 'Adobe',        icon: AdobeComponent,          url: 'https://www.adobe.com' },
+  { name: 'Zoom',         icon: ZoomComponent,           url: 'https://zoom.us' },
+  { name: 'Wix',          icon: WixComponent,            url: 'https://www.wix.com' },
+  { name: 'HubSpot',      icon: HubSpotComponent,        url: 'https://www.hubspot.com' },
+  { name: 'Mailchimp',    icon: MailchimpComponent,      url: 'https://mailchimp.com' },
+  { name: 'Twilio',       icon: TwilioComponent,         url: 'https://www.twilio.com' },
+  { name: 'Snapchat',     icon: SnapchatComponent,       url: 'https://www.snapchat.com' },
+  { name: 'Shopee',       icon: ShopeeComponent,         url: 'https://shopee.com.br' },
+  { name: 'AliExpress',   icon: AliExpressComponent,     url: 'https://www.aliexpress.com' },
+  { name: 'Nike',         icon: NikeComponent,           url: 'https://www.nike.com' },
+  { name: 'Adidas',       icon: AdidasComponent,         url: 'https://www.adidas.com' },
+  { name: 'Puma',         icon: PumaComponent,           url: 'https://www.puma.com' },
+  { name: 'Zara',         icon: ZaraComponent,           url: 'https://www.zara.com' },
+  { name: 'CocaCola',     icon: CocaColaComponent,       url: 'https://www.coca-cola.com' },
+  { name: 'McDonalds',    icon: McDonaldsComponent,      url: 'https://www.mcdonalds.com' },
+  { name: 'BurgerKing',   icon: BurgerKingComponent,     url: 'https://www.burgerking.com.br' },
+  { name: 'Starbucks',    icon: StarbucksComponent,      url: 'https://www.starbucks.com' },
+  { name: 'LangChain',    icon: LangChainComponent,      url: 'https://www.langchain.com' },
+  { name: 'Grok',         icon: GrokComponent,           url: 'https://grok.com' },
+  { name: 'Qwen',         icon: QwenComponent,           url: 'https://qwenlm.github.io' },
+  { name: 'V0',           icon: V0Component,             url: 'https://v0.dev' },
+  { name: 'Lovable',      icon: LovableComponent,        url: 'https://lovable.dev' },
+  { name: 'Bolt',         icon: BoltComponent,           url: 'https://bolt.new' },
+  { name: 'Replit',       icon: ReplitComponent,         url: 'https://replit.com' },
+  { name: 'Windsurf',     icon: WindsurfComponent,       url: 'https://windsurf.com' },
+  { name: 'Zed',          icon: ZedComponent,            url: 'https://zed.dev' },
+  { name: 'WebStorm',     icon: WebStormComponent,       url: 'https://www.jetbrains.com/webstorm' },
+  { name: 'Vim',          icon: VimComponent,            url: 'https://www.vim.org' },
+  { name: 'Obsidian',     icon: ObsidianComponent,       url: 'https://obsidian.md' },
+  { name: 'Jupyter',      icon: JupyterComponent,        url: 'https://jupyter.org' },
+  { name: 'NumPy',        icon: NumPyComponent,          url: 'https://numpy.org' },
+  { name: 'PyTorch',      icon: PyTorchComponent,        url: 'https://pytorch.org' },
+  { name: 'Kafka',        icon: KafkaComponent,          url: 'https://kafka.apache.org' },
+  { name: 'RabbitMQ',     icon: RabbitMQComponent,       url: 'https://www.rabbitmq.com' },
+  { name: 'Elasticsearch', icon: ElasticsearchComponent,  url: 'https://www.elastic.co' },
+  { name: 'Prometheus',   icon: PrometheusComponent,     url: 'https://prometheus.io' },
+  { name: 'Datadog',      icon: DatadogComponent,        url: 'https://www.datadoghq.com' },
+  { name: 'Helm',         icon: HelmComponent,           url: 'https://helm.sh' },
+  { name: 'Argo',         icon: ArgoComponent,           url: 'https://argoproj.github.io' },
+  { name: 'Heroku',       icon: HerokuComponent,         url: 'https://www.heroku.com' },
+  { name: 'Railway',      icon: RailwayComponent,        url: 'https://railway.com' },
+  { name: 'Homebrew',     icon: HomebrewComponent,       url: 'https://brew.sh' },
+  { name: 'NixOS',        icon: NixOSComponent,          url: 'https://nixos.org' },
+  { name: 'FreeBSD',      icon: FreeBSDComponent,        url: 'https://www.freebsd.org' },
+  { name: 'C',            icon: CComponent,              url: 'https://www.iso.org/standard/74528.html' },
+  { name: 'Scala',        icon: ScalaComponent,          url: 'https://www.scala-lang.org' },
+  { name: 'Haskell',      icon: HaskellComponent,        url: 'https://www.haskell.org' },
+  { name: 'Clojure',      icon: ClojureComponent,        url: 'https://clojure.org' },
+  { name: 'Julia',        icon: JuliaComponent,          url: 'https://julialang.org' },
+  { name: 'R',            icon: RComponent,              url: 'https://www.r-project.org' },
+  { name: 'Perl',         icon: PerlComponent,           url: 'https://www.perl.org' },
+  { name: 'Rails',        icon: RailsComponent,          url: 'https://rubyonrails.org' },
+  { name: 'DotNet',       icon: DotNetComponent,         url: 'https://dotnet.microsoft.com' },
+  { name: 'WebAssembly',  icon: WebAssemblyComponent,    url: 'https://webassembly.org' },
+  { name: 'Vulkan',       icon: VulkanComponent,         url: 'https://www.vulkan.org' },
+  { name: 'Remix',        icon: RemixComponent,          url: 'https://remix.run' },
+  { name: 'Gatsby',       icon: GatsbyComponent,         url: 'https://www.gatsbyjs.com' },
+  { name: 'Preact',       icon: PreactComponent,         url: 'https://preactjs.com' },
+  { name: 'jQuery',       icon: JQueryComponent,         url: 'https://jquery.com' },
+  { name: 'Lit',          icon: LitComponent,            url: 'https://lit.dev' },
+  { name: 'AlpineJS',     icon: AlpineJSComponent,       url: 'https://alpinejs.dev' },
+  { name: 'TanStack',     icon: TanStackComponent,       url: 'https://tanstack.com' },
+  { name: 'Shadcn',       icon: ShadcnComponent,         url: 'https://ui.shadcn.com' },
+  { name: 'MUI',          icon: MUIComponent,            url: 'https://mui.com' },
+  { name: 'Esbuild',      icon: EsbuildComponent,        url: 'https://esbuild.github.io' },
+  { name: 'Babel',        icon: BabelComponent,          url: 'https://babeljs.io' },
+  { name: 'Hono',         icon: HonoComponent,           url: 'https://hono.dev' },
+  { name: 'Fastify',      icon: FastifyComponent,        url: 'https://fastify.dev' },
+  { name: 'tRPC',         icon: TRPCComponent,           url: 'https://trpc.io' },
+  { name: 'Drizzle',      icon: DrizzleComponent,        url: 'https://orm.drizzle.team' },
+  { name: 'SQLite',       icon: SQLiteComponent,         url: 'https://www.sqlite.org' },
+  { name: 'Neo4j',        icon: Neo4jComponent,          url: 'https://neo4j.com' },
+  { name: 'Cassandra',    icon: CassandraComponent,      url: 'https://cassandra.apache.org' },
+  { name: 'Strapi',       icon: StrapiComponent,         url: 'https://strapi.io' },
+  { name: 'Sanity',       icon: SanityComponent,         url: 'https://www.sanity.io' },
+  { name: 'Auth0',        icon: Auth0Component,          url: 'https://auth0.com' },
+  { name: 'Clerk',        icon: ClerkComponent,          url: 'https://clerk.com' },
+  { name: 'N8n',          icon: N8nComponent,            url: 'https://n8n.io' },
+  { name: 'Zapier',       icon: ZapierComponent,         url: 'https://zapier.com' },
+  { name: 'Swagger',      icon: SwaggerComponent,        url: 'https://swagger.io' },
+  { name: 'Insomnia',     icon: InsomniaComponent,       url: 'https://insomnia.rest' },
+  { name: 'Markdown',     icon: MarkdownComponent,       url: 'https://commonmark.org' },
 ];

@@ -94,8 +94,9 @@ export class AngularTechsLogosComponent implements OnInit, OnChanges {
   }
 
   private hiddenTechs(items: string[]): Tech[] {
+    const hidden = items.map((item) => item.toLowerCase());
     return this.techs.filter(
-      (tech) => !items.includes(tech.name.toLowerCase())
+      (tech) => !hidden.includes(tech.name.toLowerCase())
     );
   }
 

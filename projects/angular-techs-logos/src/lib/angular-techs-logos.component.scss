@@ -27,6 +27,11 @@ figure.tech-container {
     border-color: var(--vtl-background);
     transform: scale(1.1);
   }
+  .tech-icon svg {
+    width: auto;
+    max-width: 84px;
+    height: 50px;
+  }
 }
 
 .tech-icon {

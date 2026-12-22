@@ -220,6 +220,126 @@ import { UnrealComponent } from './techs/unreal/unreal.component';
 import { GodotComponent } from './techs/godot/godot.component';
 import { BlenderComponent } from './techs/blender/blender.component';
 import { ArduinoComponent } from './techs/arduino/arduino.component';
+import { NubankComponent } from './techs/nubank/nubank.component';
+import { PicPayComponent } from './techs/picpay/picpay.component';
+import { PixComponent } from './techs/pix/pix.component';
+import { MercadoPagoComponent } from './techs/mercadopago/mercadopago.component';
+import { PagSeguroComponent } from './techs/pagseguro/pagseguro.component';
+import { IFoodComponent } from './techs/ifood/ifood.component';
+import { TOTVSComponent } from './techs/totvs/totvs.component';
+import { VTEXComponent } from './techs/vtex/vtex.component';
+import { VivoComponent } from './techs/vivo/vivo.component';
+import { EBANXComponent } from './techs/ebanx/ebanx.component';
+import { SamsungComponent } from './techs/samsung/samsung.component';
+import { SonyComponent } from './techs/sony/sony.component';
+import { LGComponent } from './techs/lg/lg.component';
+import { DellComponent } from './techs/dell/dell.component';
+import { LenovoComponent } from './techs/lenovo/lenovo.component';
+import { AsusComponent } from './techs/asus/asus.component';
+import { AcerComponent } from './techs/acer/acer.component';
+import { IntelComponent } from './techs/intel/intel.component';
+import { QualcommComponent } from './techs/qualcomm/qualcomm.component';
+import { TeslaComponent } from './techs/tesla/tesla.component';
+import { NASAComponent } from './techs/nasa/nasa.component';
+import { UberComponent } from './techs/uber/uber.component';
+import { AirbnbComponent } from './techs/airbnb/airbnb.component';
+import { BookingComponent } from './techs/booking/booking.component';
+import { VisaComponent } from './techs/visa/visa.component';
+import { MastercardComponent } from './techs/mastercard/mastercard.component';
+import { PayPalComponent } from './techs/paypal/paypal.component';
+import { AmexComponent } from './techs/amex/amex.component';
+import { WiseComponent } from './techs/wise/wise.component';
+import { RevolutComponent } from './techs/revolut/revolut.component';
+import { KlarnaComponent } from './techs/klarna/klarna.component';
+import { AdyenComponent } from './techs/adyen/adyen.component';
+import { CoinbaseComponent } from './techs/coinbase/coinbase.component';
+import { BinanceComponent } from './techs/binance/binance.component';
+import { BitcoinComponent } from './techs/bitcoin/bitcoin.component';
+import { EthereumComponent } from './techs/ethereum/ethereum.component';
+import { SalesforceComponent } from './techs/salesforce/salesforce.component';
+import { SAPComponent } from './techs/sap/sap.component';
+import { AdobeComponent } from './techs/adobe/adobe.component';
+import { ZoomComponent } from './techs/zoom/zoom.component';
+import { WixComponent } from './techs/wix/wix.component';
+import { HubSpotComponent } from './techs/hubspot/hubspot.component';
+import { MailchimpComponent } from './techs/mailchimp/mailchimp.component';
+import { TwilioComponent } from './techs/twilio/twilio.component';
+import { SnapchatComponent } from './techs/snapchat/snapchat.component';
+import { ShopeeComponent } from './techs/shopee/shopee.component';
+import { AliExpressComponent } from './techs/aliexpress/aliexpress.component';
+import { NikeComponent } from './techs/nike/nike.component';
+import { AdidasComponent } from './techs/adidas/adidas.component';
+import { PumaComponent } from './techs/puma/puma.component';
+import { ZaraComponent } from './techs/zara/zara.component';
+import { CocaColaComponent } from './techs/cocacola/cocacola.component';
+import { McDonaldsComponent } from './techs/mcdonalds/mcdonalds.component';
+import { BurgerKingComponent } from './techs/burgerking/burgerking.component';
+import { StarbucksComponent } from './techs/starbucks/starbucks.component';
+import { LangChainComponent } from './techs/langchain/langchain.component';
+import { GrokComponent } from './techs/grok/grok.component';
+import { QwenComponent } from './techs/qwen/qwen.component';
+import { V0Component } from './techs/v0/v0.component';
+import { LovableComponent } from './techs/lovable/lovable.component';
+import { BoltComponent } from './techs/bolt/bolt.component';
+import { ReplitComponent } from './techs/replit/replit.component';
+import { WindsurfComponent } from './techs/windsurf/windsurf.component';
+import { ZedComponent } from './techs/zed/zed.component';
+import { WebStormComponent } from './techs/webstorm/webstorm.component';
+import { VimComponent } from './techs/vim/vim.component';
+import { ObsidianComponent } from './techs/obsidian/obsidian.component';
+import { JupyterComponent } from './techs/jupyter/jupyter.component';
+import { NumPyComponent } from './techs/numpy/numpy.component';
+import { PyTorchComponent } from './techs/pytorch/pytorch.component';
+import { KafkaComponent } from './techs/kafka/kafka.component';
+import { RabbitMQComponent } from './techs/rabbitmq/rabbitmq.component';
+import { ElasticsearchComponent } from './techs/elasticsearch/elasticsearch.component';
+import { PrometheusComponent } from './techs/prometheus/prometheus.component';
+import { DatadogComponent } from './techs/datadog/datadog.component';
+import { HelmComponent } from './techs/helm/helm.component';
+import { ArgoComponent } from './techs/argo/argo.component';
+import { HerokuComponent } from './techs/heroku/heroku.component';
+import { RailwayComponent } from './techs/railway/railway.component';
+import { HomebrewComponent } from './techs/homebrew/homebrew.component';
+import { NixOSComponent } from './techs/nixos/nixos.component';
+import { FreeBSDComponent } from './techs/freebsd/freebsd.component';
+import { CComponent } from './techs/c/c.component';
+import { ScalaComponent } from './techs/scala/scala.component';
+import { HaskellComponent } from './techs/haskell/haskell.component';
+import { ClojureComponent } from './techs/clojure/clojure.component';
+import { JuliaComponent } from './techs/julia/julia.component';
+import { RComponent } from './techs/r/r.component';
+import { PerlComponent } from './techs/perl/perl.component';
+import { RailsComponent } from './techs/rails/rails.component';
+import { DotNetComponent } from './techs/dotnet/dotnet.component';
+import { WebAssemblyComponent } from './techs/webassembly/webassembly.component';
+import { VulkanComponent } from './techs/vulkan/vulkan.component';
+import { RemixComponent } from './techs/remix/remix.component';
+import { GatsbyComponent } from './techs/gatsby/gatsby.component';
+import { PreactComponent } from './techs/preact/preact.component';
+import { JQueryComponent } from './techs/jquery/jquery.component';
+import { LitComponent } from './techs/lit/lit.component';
+import { AlpineJSComponent } from './techs/alpinejs/alpinejs.component';
+import { TanStackComponent } from './techs/tanstack/tanstack.component';
+import { ShadcnComponent } from './techs/shadcnui/shadcnui.component';
+import { MUIComponent } from './techs/mui/mui.component';
+import { EsbuildComponent } from './techs/esbuild/esbuild.component';
+import { BabelComponent } from './techs/babel/babel.component';
+import { HonoComponent } from './techs/hono/hono.component';
+import { FastifyComponent } from './techs/fastify/fastify.component';
+import { TRPCComponent } from './techs/trpc/trpc.component';
+import { DrizzleComponent } from './techs/drizzle/drizzle.component';
+import { SQLiteComponent } from './techs/sqlite/sqlite.component';
+import { Neo4jComponent } from './techs/neo4j/neo4j.component';
+import { CassandraComponent } from './techs/cassandra/cassandra.component';
+import { StrapiComponent } from './techs/strapi/strapi.component';
+import { SanityComponent } from './techs/sanity/sanity.component';
+import { Auth0Component } from './techs/auth0/auth0.component';
+import { ClerkComponent } from './techs/clerk/clerk.component';
+import { N8nComponent } from './techs/n8n/n8n.component';
+import { ZapierComponent } from './techs/zapier/zapier.component';
+import { SwaggerComponent } from './techs/swagger/swagger.component';
+import { InsomniaComponent } from './techs/insomnia/insomnia.component';
+import { MarkdownComponent } from './techs/markdown/markdown.component';
 
 @NgModule({
   imports: [CommonModule],
@@ -444,6 +564,126 @@ import { ArduinoComponent } from './techs/arduino/arduino.component';
     GodotComponent,
     BlenderComponent,
     ArduinoComponent,
+    NubankComponent,
+    PicPayComponent,
+    PixComponent,
+    MercadoPagoComponent,
+    PagSeguroComponent,
+    IFoodComponent,
+    TOTVSComponent,
+    VTEXComponent,
+    VivoComponent,
+    EBANXComponent,
+    SamsungComponent,
+    SonyComponent,
+    LGComponent,
+    DellComponent,
+    LenovoComponent,
+    AsusComponent,
+    AcerComponent,
+    IntelComponent,
+    QualcommComponent,
+    TeslaComponent,
+    NASAComponent,
+    UberComponent,
+    AirbnbComponent,
+    BookingComponent,
+    VisaComponent,
+    MastercardComponent,
+    PayPalComponent,
+    AmexComponent,
+    WiseComponent,
+    RevolutComponent,
+    KlarnaComponent,
+    AdyenComponent,
+    CoinbaseComponent,
+    BinanceComponent,
+    BitcoinComponent,
+    EthereumComponent,
+    SalesforceComponent,
+    SAPComponent,
+    AdobeComponent,
+    ZoomComponent,
+    WixComponent,
+    HubSpotComponent,
+    MailchimpComponent,
+    TwilioComponent,
+    SnapchatComponent,
+    ShopeeComponent,
+    AliExpressComponent,
+    NikeComponent,
+    AdidasComponent,
+    PumaComponent,
+    ZaraComponent,
+    CocaColaComponent,
+    McDonaldsComponent,
+    BurgerKingComponent,
+    StarbucksComponent,
+    LangChainComponent,
+    GrokComponent,
+    QwenComponent,
+    V0Component,
+    LovableComponent,
+    BoltComponent,
+    ReplitComponent,
+    WindsurfComponent,
+    ZedComponent,
+    WebStormComponent,
+    VimComponent,
+    ObsidianComponent,
+    JupyterComponent,
+    NumPyComponent,
+    PyTorchComponent,
+    KafkaComponent,
+    RabbitMQComponent,
+    ElasticsearchComponent,
+    PrometheusComponent,
+    DatadogComponent,
+    HelmComponent,
+    ArgoComponent,
+    HerokuComponent,
+    RailwayComponent,
+    HomebrewComponent,
+    NixOSComponent,
+    FreeBSDComponent,
+    CComponent,
+    ScalaComponent,
+    HaskellComponent,
+    ClojureComponent,
+    JuliaComponent,
+    RComponent,
+    PerlComponent,
+    RailsComponent,
+    DotNetComponent,
+    WebAssemblyComponent,
+    VulkanComponent,
+    RemixComponent,
+    GatsbyComponent,
+    PreactComponent,
+    JQueryComponent,
+    LitComponent,
+    AlpineJSComponent,
+    TanStackComponent,
+    ShadcnComponent,
+    MUIComponent,
+    EsbuildComponent,
+    BabelComponent,
+    HonoComponent,
+    FastifyComponent,
+    TRPCComponent,
+    DrizzleComponent,
+    SQLiteComponent,
+    Neo4jComponent,
+    CassandraComponent,
+    StrapiComponent,
+    SanityComponent,
+    Auth0Component,
+    ClerkComponent,
+    N8nComponent,
+    ZapierComponent,
+    SwaggerComponent,
+    InsomniaComponent,
+    MarkdownComponent,
   ]
 })
 export class AngularTechsLogosModule {}
