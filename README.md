@@ -146,9 +146,9 @@ Dark mode follows `prefers-color-scheme` or a `darkmode` class on `body`.
 
 With your own theme, set the variables in its dark mode, for example `[data-theme='dark'] { --vtl-background-svg: #fff; --vtl-background-svg-invert: #000; --vtl-svg-dark: #fff; }`. `--vtl-svg-dark` is only applied by the `darkmode` class (not by `prefers-color-scheme`), so a light site never gets white logos.
 
-## Available logos (1556)
+## Available logos (1553)
 
-Use the name in `name`, `list` or `hiddenLogos` (case insensitive). The live demo supports filtering by name and category.
+Use the name in `name`, `list` or `hiddenLogos` (case insensitive). The old names `html5`, `turbo` and `linux tux` still work and show `html`, `turborepo` and `linux`. The live demo supports filtering by name and category.
 
 <details>
 <summary>Full alphabetical list</summary>
@@ -247,7 +247,7 @@ Use the name in `name`, `list` or `hiddenLogos` (case insensitive). The live dem
 
 `hbomax`, `hcaptcha`, `headless ui`, `heap`, `helm`, `help scout`, `herdr`, `hermes`, `hermes agent`, `heroku`, `heroku redis`, `hexo`, `hhvm`, `hibernate`
 
-`higgsfield`, `highcharts`, `hipercard`, `homebrew`, `hono`, `hookstate`, `hootsuite`, `hosted graphite`, `hostgator`, `hotjar`, `hound`, `hp`, `html`, `html5`
+`higgsfield`, `highcharts`, `hipercard`, `homebrew`, `hono`, `hookstate`, `hootsuite`, `hosted graphite`, `hostgator`, `hotjar`, `hound`, `hp`, `html`
 
 `html5 boilerplate`, `htmx`, `httpie`, `hubspot`, `huggingface`, `huggy`, `hugo`, `hume`, `humongous`, `hyper`, `hyperapp`, `ibm`, `ieee`, `ietf`
 
@@ -267,7 +267,7 @@ Use the name in `name`, `list` or `hiddenLogos` (case insensitive). The live dem
 
 `launchrock`, `leaflet`, `leankit`, `lenovo`, `lerna`, `less`, `let's cloud`, `let's encrypt`, `leveldb`, `lexical`, `lg`, `lift`, `lighthouse`, `lightstep`
 
-`lighttpd`, `linear`, `linkedin`, `linkerd`, `linode`, `linux`, `linux tux`, `lit`, `litmus`, `livekit`, `llamaindex`, `loader`, `lodash`, `logentries`
+`lighttpd`, `linear`, `linkedin`, `linkerd`, `linode`, `linux`, `lit`, `litmus`, `livekit`, `llamaindex`, `loader`, `lodash`, `logentries`
 
 `logstash`, `lookback`, `looker`, `loom`, `loopback`, `losant`, `lovable`, `lua`, `lucene`, `luma`, `lumen`, `macos`, `madge`, `maestro`
 
@@ -351,7 +351,7 @@ Use the name in `name`, `list` or `hiddenLogos` (case insensitive). The live dem
 
 `todomvc`, `together ai`, `tomcat`, `toml`, `tor`, `totvs`, `traackr`, `trac`, `traefik proxy`, `travis ci`, `treasure data`, `treehouse`, `trello`, `trpc`
 
-`truffle`, `ts-node`, `tsmc`, `tsuru`, `tumblr`, `tunein`, `tuple`, `turbo`, `turbopack`, `turbopuffer`, `turborepo`, `turret`, `twilio`, `twitch`
+`truffle`, `ts-node`, `tsmc`, `tsuru`, `tumblr`, `tunein`, `tuple`, `turbopack`, `turbopuffer`, `turborepo`, `turret`, `twilio`, `twitch`
 
 `twitter`, `typeform`, `typeorm`, `typesafe ai`, `typescript`, `typesense`, `typo3`, `uber`, `ubuntu`, `udacity`, `udemy`, `uikit`, `umu`, `unbounce`
 

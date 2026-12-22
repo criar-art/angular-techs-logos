@@ -15,11 +15,15 @@ export interface TechFilter {
   search?: string;
 }
 
-const lower = (items: string[]) => items.map((item) => item.toLowerCase());
+/** Old names of logos that were merged into another one. */
+const aliases: Record<string, string> = { html5: 'html', turbo: 'turborepo', 'linux tux': 'linux' };
+const canonical = (name: string) => aliases[name.toLowerCase()] ?? name.toLowerCase();
+
+const lower = (items: string[]) => items.map(canonical);
 
 /** Find a tech by name (case insensitive). */
 export function getTech(name: string): Tech | undefined {
-  const wanted = name.toLowerCase();
+  const wanted = canonical(name);
   return techs.find((tech) => tech.name.toLowerCase() === wanted);
 }
 
