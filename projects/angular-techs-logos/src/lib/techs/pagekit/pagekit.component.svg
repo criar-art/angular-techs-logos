@@ -1,1 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="0.8em" height="1em" viewBox="0 0 256 320" role="img" aria-label="pagekit logo"><path fill="#212121" d="M0 0v320h128v-48H48V45.333h160V224h-80v48h128V0z" /></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="0.8em" height="1em" viewBox="0 0 256 320" role="img" aria-label="pagekit logo" fill="var(--vtl-background-svg, #000)"><path fill="var(--vtl-background-svg, #212121)" d="M0 0v320h128v-48H48V45.333h160V224h-80v48h128V0z" /></svg>

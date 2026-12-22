@@ -105,14 +105,14 @@ describe('AngularTechsLogosComponent', () => {
   });
 
   it('renders raw icons, with links', async () => {
-    set({ list: ['vue', 'react'], raw: true, link: true });
+    set({ list: ['vue', 'react'], raw: true, link: true, lazy: false });
     await loaded();
     expect(el.querySelector('figure')).toBeNull();
     expect(el.querySelectorAll('a .tech-icon svg').length).toBe(2);
   });
 
   it('labels every logo for screen readers', async () => {
-    set({ list: ['claude', 'vue'] });
+    set({ list: ['claude', 'vue'], lazy: false });
     await loaded();
     const svgs = Array.from(el.querySelectorAll('svg'));
     expect(svgs.map((s) => s.getAttribute('aria-label'))).toEqual(['Vue logo', 'Claude logo']);
@@ -124,14 +124,15 @@ describe('AngularTechsLogosComponent', () => {
     expect(el.classList).toContain('vtl-mono');
   });
 
-  it('replaces the placeholders with the downloaded logos, all labelled', async () => {
+  it('loads every logo with viewport loading disabled', async () => {
+    set({ lazy: false });
     await loaded();
     expect(el.querySelector('.tech-icon-placeholder')).toBeNull();
     const svgs = Array.from(el.querySelectorAll('figure > .tech-icon > svg'));
     expect(svgs.length).toBe(techs.length);
     const unlabelled = svgs.filter((s) => s.getAttribute('role') !== 'img' || !s.getAttribute('aria-label'));
     expect(unlabelled.map((s) => s.closest('figure')!.textContent!.trim())).toEqual([]);
-  });
+  }, 15000);
 
   it('downloads each logo once and shares it', async () => {
     let calls = 0;

@@ -2,24 +2,21 @@ import {
   ChangeDetectionStrategy,
   Component,
   ViewEncapsulation,
-  PendingTasks,
   booleanAttribute,
   computed,
-  effect,
-  inject,
   input,
-  untracked,
 } from '@angular/core';
 import { NgComponentOutlet, NgTemplateOutlet } from '@angular/common';
 
 import { Tech } from './techs/techs-data';
 import { TechCategory } from './techs/meta';
 import { TechNameInput, filterTechs, getTech } from './techs/filter';
-import { loadLogo, loadedLogo } from './techs/logo-loader';
+import { loadedLogo } from './techs/logo-loader';
+import { LogoPlaceholderDirective } from './techs/logo-placeholder.directive';
 
 @Component({
   selector: 'angular-techs-logos',
-  imports: [NgComponentOutlet, NgTemplateOutlet],
+  imports: [NgComponentOutlet, NgTemplateOutlet, LogoPlaceholderDirective],
   templateUrl: './angular-techs-logos.component.html',
   styleUrls: ['./angular-techs-logos.component.scss'],
   encapsulation: ViewEncapsulation.None,
@@ -45,6 +42,8 @@ export class AngularTechsLogosComponent {
   readonly hiddenLabel = input(false, { transform: booleanAttribute });
   /** Render only the SVG icon(s), without wrapper/caption */
   readonly raw = input(false, { transform: booleanAttribute });
+  /** Defer logos in collections until they approach the viewport. */
+  readonly lazy = input(true, { transform: booleanAttribute });
   /** Link each logo to the tech's website (opens in a new tab) */
   readonly link = input(false, { transform: booleanAttribute });
   /** Show the logos in grayscale, in color on hover */
@@ -71,17 +70,6 @@ export class AngularTechsLogosComponent {
 
   /** The logo component, or undefined while its file downloads */
   readonly logo = loadedLogo;
-
-  constructor() {
-    // Download only the logos being shown. PendingTasks keeps SSR waiting, so
-    // the server HTML already contains the SVGs.
-    const pendingTasks = inject(PendingTasks);
-    effect(() => {
-      for (const tech of this.items()) {
-        if (!untracked(() => loadedLogo(tech))) pendingTasks.run(() => loadLogo(tech));
-      }
-    });
-  }
 
   figureClass(tech: Tech): string[] {
     return [tech.name.toLowerCase(), (this.single() && this.className()) || ''];

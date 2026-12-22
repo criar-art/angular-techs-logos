@@ -1,121 +1,241 @@
-// Demo controls: search, feature toggles, categories and results.
-// Shared by the React, Vue and Angular demos. Colors use --vtl-background-svg (the logos'
-// foreground color: black in light mode, white in dark mode); --vtl-text is avoided because
-// the nucleus packages define it with another meaning.
-.demo-controls {
-  display: flex;
-  flex-direction: column;
-  gap: .75rem;
-  margin-bottom: 1rem;
-  color: var(--vtl-background-svg);
-}
-
-.search-field {
-  position: relative;
-  display: block;
-  width: 100%;
-  svg {
-    position: absolute;
-    left: 1rem;
-    top: 50%;
-    width: 18px;
-    height: 18px;
-    transform: translateY(-50%);
-    opacity: .6;
-    pointer-events: none;
+.demo-catalog {
+  .demo-controls {
+    display: flex;
+    flex-direction: column;
+    gap: .75rem;
+    margin-bottom: 1rem;
+    color: var(--vtl-background-svg);
   }
-  input {
-    box-sizing: border-box;
+
+  .search-field {
+    position: relative;
+    display: block;
     width: 100%;
+    svg {
+      position: absolute;
+      left: 1rem;
+      top: 50%;
+      width: 18px;
+      height: 18px;
+      transform: translateY(-50%);
+      opacity: .6;
+      pointer-events: none;
+    }
+    input {
+      box-sizing: border-box;
+      width: 100%;
+      margin: 0;
+      padding: .9rem 1rem .9rem 2.75rem;
+      border-radius: 12px;
+      border: 1px solid transparent;
+      box-shadow: 0 0 0 1px #8884;
+      background: var(--vtl-background);
+      color: var(--vtl-background-svg);
+      font: inherit;
+      font-size: 1rem;
+      &::placeholder {
+        color: var(--vtl-background-svg);
+        opacity: .5;
+      }
+      &:focus {
+        outline: none;
+        box-shadow: 0 0 0 2px var(--vtl-background-svg);
+      }
+    }
+  }
+
+  .categories {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+  }
+
+  .demo-controls .categories button {
+    display: inline-flex;
+    align-items: center;
+    gap: .4rem;
+    // reset button styles that the nucleus packages apply globally
     margin: 0;
-    padding: .9rem 1rem .9rem 2.75rem;
-    border-radius: 12px;
+    width: auto;
+    min-width: 0;
+    height: auto;
+    text-transform: none;
+    letter-spacing: normal;
+    padding: .45rem .9rem;
+    border-radius: 100px;
     border: 1px solid transparent;
     box-shadow: 0 0 0 1px #8884;
-    background: var(--vtl-background);
+    background: transparent;
     color: var(--vtl-background-svg);
     font: inherit;
-    font-size: 1rem;
-    &::placeholder {
-      color: var(--vtl-background-svg);
-      opacity: .5;
+    font-size: .85rem;
+    line-height: 1.2;
+    cursor: pointer;
+    transition: .2s background, .2s color, .2s opacity;
+    svg {
+      width: 16px;
+      height: 16px;
+      margin: 0;
+      flex: none;
     }
-    &:focus {
-      outline: none;
-      box-shadow: 0 0 0 2px var(--vtl-background-svg);
-    }
-  }
-}
-
-.toggles,
-.categories {
-  display: flex;
-  flex-wrap: wrap;
-  gap: .5rem;
-}
-
-.demo-controls .toggles button,
-.demo-controls .categories button {
-  display: inline-flex;
-  align-items: center;
-  gap: .4rem;
-  // reset button styles that the nucleus packages apply globally
-  margin: 0;
-  width: auto;
-  min-width: 0;
-  height: auto;
-  text-transform: none;
-  letter-spacing: normal;
-  padding: .45rem .9rem;
-  border-radius: 100px;
-  border: 1px solid transparent;
-  box-shadow: 0 0 0 1px #8884;
-  background: transparent;
-  color: var(--vtl-background-svg);
-  font: inherit;
-  font-size: .85rem;
-  line-height: 1.2;
-  cursor: pointer;
-  transition: .2s background, .2s color, .2s opacity;
-  svg {
-    width: 16px;
-    height: 16px;
-    margin: 0;
-    flex: none;
-  }
-  span {
-    opacity: .6;
-  }
-  &:hover {
-    background: var(--vtl-background);
-  }
-  &:focus-visible {
-    outline: 2px solid var(--vtl-background-svg);
-    outline-offset: 2px;
-  }
-  &[aria-pressed='true'] {
-    background: var(--vtl-background-svg);
-    color: var(--vtl-background-svg-invert);
     span {
-      opacity: .8;
+      opacity: .6;
+    }
+    &:hover {
+      background: var(--vtl-background);
+    }
+    &:focus-visible {
+      outline: 2px solid var(--vtl-background-svg);
+      outline-offset: 2px;
+    }
+    &[aria-pressed='true'] {
+      background: var(--vtl-background-svg);
+      color: var(--vtl-background-svg-invert);
+      span {
+        opacity: .8;
+      }
+    }
+    &:disabled {
+      opacity: .4;
+      cursor: not-allowed;
     }
   }
-  &:disabled {
-    opacity: .4;
-    cursor: not-allowed;
+
+  .results {
+    margin: 0;
+    font-size: .9rem;
+    opacity: .8;
   }
-}
 
-.results {
-  margin: 0;
-  font-size: .9rem;
-  opacity: .8;
-}
+  .not-found {
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: center;
+    align-items: center;
+    color: var(--vtl-background-svg);
+  }
 
-.not-found {
-  display: flex;
-  flex-direction: column-reverse;
-  justify-content: center;
-  align-items: center;
-  color: var(--vtl-background-svg);
+  .demo-results {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: .3rem 1rem;
+  }
+
+  .demo-load-status {
+    visibility: hidden;
+    color: var(--nucleus-muted, var(--vtl-background-svg));
+    font-size: .8rem;
+  }
+
+  &:has(.tech-icon-loading) .demo-load-status {
+    visibility: visible;
+  }
+
+  /* Leave room for the compact Nucleus header above the gallery options. */
+  .demo-logo-toolbar {
+    position: sticky;
+    z-index: 4;
+    inset-block-start: 5.5rem;
+    display: grid;
+    grid-template-columns: repeat(4, auto);
+    gap: .3rem;
+    inline-size: fit-content;
+    max-inline-size: 100%;
+    padding: .35rem;
+    margin: 0 auto .85rem;
+    border: 1px solid var(--nucleus-line, #8885);
+    border-radius: .85rem;
+    background: var(--nucleus-surface, #fff);
+    color: var(--nucleus-text, var(--vtl-background-svg));
+    box-shadow: 0 6px 18px rgb(0 0 0 / 14%);
+  }
+
+  .demo-logo-toolbar button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .4rem;
+    min-inline-size: 0;
+    min-block-size: 2.65rem;
+    margin: 0;
+    padding: .4rem .7rem;
+    border: 1px solid transparent;
+    border-radius: .55rem;
+    background: transparent;
+    color: inherit;
+    font: 600 .85rem/1.2 system-ui, sans-serif;
+    cursor: pointer;
+
+    svg {
+      flex: none;
+      inline-size: 1.05rem;
+      block-size: 1.05rem;
+    }
+
+    &:hover:not(:disabled) {
+      background: var(--nucleus-code, var(--vtl-background));
+    }
+
+    &[aria-pressed='true'] {
+      border-color: var(--nucleus-accent, currentColor);
+      background: var(--nucleus-button, var(--vtl-background));
+      color: var(--nucleus-accent, currentColor);
+    }
+
+    &:focus-visible {
+      outline: 2px solid var(--nucleus-accent, currentColor);
+      outline-offset: 1px;
+    }
+
+    &:disabled {
+      opacity: .45;
+      cursor: not-allowed;
+    }
+  }
+
+  .demo-logo-grid.is-raw {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(3.5rem, 1fr));
+    justify-items: center;
+    gap: .45rem;
+
+    angular-techs-logos {
+      display: contents;
+    }
+
+    .tech-link {
+      display: grid;
+      place-items: center;
+    }
+
+    .tech-icon-placeholder,
+    .tech-icon:not(svg),
+    svg[role='img'] {
+      inline-size: 3.5rem;
+      block-size: 3.25rem;
+    }
+  }
+
+  @media (max-width: 46rem) {
+    .demo-logo-toolbar {
+      inset-block-start: 5rem;
+    }
+  }
+
+  @media (max-width: 29rem) {
+    .demo-logo-toolbar {
+      inline-size: 100%;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .demo-logo-toolbar button {
+      flex-direction: column;
+      min-block-size: 2.9rem;
+      padding: .3rem .15rem;
+      font-size: .7rem;
+    }
+  }
+
 }

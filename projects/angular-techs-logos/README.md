@@ -75,6 +75,7 @@ imports: [AngularTechsLogosModule]
 | `mono` | `boolean` | `false` | Grayscale logos, in color on hover |
 | `size` | `string` | `"120px"` | Size of each logo circle |
 | `hiddenLabel` | `boolean` | `false` | Show the label only as a tooltip |
+| `lazy` | `boolean` | `true` | Load logos in collections as they approach the viewport |
 | `class` | `string` | – | Extra CSS class |
 | `raw` | `boolean` | `false` | Render only the SVG, without figure and label |
 
@@ -104,19 +105,19 @@ Every logo has one category. Use `category` with one id or a list of ids:
 
 ## Bundle size
 
-Only the logos you show are downloaded. Each logo is a separate file (usually 1–5 kB), fetched the first time it appears and reused after that:
+Each logo is a separate file. A single logo selected by name starts loading immediately. In a collection, logos start loading shortly before they enter the viewport. The component caches each loaded logo.
 
 ```html
 <!-- downloads only the Claude logo -->
 <angular-techs-logos name="claude" />
 
-<!-- downloads only the 11 Brazilian logos -->
+<!-- Brazilian logos are loaded as they approach the viewport -->
 <angular-techs-logos category="brazil" />
 ```
 
-Your main bundle gets only the component and the list of names, URLs and categories, never the SVGs. While a logo downloads, an empty box of the same size keeps the layout from moving.
+Your main bundle gets only the component and the list of names, URLs and categories, never the SVGs. A placeholder reserves the icon’s space and shows a spinner while the file is downloading.
 
-Server rendering waits for the logos (they are registered as pending tasks), so the server HTML already contains the SVGs.
+Use `[lazy]="false"` to start all matching downloads immediately. Server rendering waits for eager logos as pending tasks. Deferred logos use placeholders until the browser renders them near the viewport.
 
 ## Helpers and types
 

@@ -22,8 +22,8 @@ describe('AppComponent', () => {
     expect(component).toBeTruthy();
   });
 
-  it('should render main with class main', () => {
-    const mainElement = fixture.debugElement.query(By.css('main.main'));
-    expect(mainElement).toBeTruthy();
+  it('renders the catalog inside the main landmark', () => {
+    const catalog = fixture.debugElement.query(By.css('main list-techs'));
+    expect(catalog).toBeTruthy();
   });
 });
