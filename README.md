@@ -106,16 +106,31 @@ Every logo has one category. Use `category` with one id or a list of ids:
 
 Each logo is also exported on its own, so your bundle only includes the logos you import (usually 1–5 kB each, instead of the whole set):
 
+**Which one to use?** Both show the same logo, but they serve different cases:
+
+| | `<angular-techs-logos name="claude" />` | `<logo-claude />` |
+| --- | --- | --- |
+| What goes into your bundle | the whole set (~1 MB) | only the logos you import |
+| Circle, label, `link`, `mono`, `size` | yes | no, just the SVG (size it with `font-size` or CSS) |
+| Name chosen at runtime (`[name]="tech"`) | yes | no |
+
+Use the component for lists, galleries and dynamic names; use individual logos when you only need a few fixed icons.
+
 ```ts
-import { ClaudeLogo } from 'angular-techs-logos';
+import { ClaudeLogo, AngularLogo } from 'angular-techs-logos';
 
 @Component({
-  imports: [ClaudeLogo],
-  template: `<i class="tech-icon logo-claude" style="font-size: 48px"></i>`,
+  imports: [ClaudeLogo, AngularLogo],
+  template: `
+    <logo-claude />
+    <logo-angular style="font-size: 48px" />
+  `,
 })
 ```
 
-Standalone logos are `1em` tall (set `font-size`, or `width`/`height`) and, when the theme variables below are not set, their monochrome parts follow the text color (`currentColor`). The name is the tech name in PascalCase plus `Logo`: `ClaudeLogo`, `NextJsLogo`, `CSharpLogo`, `CPlusPlusLogo`.
+Each logo is a standalone component whose tag is `logo-` plus the tech name in lowercase without symbols (`<logo-claude>`, `<logo-nextjs>`, `<logo-googlecloud>`). The exceptions are `<logo-csharp>` (C#) and `<logo-cpp>` (C++).
+
+Standalone logos are `1em` tall (set `font-size`, or `width`/`height`) and, when the theme variables below are not set, their monochrome parts follow the text color (`currentColor`). The class name is the tech name in PascalCase plus `Logo`: `ClaudeLogo`, `NextJsLogo`, `CSharpLogo`, `CPlusPlusLogo`.
 
 ## Helpers and types
 

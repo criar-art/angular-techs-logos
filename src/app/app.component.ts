@@ -87,10 +87,11 @@ export class AppComponent {
           name: 'Individual logos',
           language: 'tsx',
           content: `// Standalone logos: only the imported ones end up in your bundle
-import { ClaudeLogo } from 'angular-techs-logos';
+import { ClaudeLogo, AngularLogo } from 'angular-techs-logos';
 
-// imports: [ClaudeLogo]
-<i class="tech-icon logo-claude" style="font-size: 48px"></i>`,
+// imports: [ClaudeLogo, AngularLogo]
+<logo-claude />
+<logo-angular style="font-size: 48px" />`,
         },
         {
           name: 'Helpers',

@@ -1,9 +1,17 @@
+import { Component } from '@angular/core';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { AngularTechsLogosComponent } from './angular-techs-logos.component';
 import { AngularTechsLogosModule } from './angular-techs-logos.module';
 import { techs } from './techs/techs-data';
 import { techCategories } from './techs/meta';
 import { filterTechs } from './techs/filter';
+import { ClaudeLogo, HBOMaxLogo } from './techs/icons';
+
+@Component({
+  imports: [ClaudeLogo, HBOMaxLogo],
+  template: `<logo-claude style="font-size: 48px" /><logo-hbomax />`,
+})
+class StandaloneLogosHost {}
 
 describe('AngularTechsLogosComponent', () => {
   let fixture: ComponentFixture<AngularTechsLogosComponent>;
@@ -113,5 +121,14 @@ describe('AngularTechsLogosComponent', () => {
   it('adds the mono class to the host', () => {
     set({ mono: true });
     expect(el.classList).toContain('vtl-mono');
+  });
+
+  it('renders individual logos by their own tag', () => {
+    const host = TestBed.createComponent(StandaloneLogosHost);
+    host.detectChanges();
+    const claude = host.nativeElement.querySelector('logo-claude svg') as SVGElement;
+    expect(claude.getAttribute('aria-label')).toBe('Claude logo');
+    expect(claude.getBoundingClientRect().height).toBeCloseTo(48, 0);
+    expect(host.nativeElement.querySelector('logo-hbomax svg')).toBeTruthy();
   });
 });
