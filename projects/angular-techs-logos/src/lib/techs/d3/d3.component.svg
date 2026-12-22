@@ -18,7 +18,7 @@
       <stop offset="100%" stop-color="#F9A03C" />
     </linearGradient>
     <linearGradient id="d3_e" x1="15.844%" x2="120.126%" y1="3.858%" y2="72.38%">
-      <stop offset="0%" stop-color="#B84E51" />
+      <stop offset="0%" stop-color="color-mix(in oklab, #B84E51, var(--vtl-svg-dark, #B84E51) 28%)" />
       <stop offset="100%" stop-color="#F68E48" />
     </linearGradient>
     <linearGradient id="d3_f" x1="46.984%" x2="51.881%" y1="23.466%" y2="147.391%">
