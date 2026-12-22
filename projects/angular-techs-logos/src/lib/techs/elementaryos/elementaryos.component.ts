@@ -4,7 +4,6 @@ import { Component, ChangeDetectionStrategy } from '@angular/core';
     selector: 'i.tech-icon.logo-elementaryos',
     templateUrl: './elementaryos.component.svg',
     styleUrls: ['./elementaryos.component.scss'],
-    changeDetection: ChangeDetectionStrategy.Eager,
-    standalone: false
+    changeDetection: ChangeDetectionStrategy.Eager
 })
 export class ElementaryosComponent {}

@@ -23,38 +23,123 @@ Using an older Angular version? Install the matching major version, e.g. `npm in
 
 Usage basic
 ```ts
-import AngularTechsLogosModule from 'angular-techs-logos';
+import { AngularTechsLogosComponent } from 'angular-techs-logos';
 
-// Example of imports within @NgModule or @Component
-imports: [ AngularTechsLogosModule ]
+// Standalone components
+imports: [AngularTechsLogosComponent]
+
+// NgModule apps can keep using the module
+import { AngularTechsLogosModule } from 'angular-techs-logos';
+imports: [AngularTechsLogosModule]
 ```
 
 ```html
 <!-- list all logos -->
 <angular-techs-logos />
 
-<!-- single icon -->
+<!-- single icon, with a custom label -->
 <angular-techs-logos name="javascript" />
-
-<!-- list limited logos -->
-<angular-techs-logos [list]="['angular','javascript', 'react', 'angular']" />
-
-<!-- list all logos with hiddenLogos -->
-<angular-techs-logos [hiddenLogos]="['angular','javascript', 'react', 'angular', 'android']" />
-
-<!-- Hidden label -->
-<angular-techs-logos name="javascript" [hiddenLabel]="true" />
-<angular-techs-logos [hiddenLabel]="true" />
-
-<!-- single change label name -->
 <angular-techs-logos name="javascript" label="New JavaScript" />
 
-<!-- Modification of size component -->
-<angular-techs-logos name="javascript" size="220px" />
+<!-- list limited logos -->
+<angular-techs-logos [list]="['angular', 'javascript', 'react', 'vue']" />
 
-<!-- raw -->
-<angular-techs-logos name="angular" [raw]="true" />
+<!-- list all logos with hiddenLogos -->
+<angular-techs-logos [hiddenLogos]="['angular', 'javascript', 'react', 'vue', 'android']" />
+
+<!-- by category, and search by name -->
+<angular-techs-logos category="ai" />
+<angular-techs-logos [category]="['frontend', 'backend']" search="js" />
+
+<!-- link to the official website, grayscale until hover, smaller circles -->
+<angular-techs-logos [list]="['angular', 'vite', 'vitest']" link mono size="80px" />
+
+<!-- Hidden label -->
+<angular-techs-logos name="javascript" hiddenLabel />
+
+<!-- raw (only the SVGs) -->
+<angular-techs-logos name="angular" raw />
 ```
+
+## Inputs
+
+| Input | Type | Default | Description |
+| --- | --- | --- | --- |
+| `name` | `TechName` | – | Single tech, e.g. `"angular"` (case insensitive) |
+| `label` | `string` | tech name | Custom label for a single tech |
+| `list` | `TechName[]` | – | Techs to show (takes precedence over `name`) |
+| `hiddenLogos` | `TechName[]` | – | Techs to hide from the full list |
+| `category` | `TechCategory \| TechCategory[]` | – | Show only these categories |
+| `search` | `string` | – | Show only the techs whose name contains this text |
+| `link` | `boolean` | `false` | Link each logo to the tech's website (new tab) |
+| `mono` | `boolean` | `false` | Grayscale logos, in color on hover |
+| `size` | `string` | `"120px"` | Size of each logo circle |
+| `hiddenLabel` | `boolean` | `false` | Show the label only as a tooltip |
+| `class` | `string` | – | Extra CSS class |
+| `raw` | `boolean` | `false` | Render only the SVG, without figure and label |
+
+## Categories
+
+Every logo has one category. Use `category` with one id or a list of ids:
+
+| Category | Label | Logos |
+| --- | --- | --- |
+| `ai` | AI & Data | 25 |
+| `language` | Languages | 32 |
+| `frontend` | Frontend | 28 |
+| `backend` | Backend | 28 |
+| `database` | Databases | 11 |
+| `devops` | DevOps | 18 |
+| `cloud` | Cloud | 9 |
+| `tool` | Tools | 37 |
+| `mobile` | Mobile & Desktop | 9 |
+| `os` | Operating systems | 18 |
+| `browser` | Browsers | 8 |
+| `social` | Social & Media | 26 |
+| `productivity` | Productivity | 12 |
+| `games` | Games & 3D | 5 |
+| `finance` | Finance | 13 |
+| `company` | Companies | 48 |
+| `brazil` | Brazil | 11 |
+
+## Individual logos
+
+Each logo is also exported on its own, so your bundle only includes the logos you import (usually 1–5 kB each, instead of the whole set):
+
+```ts
+import { ClaudeLogo } from 'angular-techs-logos';
+
+@Component({
+  imports: [ClaudeLogo],
+  template: `<i class="tech-icon logo-claude" style="font-size: 48px"></i>`,
+})
+```
+
+Standalone logos are `1em` tall (set `font-size`, or `width`/`height`) and, when the theme variables below are not set, their monochrome parts follow the text color (`currentColor`). The name is the tech name in PascalCase plus `Logo`: `ClaudeLogo`, `NextJsLogo`, `CSharpLogo`, `CPlusPlusLogo`.
+
+## Helpers and types
+
+```ts
+import { techs, techCategories, filterTechs, getTech } from 'angular-techs-logos';
+import type { Tech, TechName, TechCategory } from 'angular-techs-logos';
+
+filterTechs({ category: 'brazil', search: 'pay' }); // [{ name: 'PicPay', ... }]
+getTech('claude')?.url; // 'https://claude.ai'
+techCategories; // [{ id: 'ai', label: 'AI & Data' }, ...]
+```
+
+`TechName` lists every logo name, so editors suggest them for `name`, `list` and `hiddenLogos` (any string is still accepted, case insensitive).
+
+## Theming
+
+| CSS variable | Default (light / dark) | Used for |
+| --- | --- | --- |
+| `--vtl-background-svg` | `#000` / `#fff` | Monochrome parts of the logos |
+| `--vtl-background-svg-invert` | `#fff` / `#000` | Details drawn over them |
+| `--vtl-background` | translucent | Circle border and hover |
+| `--vtl-size` | `120px` | Circle size (set by the `size` prop) |
+
+Dark mode follows `prefers-color-scheme` or a `darkmode` class on `body`.
 
 ## Available logos (338)
 

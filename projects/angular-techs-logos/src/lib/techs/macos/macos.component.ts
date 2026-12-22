@@ -5,7 +5,6 @@ import { Component, ViewEncapsulation, ChangeDetectionStrategy } from '@angular/
     templateUrl: './macos.component.svg',
     styleUrls: ['./macos.component.scss'],
     encapsulation: ViewEncapsulation.None,
-    changeDetection: ChangeDetectionStrategy.Eager,
-    standalone: false
+    changeDetection: ChangeDetectionStrategy.Eager
 })
 export class MacosComponent {}

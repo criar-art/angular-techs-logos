@@ -1,38 +1,55 @@
-<nucleus-box title="List of techs">
-  <div class="inputs-actions">
-    <input
-      class="input-search"
-      type="text"
-      [(ngModel)]="searchSignal"
-      placeholder="Search logo name..."
-      (input)="onSearchChange($event)"
-    />
-    <div class="checkbox-container">
-      <label>
-        <input
-          type="checkbox"
-          [(ngModel)]="showRaw"
-          (change)="onCheckboxChange('showRaw')"
-        />
-        Show Raw
-      </label>
-      <label>
-        <input
-          type="checkbox"
-          [(ngModel)]="hiddenLabel"
-          (change)="onCheckboxChange('hiddenLabel')"
-        />
-        Hidden Label
-      </label>
+<nucleus-box [title]="'List of techs (' + total + ')'">
+  <div class="demo-controls">
+    <label class="search-field">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+        stroke-linejoin="round" aria-hidden="true" [innerHTML]="searchIcon"></svg>
+      <input
+        type="search"
+        [value]="search()"
+        (input)="onSearch($event)"
+        placeholder="Search logo name..."
+        aria-label="Search logo name"
+      />
+    </label>
+
+    <div class="toggles" role="group" aria-label="Options">
+      @for (option of options; track option.id) {
+        <button
+          type="button"
+          [attr.aria-pressed]="state()[option.id]"
+          [disabled]="option.id === 'hiddenLabel' && state().raw"
+          (click)="toggle(option.id)"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true" [innerHTML]="option.icon"></svg>
+          {{ option.label }}
+        </button>
+      }
     </div>
+
+    <div class="categories" role="group" aria-label="Categories">
+      <button type="button" [attr.aria-pressed]="!category()" (click)="category.set(undefined)">
+        All <span>{{ total }}</span>
+      </button>
+      @for (item of categories; track item.id) {
+        <button type="button" [attr.aria-pressed]="category() === item.id" (click)="category.set(item.id)">
+          {{ item.label }} <span>{{ item.count }}</span>
+        </button>
+      }
+    </div>
+
+    <p class="results" aria-live="polite">Showing {{ results() }} of {{ total }} logos</p>
   </div>
 
   <angular-techs-logos
-    [list]="techsFiltered"
-    [raw]="showRaw"
-    [hiddenLabel]="hiddenLabel"
+    [search]="search()"
+    [category]="category()"
+    [raw]="state().raw"
+    [hiddenLabel]="state().hiddenLabel"
+    [mono]="state().mono"
+    [link]="state().link"
   />
-  @if (techsFiltered.length == 0) {
+  @if (results() === 0) {
   <div class="not-found">
     <svg
       xmlns="http://www.w3.org/2000/svg"
