@@ -151,6 +151,75 @@ import { GraylogComponent } from './techs/graylog/graylog.component';
 import { CircleCiComponent } from './techs/circleci/circleci.component';
 import { D3Component } from './techs/d3/d3.component';
 import { EloComponent } from './techs/elo/elo.component';
+import { ClaudeComponent } from './techs/claude/claude.component';
+import { AnthropicComponent } from './techs/anthropic/anthropic.component';
+import { OpenAIComponent } from './techs/openai/openai.component';
+import { MetaComponent } from './techs/meta/meta.component';
+import { MistralComponent } from './techs/mistral/mistral.component';
+import { DeepSeekComponent } from './techs/deepseek/deepseek.component';
+import { PerplexityComponent } from './techs/perplexity/perplexity.component';
+import { HuggingFaceComponent } from './techs/huggingface/huggingface.component';
+import { OllamaComponent } from './techs/ollama/ollama.component';
+import { CursorComponent } from './techs/cursor/cursor.component';
+import { GitHubCopilotComponent } from './techs/githubcopilot/githubcopilot.component';
+import { BunComponent } from './techs/bun/bun.component';
+import { DenoComponent } from './techs/deno/deno.component';
+import { PNPMComponent } from './techs/pnpm/pnpm.component';
+import { YarnComponent } from './techs/yarn/yarn.component';
+import { BiomeComponent } from './techs/biome/biome.component';
+import { ESLintComponent } from './techs/eslint/eslint.component';
+import { PrettierComponent } from './techs/prettier/prettier.component';
+import { PlaywrightComponent } from './techs/playwright/playwright.component';
+import { StorybookComponent } from './techs/storybook/storybook.component';
+import { PrismaComponent } from './techs/prisma/prisma.component';
+import { GraphQLComponent } from './techs/graphql/graphql.component';
+import { ReduxComponent } from './techs/redux/redux.component';
+import { PiniaComponent } from './techs/pinia/pinia.component';
+import { ElectronComponent } from './techs/electron/electron.component';
+import { TauriComponent } from './techs/tauri/tauri.component';
+import { SolidComponent } from './techs/solid/solid.component';
+import { NxComponent } from './techs/nx/nx.component';
+import { HTMXComponent } from './techs/htmx/htmx.component';
+import { ThreeJSComponent } from './techs/threejs/threejs.component';
+import { LaravelComponent } from './techs/laravel/laravel.component';
+import { DjangoComponent } from './techs/django/django.component';
+import { FastAPIComponent } from './techs/fastapi/fastapi.component';
+import { NestJSComponent } from './techs/nestjs/nestjs.component';
+import { ExpressComponent } from './techs/express/express.component';
+import { ZigComponent } from './techs/zig/zig.component';
+import { ElixirComponent } from './techs/elixir/elixir.component';
+import { FlutterComponent } from './techs/flutter/flutter.component';
+import { DartComponent } from './techs/dart/dart.component';
+import { IonicComponent } from './techs/ionic/ionic.component';
+import { CapacitorComponent } from './techs/capacitor/capacitor.component';
+import { CloudflareComponent } from './techs/cloudflare/cloudflare.component';
+import { NetlifyComponent } from './techs/netlify/netlify.component';
+import { GoogleCloudComponent } from './techs/googlecloud/googlecloud.component';
+import { TerraformComponent } from './techs/terraform/terraform.component';
+import { JenkinsComponent } from './techs/jenkins/jenkins.component';
+import { GitHubActionsComponent } from './techs/githubactions/githubactions.component';
+import { SentryComponent } from './techs/sentry/sentry.component';
+import { PostmanComponent } from './techs/postman/postman.component';
+import { StripeComponent } from './techs/stripe/stripe.component';
+import { NeovimComponent } from './techs/neovim/neovim.component';
+import { BootstrapComponent } from './techs/bootstrap/bootstrap.component';
+import { FigmaComponent } from './techs/figma/figma.component';
+import { NotionComponent } from './techs/notion/notion.component';
+import { SlackComponent } from './techs/slack/slack.component';
+import { JiraComponent } from './techs/jira/jira.component';
+import { TrelloComponent } from './techs/trello/trello.component';
+import { TeamsComponent } from './techs/teams/teams.component';
+import { WindowsComponent } from './techs/windows/windows.component';
+import { BlueskyComponent } from './techs/bluesky/bluesky.component';
+import { ThreadsComponent } from './techs/threads/threads.component';
+import { RedditComponent } from './techs/reddit/reddit.component';
+import { TwitchComponent } from './techs/twitch/twitch.component';
+import { MastodonComponent } from './techs/mastodon/mastodon.component';
+import { UnityComponent } from './techs/unity/unity.component';
+import { UnrealComponent } from './techs/unreal/unreal.component';
+import { GodotComponent } from './techs/godot/godot.component';
+import { BlenderComponent } from './techs/blender/blender.component';
+import { ArduinoComponent } from './techs/arduino/arduino.component';
 
 @NgModule({
   imports: [CommonModule],
@@ -306,6 +375,75 @@ import { EloComponent } from './techs/elo/elo.component';
     CircleCiComponent,
     D3Component,
     EloComponent,
+    ClaudeComponent,
+    AnthropicComponent,
+    OpenAIComponent,
+    MetaComponent,
+    MistralComponent,
+    DeepSeekComponent,
+    PerplexityComponent,
+    HuggingFaceComponent,
+    OllamaComponent,
+    CursorComponent,
+    GitHubCopilotComponent,
+    BunComponent,
+    DenoComponent,
+    PNPMComponent,
+    YarnComponent,
+    BiomeComponent,
+    ESLintComponent,
+    PrettierComponent,
+    PlaywrightComponent,
+    StorybookComponent,
+    PrismaComponent,
+    GraphQLComponent,
+    ReduxComponent,
+    PiniaComponent,
+    ElectronComponent,
+    TauriComponent,
+    SolidComponent,
+    NxComponent,
+    HTMXComponent,
+    ThreeJSComponent,
+    LaravelComponent,
+    DjangoComponent,
+    FastAPIComponent,
+    NestJSComponent,
+    ExpressComponent,
+    ZigComponent,
+    ElixirComponent,
+    FlutterComponent,
+    DartComponent,
+    IonicComponent,
+    CapacitorComponent,
+    CloudflareComponent,
+    NetlifyComponent,
+    GoogleCloudComponent,
+    TerraformComponent,
+    JenkinsComponent,
+    GitHubActionsComponent,
+    SentryComponent,
+    PostmanComponent,
+    StripeComponent,
+    NeovimComponent,
+    BootstrapComponent,
+    FigmaComponent,
+    NotionComponent,
+    SlackComponent,
+    JiraComponent,
+    TrelloComponent,
+    TeamsComponent,
+    WindowsComponent,
+    BlueskyComponent,
+    ThreadsComponent,
+    RedditComponent,
+    TwitchComponent,
+    MastodonComponent,
+    UnityComponent,
+    UnrealComponent,
+    GodotComponent,
+    BlenderComponent,
+    ArduinoComponent,
   ]
 })
 export class AngularTechsLogosModule {}
