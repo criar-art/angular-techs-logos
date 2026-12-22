@@ -9,7 +9,7 @@
 <ng-template #figureTpl let-tech>
   <figure class="tech-container" [class]="figureClass(tech)" [style.--vtl-size]="size()">
     <ng-container *ngTemplateOutlet="iconTpl; context: { $implicit: tech }" />
-    <figcaption [class.tooltip]="hiddenLabel()">
+    <figcaption [class.tooltip]="hiddenLabel()" [title]="single() && label() ? label() : tech.name">
       {{ single() && label() ? label() : tech.name }}
     </figcaption>
   </figure>
