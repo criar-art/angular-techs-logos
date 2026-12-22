@@ -1,38 +1,37 @@
-@if(raw) {
-  @if (name && getTech(name) && !list) {
-    <ng-container *ngComponentOutlet="getIcon(name)" />
-  } @else if (!name && (list || hiddenLogos || techsList())) {
-    @for (tech of techsList(); track tech.name;) {
-      <ng-container *ngComponentOutlet="getIcon(tech.name)" />
+<ng-template #iconTpl let-tech>
+  @if (logo(tech); as component) {
+    <ng-container *ngComponentOutlet="component" />
+  } @else {
+    <!-- same box as the logo while its file downloads, so nothing moves -->
+    <span class="tech-icon-placeholder" aria-hidden="true"></span>
+  }
+</ng-template>
+
+<ng-template #figureTpl let-tech>
+  <figure class="tech-container" [class]="figureClass(tech)" [style.--vtl-size]="size()">
+    <ng-container *ngTemplateOutlet="iconTpl; context: { $implicit: tech }" />
+    <figcaption [class.tooltip]="hiddenLabel()">
+      {{ single() && label() ? label() : tech.name }}
+    </figcaption>
+  </figure>
+</ng-template>
+
+<ng-template #itemsTpl>
+  @for (tech of items(); track tech.name) {
+    @if (link()) {
+      <a class="tech-link" [href]="tech.url" target="_blank" rel="noopener noreferrer">
+        <ng-container *ngTemplateOutlet="raw() ? iconTpl : figureTpl; context: { $implicit: tech }" />
+      </a>
+    } @else {
+      <ng-container *ngTemplateOutlet="raw() ? iconTpl : figureTpl; context: { $implicit: tech }" />
     }
   }
+</ng-template>
+
+@if (raw()) {
+  <ng-container *ngTemplateOutlet="itemsTpl" />
 } @else {
-  <div class="techs" [ngClass]="class">
-    @if (name && getTech(name) && !list) {
-      <figure
-        class="tech-container"
-        [ngClass]="techClass(name)"
-        [style.width]="size ? size : '100px'"
-      >
-        <ng-container *ngComponentOutlet="getIcon(name)" />
-        <figcaption [ngClass]="{ tooltip: hiddenLabel }">
-          {{ label ? label : getTech(name)?.name }}
-        </figcaption>
-      </figure>
-    } @else if (!name && (list || hiddenLogos || techsList())) {
-      @for (tech of techsList(); track tech.name;) {
-        <figure
-          class="tech-container"
-          [ngClass]="[tech.name.toLowerCase()]"
-          [style.width]="size ? size : '100px'"
-          [attr.key]="tech.name"
-        >
-          <ng-container *ngComponentOutlet="getIcon(tech.name)" />
-          <figcaption [ngClass]="{ tooltip: hiddenLabel }">
-            {{ tech.name }}
-          </figcaption>
-        </figure>
-      }
-    }
+  <div class="techs" [class]="single() ? '' : className() || ''">
+    <ng-container *ngTemplateOutlet="itemsTpl" />
   </div>
 }

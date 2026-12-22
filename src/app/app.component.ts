@@ -38,7 +38,7 @@ export class AppComponent {
         {
           name: 'Install',
           language: 'bash',
-          content: 'npm install angular-techs-logos',
+          content: `npm install angular-techs-logos`,
         },
         {
           name: 'Usage',
@@ -46,24 +46,53 @@ export class AppComponent {
           content: ExampleComponent,
         },
         {
-          name: 'hiddenLabel',
+          name: 'Single logo',
           language: 'tsx',
-          content: `<angular-techs-logos name="angular" [hiddenLabel]="true" />`,
+          content: `<angular-techs-logos name="angular" />
+<angular-techs-logos name="angular" label="Angular 22" />`,
         },
         {
           name: 'list',
           language: 'tsx',
-          content: `<angular-techs-logos [list]="['vue', 'JavaScript', 'react', 'angular']" />`,
+          content: `<angular-techs-logos [list]="['vue', 'react', 'angular', 'svelte']" />`,
         },
         {
           name: 'hiddenLogos',
           language: 'tsx',
-          content: `<angular-techs-logos [hiddenLogos]="['vue', 'javascript', 'react', 'angular', 'android']" />`,
+          content: `<angular-techs-logos [hiddenLogos]="['android', 'apple', 'windows']" />`,
+        },
+        {
+          name: 'category and search',
+          language: 'tsx',
+          content: `<angular-techs-logos category="ai" />
+<angular-techs-logos [category]="['frontend', 'backend']" search="js" />`,
+        },
+        {
+          name: 'link, mono and size',
+          language: 'tsx',
+          content: `<angular-techs-logos [list]="['angular', 'vite', 'vitest']" link mono size="80px" />`,
+        },
+        {
+          name: 'hiddenLabel',
+          language: 'tsx',
+          content: `<angular-techs-logos name="angular" hiddenLabel />`,
         },
         {
           name: 'raw',
           language: 'tsx',
-          content: `<angular-techs-logos name="angular" [raw]="true" />`,
+          content: `<angular-techs-logos name="angular" raw />
+<angular-techs-logos category="brazil" raw />`,
+        },
+        {
+          name: 'Helpers',
+          language: 'tsx',
+          content: `import { filterTechs, getTech, techCategories } from 'angular-techs-logos';
+
+filterTechs({ category: 'brazil', search: 'pay' }); // PicPay
+getTech('claude')?.url; // https://claude.ai
+
+// Each logo is a separate file, downloaded only when shown:
+// <angular-techs-logos name="claude" /> loads just the Claude logo`,
         },
       ],
     };

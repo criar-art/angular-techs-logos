@@ -5,7 +5,6 @@ import { Component, ViewEncapsulation, ChangeDetectionStrategy } from '@angular/
     templateUrl: './aws.component.svg',
     styleUrls: ['./aws.component.scss'],
     encapsulation: ViewEncapsulation.None,
-    changeDetection: ChangeDetectionStrategy.Eager,
-    standalone: false
+    changeDetection: ChangeDetectionStrategy.Eager
 })
 export class AwsComponent { }

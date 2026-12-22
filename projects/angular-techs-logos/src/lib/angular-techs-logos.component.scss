@@ -13,9 +13,9 @@
 figure.tech-container {
   background: transparent;
   border: 1px solid var(--vtl-background);
-  border-radius: 100px;
-  width: 120px !important;
-  height: 120px;
+  border-radius: 50%;
+  width: var(--vtl-size, 120px);
+  height: var(--vtl-size, 120px);
   text-align: center;
   display: flex;
   align-items: center;
@@ -27,6 +27,46 @@ figure.tech-container {
     border-color: var(--vtl-background);
     transform: scale(1.1);
   }
+  .tech-icon svg {
+    width: auto;
+    max-width: calc(var(--vtl-size, 120px) * .7);
+    height: calc(var(--vtl-size, 120px) * .42);
+  }
+  .tech-icon-placeholder {
+    display: block;
+    width: calc(var(--vtl-size, 120px) * .42);
+    height: calc(var(--vtl-size, 120px) * .42);
+  }
+}
+
+/* Same box as the logo while its file downloads, so nothing moves */
+.tech-icon-placeholder {
+  display: inline-block;
+  width: 70px;
+  height: 50px;
+}
+
+a.tech-link {
+  color: inherit;
+  text-decoration: none;
+  border-radius: 50%;
+  &:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+  }
+}
+
+.vtl-mono svg {
+  filter: grayscale(1);
+  opacity: .7;
+  transition: .3s filter, .3s opacity;
+}
+
+.vtl-mono figure:hover svg,
+.vtl-mono .tech-icon:hover svg,
+.vtl-mono a.tech-link:focus-visible svg {
+  filter: none;
+  opacity: 1;
 }
 
 .tech-icon {
