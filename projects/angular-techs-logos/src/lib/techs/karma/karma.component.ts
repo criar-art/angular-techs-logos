@@ -1,7 +1,7 @@
 import { Component, ChangeDetectionStrategy } from '@angular/core';
 
 @Component({
-    selector: 'i.tech-icon.logo-karma, logo-karma',
+    selector: 'i.tech-icon.logo-karma',
     templateUrl: './karma.component.svg',
     changeDetection: ChangeDetectionStrategy.Eager
 })

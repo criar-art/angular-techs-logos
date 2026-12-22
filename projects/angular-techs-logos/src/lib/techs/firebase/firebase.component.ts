@@ -1,7 +1,7 @@
 import { Component, ChangeDetectionStrategy } from '@angular/core';
 
 @Component({
-    selector: 'i.tech-icon.logo-firebase, logo-firebase',
+    selector: 'i.tech-icon.logo-firebase',
     templateUrl: './firebase.component.svg',
     changeDetection: ChangeDetectionStrategy.Eager
 })

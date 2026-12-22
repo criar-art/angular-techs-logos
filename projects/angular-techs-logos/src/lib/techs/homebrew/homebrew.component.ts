@@ -1,7 +1,7 @@
 import { Component, ChangeDetectionStrategy } from '@angular/core';
 
 @Component({
-    selector: 'i.tech-icon.logo-homebrew, logo-homebrew',
+    selector: 'i.tech-icon.logo-homebrew',
     templateUrl: './homebrew.component.svg',
     changeDetection: ChangeDetectionStrategy.Eager
 })

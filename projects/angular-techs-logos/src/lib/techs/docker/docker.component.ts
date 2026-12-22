@@ -1,7 +1,7 @@
 import { Component, ChangeDetectionStrategy } from '@angular/core';
 
 @Component({
-    selector: 'i.tech-icon.logo-docker, logo-docker',
+    selector: 'i.tech-icon.logo-docker',
     templateUrl: './docker.component.svg',
     changeDetection: ChangeDetectionStrategy.Eager
 })

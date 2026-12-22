@@ -1,7 +1,7 @@
 import { Component, ChangeDetectionStrategy } from '@angular/core';
 
 @Component({
-    selector: 'i.tech-icon.logo-swift, logo-swift',
+    selector: 'i.tech-icon.logo-swift',
     templateUrl: './swift.component.svg',
     changeDetection: ChangeDetectionStrategy.Eager
 })

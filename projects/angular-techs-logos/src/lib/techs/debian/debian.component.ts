@@ -1,7 +1,7 @@
 import { Component, ChangeDetectionStrategy } from '@angular/core';
 
 @Component({
-    selector: 'i.tech-icon.logo-debian, logo-debian',
+    selector: 'i.tech-icon.logo-debian',
     templateUrl: './debian.component.svg',
     changeDetection: ChangeDetectionStrategy.Eager
 })

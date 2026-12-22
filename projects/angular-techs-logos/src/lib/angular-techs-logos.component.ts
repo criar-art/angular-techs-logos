@@ -2,15 +2,20 @@ import {
   ChangeDetectionStrategy,
   Component,
   ViewEncapsulation,
+  PendingTasks,
   booleanAttribute,
   computed,
+  effect,
+  inject,
   input,
+  untracked,
 } from '@angular/core';
 import { NgComponentOutlet, NgTemplateOutlet } from '@angular/common';
 
 import { Tech } from './techs/techs-data';
 import { TechCategory } from './techs/meta';
 import { TechNameInput, filterTechs, getTech } from './techs/filter';
+import { loadLogo, loadedLogo } from './techs/logo-loader';
 
 @Component({
   selector: 'angular-techs-logos',
@@ -63,6 +68,20 @@ export class AngularTechsLogosComponent {
       search: this.search(),
     });
   });
+
+  /** The logo component, or undefined while its file downloads */
+  readonly logo = loadedLogo;
+
+  constructor() {
+    // Download only the logos being shown. PendingTasks keeps SSR waiting, so
+    // the server HTML already contains the SVGs.
+    const pendingTasks = inject(PendingTasks);
+    effect(() => {
+      for (const tech of this.items()) {
+        if (!untracked(() => loadedLogo(tech))) pendingTasks.run(() => loadLogo(tech));
+      }
+    });
+  }
 
   figureClass(tech: Tech): string[] {
     return [tech.name.toLowerCase(), (this.single() && this.className()) || ''];

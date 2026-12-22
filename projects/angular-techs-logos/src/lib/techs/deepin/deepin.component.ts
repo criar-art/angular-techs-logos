@@ -1,7 +1,7 @@
 import { Component, ChangeDetectionStrategy } from '@angular/core';
 
 @Component({
-    selector: 'i.tech-icon.logo-deepin, logo-deepin',
+    selector: 'i.tech-icon.logo-deepin',
     templateUrl: './deepin.component.svg',
     changeDetection: ChangeDetectionStrategy.Eager
 })

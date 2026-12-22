@@ -1,7 +1,7 @@
 import { Component, ChangeDetectionStrategy } from '@angular/core';
 
 @Component({
-    selector: 'i.tech-icon.logo-windsurf, logo-windsurf',
+    selector: 'i.tech-icon.logo-windsurf',
     templateUrl: './windsurf.component.svg',
     changeDetection: ChangeDetectionStrategy.Eager
 })

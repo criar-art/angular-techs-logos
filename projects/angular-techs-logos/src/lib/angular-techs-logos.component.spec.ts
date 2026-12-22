@@ -1,17 +1,11 @@
-import { Component } from '@angular/core';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { AngularTechsLogosComponent } from './angular-techs-logos.component';
 import { AngularTechsLogosModule } from './angular-techs-logos.module';
 import { techs } from './techs/techs-data';
 import { techCategories } from './techs/meta';
 import { filterTechs } from './techs/filter';
-import { ClaudeLogo, HBOMaxLogo } from './techs/icons';
-
-@Component({
-  imports: [ClaudeLogo, HBOMaxLogo],
-  template: `<logo-claude style="font-size: 48px" /><logo-hbomax />`,
-})
-class StandaloneLogosHost {}
+import { Tech } from './techs/techs-data';
+import { loadLogo, loadedLogo } from './techs/logo-loader';
 
 describe('AngularTechsLogosComponent', () => {
   let fixture: ComponentFixture<AngularTechsLogosComponent>;
@@ -21,6 +15,11 @@ describe('AngularTechsLogosComponent', () => {
     for (const [key, value] of Object.entries(inputs)) {
       fixture.componentRef.setInput(key, value);
     }
+    fixture.detectChanges();
+  };
+  // Logos are downloaded on demand: wait for them, then render again
+  const loaded = async () => {
+    await fixture.whenStable();
     fixture.detectChanges();
   };
   const captions = () =>
@@ -105,14 +104,16 @@ describe('AngularTechsLogosComponent', () => {
     expect(a.querySelector('figure')).toBeTruthy();
   });
 
-  it('renders raw icons, with links', () => {
+  it('renders raw icons, with links', async () => {
     set({ list: ['vue', 'react'], raw: true, link: true });
+    await loaded();
     expect(el.querySelector('figure')).toBeNull();
     expect(el.querySelectorAll('a .tech-icon svg').length).toBe(2);
   });
 
-  it('labels every logo for screen readers', () => {
+  it('labels every logo for screen readers', async () => {
     set({ list: ['claude', 'vue'] });
+    await loaded();
     const svgs = Array.from(el.querySelectorAll('svg'));
     expect(svgs.map((s) => s.getAttribute('aria-label'))).toEqual(['Vue logo', 'Claude logo']);
     expect(svgs.every((s) => s.getAttribute('role') === 'img')).toBeTrue();
@@ -123,12 +124,34 @@ describe('AngularTechsLogosComponent', () => {
     expect(el.classList).toContain('vtl-mono');
   });
 
-  it('renders individual logos by their own tag', () => {
-    const host = TestBed.createComponent(StandaloneLogosHost);
-    host.detectChanges();
-    const claude = host.nativeElement.querySelector('logo-claude svg') as SVGElement;
-    expect(claude.getAttribute('aria-label')).toBe('Claude logo');
-    expect(claude.getBoundingClientRect().height).toBeCloseTo(48, 0);
-    expect(host.nativeElement.querySelector('logo-hbomax svg')).toBeTruthy();
+  it('replaces the placeholders with the downloaded logos, all labelled', async () => {
+    await loaded();
+    expect(el.querySelector('.tech-icon-placeholder')).toBeNull();
+    const svgs = Array.from(el.querySelectorAll('figure > .tech-icon > svg'));
+    expect(svgs.length).toBe(techs.length);
+    const unlabelled = svgs.filter((s) => s.getAttribute('role') !== 'img' || !s.getAttribute('aria-label'));
+    expect(unlabelled.map((s) => s.closest('figure')!.textContent!.trim())).toEqual([]);
+  });
+
+  it('downloads each logo once and shares it', async () => {
+    let calls = 0;
+    let finish!: (component: unknown) => void;
+    class FakeLogo {}
+    const fake = {
+      name: 'Fake',
+      url: '',
+      category: 'tool',
+      load: () => {
+        calls++;
+        return new Promise((resolve) => (finish = resolve));
+      },
+    } as unknown as Tech;
+    const first = loadLogo(fake);
+    const second = loadLogo(fake);
+    expect(loadedLogo(fake)).toBeUndefined();
+    finish(FakeLogo);
+    await Promise.all([first, second]);
+    expect(calls).toBe(1);
+    expect(loadedLogo(fake)).toBe(FakeLogo);
   });
 });

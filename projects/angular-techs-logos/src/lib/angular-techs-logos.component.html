@@ -1,10 +1,15 @@
 <ng-template #iconTpl let-tech>
-  <ng-container *ngComponentOutlet="tech.icon" />
+  @if (logo(tech); as component) {
+    <ng-container *ngComponentOutlet="component" />
+  } @else {
+    <!-- same box as the logo while its file downloads, so nothing moves -->
+    <span class="tech-icon-placeholder" aria-hidden="true"></span>
+  }
 </ng-template>
 
 <ng-template #figureTpl let-tech>
   <figure class="tech-container" [class]="figureClass(tech)" [style.--vtl-size]="size()">
-    <ng-container *ngComponentOutlet="tech.icon" />
+    <ng-container *ngTemplateOutlet="iconTpl; context: { $implicit: tech }" />
     <figcaption [class.tooltip]="hiddenLabel()">
       {{ single() && label() ? label() : tech.name }}
     </figcaption>

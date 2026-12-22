@@ -1,688 +1,352 @@
 import { Type } from '@angular/core';
 import type { TechCategory, TechName } from './meta';
-import { FortranComponent } from './fortran/fortran.component';
-import { SteamComponent } from './steam/steam.component';
-import { GeminiComponent } from './gemini/gemini.component';
-import { TumblrComponent } from './tumblr/tumblr.component';
-import { CypressComponent } from './cypress/cypress.component';
-import { DropboxComponent } from './dropbox/dropbox.component';
-import { TurboComponent } from './turbo/turbo.component';
-import { MicrosoftComponent } from './microsoft/microsoft.component';
-import { ApacheComponent } from './apache/apache.component';
-import { WebpackComponent } from './webpack/webpack.component';
-import { JavascriptComponent } from './javascript/javascript.component';
-import { LinuxComponent } from './linux/linux.component';
-import { DrupalComponent } from './drupal/drupal.component';
-import { AndroidComponent } from './android/android.component';
-import { VueComponent } from './vue/vue.component';
-import { MintComponent } from './mint/mint.component';
-import { VisualcodeComponent } from './visualcode/visualcode.component';
-import { VitestComponent } from './vitest/vitest.component';
-import { GitlabComponent } from './gitlab/gitlab.component';
-import { AwsComponent } from './aws/aws.component';
-import { SassComponent } from './sass/sass.component';
-import { RustComponent } from './rust/rust.component';
-import { SupabaseComponent } from './supabase/supabase.component';
-import { FirebaseComponent } from './firebase/firebase.component';
-import { JavaComponent } from './java/java.component';
-import { BitbucketComponent } from './bitbucket/bitbucket.component';
-import { GithubComponent } from './github/github.component';
-import { IbmComponent } from './ibm/ibm.component';
-import { OracleComponent } from './oracle/oracle.component';
-import { ManjaroComponent } from './manjaro/manjaro.component';
-import { ExpoComponent } from './expo/expo.component';
-import { CopilotComponent } from './copilot/copilot.component';
-import { NpmComponent } from './npm/npm.component';
-import { NuxtComponent } from './nuxt/nuxt.component';
-import { CppComponent } from './cpp/cpp.component';
-import { AngularComponent } from './angular/angular.component';
-import { XComponent } from './x/x.component';
-import { VkComponent } from './vk/vk.component';
-import { PandasComponent } from './pandas/pandas.component';
-import { MozillaComponent } from './mozilla/mozilla.component';
-import { TailwindComponent } from './tailwind/tailwind.component';
-import { InstagramComponent } from './instagram/instagram.component';
-import { ShopifyComponent } from './shopify/shopify.component';
-import { RubyComponent } from './ruby/ruby.component';
-import { EdgeComponent } from './edge/edge.component';
-import { SafariComponent } from './safari/safari.component';
-import { KarmaComponent } from './karma/karma.component';
-import { BackboneComponent } from './backbone/backbone.component';
-import { PythonComponent } from './python/python.component';
-import { PrimevideoComponent } from './primevideo/primevideo.component';
-import { DockerComponent } from './docker/docker.component';
-import { GitComponent } from './git/git.component';
-import { OpensuseComponent } from './opensuse/opensuse.component';
-import { NvidiaComponent } from './nvidia/nvidia.component';
-import { XcodeComponent } from './xcode/xcode.component';
-import { TelegramComponent } from './telegram/telegram.component';
-import { TensorflowComponent } from './tensorflow/tensorflow.component';
-import { RaspberryComponent } from './raspberry/raspberry.component';
-import { ViteComponent } from './vite/vite.component';
-import { ArchlinuxComponent } from './archlinux/archlinux.component';
-import { LuaComponent } from './lua/lua.component';
-import { CiscoComponent } from './cisco/cisco.component';
-import { NextjsComponent } from './nextjs/nextjs.component';
-import { SpotifyComponent } from './spotify/spotify.component';
-import { KotlinComponent } from './kotlin/kotlin.component';
-import { KubernetsComponent } from './kubernets/kubernets.component';
-import { DeepinComponent } from './deepin/deepin.component';
-import { MariadbComponent } from './mariadb/mariadb.component';
-import { CentosComponent } from './centos/centos.component';
-import { MongodbComponent } from './mongodb/mongodb.component';
-import { SvelteComponent } from './svelte/svelte.component';
-import { EclipseComponent } from './eclipse/eclipse.component';
-import { UbuntuComponent } from './ubuntu/ubuntu.component';
-import { DeezerComponent } from './deezer/deezer.component';
-import { SnapdragonComponent } from './snapdragon/snapdragon.component';
-import { FacebookComponent } from './facebook/facebook.component';
-import { KalilinuxComponent } from './kalilinux/kalilinux.component';
-import { PinterestComponent } from './pinterest/pinterest.component';
-import { CssComponent } from './css/css.component';
-import { ChatgptComponent } from './chatgpt/chatgpt.component';
-import { JestComponent } from './jest/jest.component';
-import { SpacexComponent } from './spacex/spacex.component';
-import { YandexComponent } from './yandex/yandex.component';
-import { StylusComponent } from './stylus/stylus.component';
-import { WhatsappComponent } from './whatsapp/whatsapp.component';
-import { GoogleComponent } from './google/google.component';
-import { PhpComponent } from './php/php.component';
-import { TypescriptComponent } from './typescript/typescript.component';
-import { StackoverflowComponent } from './stackoverflow/stackoverflow.component';
-import { VercelComponent } from './vercel/vercel.component';
-import { FedoraComponent } from './fedora/fedora.component';
-import { QwikComponent } from './qwik/qwik.component';
-import { RedhatComponent } from './redhat/redhat.component';
-import { PlaystoreComponent } from './playstore/playstore.component';
-import { AndroidstudioComponent } from './androidstudio/androidstudio.component';
-import { SlackwareComponent } from './slackware/slackware.component';
-import { YoutubeComponent } from './youtube/youtube.component';
-import { HpComponent } from './hp/hp.component';
-import { GulpComponent } from './gulp/gulp.component';
-import { AstroComponent } from './astro/astro.component';
-import { PwaComponent } from './pwa/pwa.component';
-import { EvernoteComponent } from './evernote/evernote.component';
-import { CodepenComponent } from './codepen/codepen.component';
-import { DribbbleComponent } from './dribbble/dribbble.component';
-import { AmdComponent } from './amd/amd.component';
-import { RedisComponent } from './redis/redis.component';
-import { LinkedinComponent } from './linkedin/linkedin.component';
-import { ReactComponent } from './react/react.component';
-import { LessComponent } from './less/less.component';
-import { SwiftComponent } from './swift/swift.component';
-import { DiscordComponent } from './discord/discord.component';
-import { OperaComponent } from './opera/opera.component';
-import { JetbrainsComponent } from './jetbrains/jetbrains.component';
-import { MacosComponent } from './macos/macos.component';
-import { DebianComponent } from './debian/debian.component';
-import { DuckduckgoComponent } from './duckduckgo/duckduckgo.component';
-import { HtmlComponent } from './html/html.component';
-import { SoundcloudComponent } from './soundcloud/soundcloud.component';
-import { ElementaryosComponent } from './elementaryos/elementaryos.component';
-import { TorrentComponent } from './torrent/torrent.component';
-import { IntellijComponent } from './intellij/intellij.component';
-import { EmberComponent } from './ember/ember.component';
-import { MysqlComponent } from './mysql/mysql.component';
-import { BaiduComponent } from './baidu/baidu.component';
-import { WordpressComponent } from './wordpress/wordpress.component';
-import { CsharpComponent } from './csharp/csharp.component';
-import { SpringbootComponent } from './springboot/springboot.component';
-import { TomcatComponent } from './tomcat/tomcat.component';
-import { TorComponent } from './tor/tor.component';
-import { GoComponent } from './go/go.component';
-import { ChromeComponent } from './chrome/chrome.component';
-import { AppleComponent } from './apple/apple.component';
-import { NetflixComponent } from './netflix/netflix.component';
-import { DigitaloceanComponent } from './digitalocean/digitalocean.component';
-import { PostgresqlComponent } from './postgresql/postgresql.component';
-import { NodeComponent } from './node/node.component';
-import { TiktokComponent } from './tiktok/tiktok.component';
-import { CobolComponent } from './cobol/cobol.component';
-import { FirefoxComponent } from './firefox/firefox.component';
-import { MaxComponent } from './max/max.component';
-import { AzureComponent } from './azure/azure.component';
-import { GrafanaComponent } from './grafana/grafana.component';
-import { AnsibleComponent } from './ansible/ansible.component';
-import { NginxComponent } from './nginx/nginx.component';
-import { AppStoreComponent } from './appstore/appstore.component';
-import { GraylogComponent } from './graylog/graylog.component';
-import { CircleCiComponent } from './circleci/circleci.component';
-import { D3Component } from './d3/d3.component';
-import { EloComponent } from './elo/elo.component';
-import { ClaudeComponent } from './claude/claude.component';
-import { AnthropicComponent } from './anthropic/anthropic.component';
-import { OpenAIComponent } from './openai/openai.component';
-import { MetaComponent } from './meta/meta.component';
-import { MistralComponent } from './mistral/mistral.component';
-import { DeepSeekComponent } from './deepseek/deepseek.component';
-import { PerplexityComponent } from './perplexity/perplexity.component';
-import { HuggingFaceComponent } from './huggingface/huggingface.component';
-import { OllamaComponent } from './ollama/ollama.component';
-import { CursorComponent } from './cursor/cursor.component';
-import { GitHubCopilotComponent } from './githubcopilot/githubcopilot.component';
-import { BunComponent } from './bun/bun.component';
-import { DenoComponent } from './deno/deno.component';
-import { PNPMComponent } from './pnpm/pnpm.component';
-import { YarnComponent } from './yarn/yarn.component';
-import { BiomeComponent } from './biome/biome.component';
-import { ESLintComponent } from './eslint/eslint.component';
-import { PrettierComponent } from './prettier/prettier.component';
-import { PlaywrightComponent } from './playwright/playwright.component';
-import { StorybookComponent } from './storybook/storybook.component';
-import { PrismaComponent } from './prisma/prisma.component';
-import { GraphQLComponent } from './graphql/graphql.component';
-import { ReduxComponent } from './redux/redux.component';
-import { PiniaComponent } from './pinia/pinia.component';
-import { ElectronComponent } from './electron/electron.component';
-import { TauriComponent } from './tauri/tauri.component';
-import { SolidComponent } from './solid/solid.component';
-import { NxComponent } from './nx/nx.component';
-import { HTMXComponent } from './htmx/htmx.component';
-import { ThreeJSComponent } from './threejs/threejs.component';
-import { LaravelComponent } from './laravel/laravel.component';
-import { DjangoComponent } from './django/django.component';
-import { FastAPIComponent } from './fastapi/fastapi.component';
-import { NestJSComponent } from './nestjs/nestjs.component';
-import { ExpressComponent } from './express/express.component';
-import { ZigComponent } from './zig/zig.component';
-import { ElixirComponent } from './elixir/elixir.component';
-import { FlutterComponent } from './flutter/flutter.component';
-import { DartComponent } from './dart/dart.component';
-import { IonicComponent } from './ionic/ionic.component';
-import { CapacitorComponent } from './capacitor/capacitor.component';
-import { CloudflareComponent } from './cloudflare/cloudflare.component';
-import { NetlifyComponent } from './netlify/netlify.component';
-import { GoogleCloudComponent } from './googlecloud/googlecloud.component';
-import { TerraformComponent } from './terraform/terraform.component';
-import { JenkinsComponent } from './jenkins/jenkins.component';
-import { GitHubActionsComponent } from './githubactions/githubactions.component';
-import { SentryComponent } from './sentry/sentry.component';
-import { PostmanComponent } from './postman/postman.component';
-import { StripeComponent } from './stripe/stripe.component';
-import { NeovimComponent } from './neovim/neovim.component';
-import { BootstrapComponent } from './bootstrap/bootstrap.component';
-import { FigmaComponent } from './figma/figma.component';
-import { NotionComponent } from './notion/notion.component';
-import { SlackComponent } from './slack/slack.component';
-import { JiraComponent } from './jira/jira.component';
-import { TrelloComponent } from './trello/trello.component';
-import { TeamsComponent } from './teams/teams.component';
-import { WindowsComponent } from './windows/windows.component';
-import { BlueskyComponent } from './bluesky/bluesky.component';
-import { ThreadsComponent } from './threads/threads.component';
-import { RedditComponent } from './reddit/reddit.component';
-import { TwitchComponent } from './twitch/twitch.component';
-import { MastodonComponent } from './mastodon/mastodon.component';
-import { UnityComponent } from './unity/unity.component';
-import { UnrealComponent } from './unreal/unreal.component';
-import { GodotComponent } from './godot/godot.component';
-import { BlenderComponent } from './blender/blender.component';
-import { ArduinoComponent } from './arduino/arduino.component';
-import { NubankComponent } from './nubank/nubank.component';
-import { PicPayComponent } from './picpay/picpay.component';
-import { PixComponent } from './pix/pix.component';
-import { MercadoPagoComponent } from './mercadopago/mercadopago.component';
-import { PagSeguroComponent } from './pagseguro/pagseguro.component';
-import { IFoodComponent } from './ifood/ifood.component';
-import { TOTVSComponent } from './totvs/totvs.component';
-import { VTEXComponent } from './vtex/vtex.component';
-import { VivoComponent } from './vivo/vivo.component';
-import { EBANXComponent } from './ebanx/ebanx.component';
-import { SamsungComponent } from './samsung/samsung.component';
-import { SonyComponent } from './sony/sony.component';
-import { LGComponent } from './lg/lg.component';
-import { DellComponent } from './dell/dell.component';
-import { LenovoComponent } from './lenovo/lenovo.component';
-import { AsusComponent } from './asus/asus.component';
-import { AcerComponent } from './acer/acer.component';
-import { IntelComponent } from './intel/intel.component';
-import { QualcommComponent } from './qualcomm/qualcomm.component';
-import { TeslaComponent } from './tesla/tesla.component';
-import { NASAComponent } from './nasa/nasa.component';
-import { UberComponent } from './uber/uber.component';
-import { AirbnbComponent } from './airbnb/airbnb.component';
-import { BookingComponent } from './booking/booking.component';
-import { VisaComponent } from './visa/visa.component';
-import { MastercardComponent } from './mastercard/mastercard.component';
-import { PayPalComponent } from './paypal/paypal.component';
-import { AmexComponent } from './amex/amex.component';
-import { WiseComponent } from './wise/wise.component';
-import { RevolutComponent } from './revolut/revolut.component';
-import { KlarnaComponent } from './klarna/klarna.component';
-import { AdyenComponent } from './adyen/adyen.component';
-import { CoinbaseComponent } from './coinbase/coinbase.component';
-import { BinanceComponent } from './binance/binance.component';
-import { BitcoinComponent } from './bitcoin/bitcoin.component';
-import { EthereumComponent } from './ethereum/ethereum.component';
-import { SalesforceComponent } from './salesforce/salesforce.component';
-import { SAPComponent } from './sap/sap.component';
-import { AdobeComponent } from './adobe/adobe.component';
-import { ZoomComponent } from './zoom/zoom.component';
-import { WixComponent } from './wix/wix.component';
-import { HubSpotComponent } from './hubspot/hubspot.component';
-import { MailchimpComponent } from './mailchimp/mailchimp.component';
-import { TwilioComponent } from './twilio/twilio.component';
-import { SnapchatComponent } from './snapchat/snapchat.component';
-import { ShopeeComponent } from './shopee/shopee.component';
-import { AliExpressComponent } from './aliexpress/aliexpress.component';
-import { NikeComponent } from './nike/nike.component';
-import { AdidasComponent } from './adidas/adidas.component';
-import { PumaComponent } from './puma/puma.component';
-import { ZaraComponent } from './zara/zara.component';
-import { CocaColaComponent } from './cocacola/cocacola.component';
-import { McDonaldsComponent } from './mcdonalds/mcdonalds.component';
-import { BurgerKingComponent } from './burgerking/burgerking.component';
-import { StarbucksComponent } from './starbucks/starbucks.component';
-import { LangChainComponent } from './langchain/langchain.component';
-import { GrokComponent } from './grok/grok.component';
-import { QwenComponent } from './qwen/qwen.component';
-import { V0Component } from './v0/v0.component';
-import { LovableComponent } from './lovable/lovable.component';
-import { BoltComponent } from './bolt/bolt.component';
-import { ReplitComponent } from './replit/replit.component';
-import { WindsurfComponent } from './windsurf/windsurf.component';
-import { ZedComponent } from './zed/zed.component';
-import { WebStormComponent } from './webstorm/webstorm.component';
-import { VimComponent } from './vim/vim.component';
-import { ObsidianComponent } from './obsidian/obsidian.component';
-import { JupyterComponent } from './jupyter/jupyter.component';
-import { NumPyComponent } from './numpy/numpy.component';
-import { PyTorchComponent } from './pytorch/pytorch.component';
-import { KafkaComponent } from './kafka/kafka.component';
-import { RabbitMQComponent } from './rabbitmq/rabbitmq.component';
-import { ElasticsearchComponent } from './elasticsearch/elasticsearch.component';
-import { PrometheusComponent } from './prometheus/prometheus.component';
-import { DatadogComponent } from './datadog/datadog.component';
-import { HelmComponent } from './helm/helm.component';
-import { ArgoComponent } from './argo/argo.component';
-import { HerokuComponent } from './heroku/heroku.component';
-import { RailwayComponent } from './railway/railway.component';
-import { HomebrewComponent } from './homebrew/homebrew.component';
-import { NixOSComponent } from './nixos/nixos.component';
-import { FreeBSDComponent } from './freebsd/freebsd.component';
-import { CComponent } from './c/c.component';
-import { ScalaComponent } from './scala/scala.component';
-import { HaskellComponent } from './haskell/haskell.component';
-import { ClojureComponent } from './clojure/clojure.component';
-import { JuliaComponent } from './julia/julia.component';
-import { RComponent } from './r/r.component';
-import { PerlComponent } from './perl/perl.component';
-import { RailsComponent } from './rails/rails.component';
-import { DotNetComponent } from './dotnet/dotnet.component';
-import { WebAssemblyComponent } from './webassembly/webassembly.component';
-import { VulkanComponent } from './vulkan/vulkan.component';
-import { RemixComponent } from './remix/remix.component';
-import { GatsbyComponent } from './gatsby/gatsby.component';
-import { PreactComponent } from './preact/preact.component';
-import { JQueryComponent } from './jquery/jquery.component';
-import { LitComponent } from './lit/lit.component';
-import { AlpineJSComponent } from './alpinejs/alpinejs.component';
-import { TanStackComponent } from './tanstack/tanstack.component';
-import { ShadcnComponent } from './shadcnui/shadcnui.component';
-import { MUIComponent } from './mui/mui.component';
-import { EsbuildComponent } from './esbuild/esbuild.component';
-import { BabelComponent } from './babel/babel.component';
-import { HonoComponent } from './hono/hono.component';
-import { FastifyComponent } from './fastify/fastify.component';
-import { TRPCComponent } from './trpc/trpc.component';
-import { DrizzleComponent } from './drizzle/drizzle.component';
-import { SQLiteComponent } from './sqlite/sqlite.component';
-import { Neo4jComponent } from './neo4j/neo4j.component';
-import { CassandraComponent } from './cassandra/cassandra.component';
-import { StrapiComponent } from './strapi/strapi.component';
-import { SanityComponent } from './sanity/sanity.component';
-import { Auth0Component } from './auth0/auth0.component';
-import { ClerkComponent } from './clerk/clerk.component';
-import { N8nComponent } from './n8n/n8n.component';
-import { ZapierComponent } from './zapier/zapier.component';
-import { SwaggerComponent } from './swagger/swagger.component';
-import { InsomniaComponent } from './insomnia/insomnia.component';
-import { MarkdownComponent } from './markdown/markdown.component';
 
+// Each logo is a separate file, downloaded only when it is shown.
 export interface Tech {
   name: TechName;
-  icon: Type<unknown>;
+  /** Downloads the logo (each logo is a separate file, fetched only when shown) */
+  load: () => Promise<Type<unknown>>;
   url: string;
   category: TechCategory;
 }
 
 export const techs: Tech[] = [
-  { name: 'Android',        icon: AndroidComponent,        url: 'https://www.android.com', category: 'mobile' },
-  { name: 'Apple',          icon: AppleComponent,          url: 'https://www.apple.com', category: 'company' },
-  { name: 'Linux',          icon: LinuxComponent,          url: 'https://www.kernel.org', category: 'os' },
-  { name: 'MacOS',          icon: MacosComponent,          url: 'https://www.apple.com/br/macos/sonoma', category: 'os' },
-  { name: 'Microsoft',      icon: MicrosoftComponent,      url: 'https://www.microsoft.com', category: 'company' },
-  { name: 'PlayStore',      icon: PlaystoreComponent,      url: 'https://play.google.com', category: 'mobile' },
-  { name: 'PWA',            icon: PwaComponent,            url: 'https://web.dev/progressive-web-apps', category: 'frontend' },
-  { name: 'HTML',           icon: HtmlComponent,           url: 'https://developer.mozilla.org/en-US/docs/Glossary/HTML5', category: 'language' },
-  { name: 'CSS',            icon: CssComponent,            url: 'https://developer.mozilla.org/en-US/docs/Glossary/CSS', category: 'language' },
-  { name: 'JavaScript',     icon: JavascriptComponent,     url: 'https://developer.mozilla.org/en-US/docs/Glossary/Javascript', category: 'language' },
-  { name: 'Typescript',     icon: TypescriptComponent,     url: 'https://www.typescriptlang.org/docs', category: 'language' },
-  { name: 'Node',           icon: NodeComponent,           url: 'https://nodejs.org/en', category: 'backend' },
-  { name: 'Java',           icon: JavaComponent,           url: 'https://www.java.com', category: 'language' },
-  { name: 'Ruby',           icon: RubyComponent,           url: 'https://www.ruby-lang.org/en', category: 'language' },
-  { name: 'Python',         icon: PythonComponent,         url: 'https://docs.python.org', category: 'language' },
-  { name: 'Swift',          icon: SwiftComponent,          url: 'https://developer.apple.com/swift', category: 'language' },
-  { name: 'PHP',            icon: PhpComponent,            url: 'https://www.php.net', category: 'language' },
-  { name: 'C#',             icon: CsharpComponent,         url: 'https://learn.microsoft.com/en-us/dotnet/csharp', category: 'language' },
-  { name: 'C++',            icon: CppComponent,            url: 'https://learn.microsoft.com/en-us/dotnet/csharp', category: 'language' },
-  { name: 'VisualCode',     icon: VisualcodeComponent,     url: 'https://code.visualstudio.com', category: 'tool' },
-  { name: 'Github',         icon: GithubComponent,         url: 'https://github.com/criar-art', category: 'devops' },
-  { name: 'NPM',            icon: NpmComponent,            url: 'npmjs.com/package/vue-techs-logos', category: 'tool' },
-  { name: 'YouTube',        icon: YoutubeComponent,        url: 'https://youtube.com', category: 'social' },
-  { name: 'Wordpress',      icon: WordpressComponent,      url: 'https://wordpress.com', category: 'backend' },
-  { name: 'Tumblr',         icon: TumblrComponent,         url: 'https://www.tumblr.com', category: 'social' },
-  { name: 'CodePen',        icon: CodepenComponent,        url: 'https://codepen.io', category: 'tool' },
-  { name: 'Vue',            icon: VueComponent,            url: 'https://vuejs.org', category: 'frontend' },
-  { name: 'React',          icon: ReactComponent,          url: 'https://reactjs.org', category: 'frontend' },
-  { name: 'Angular',        icon: AngularComponent,        url: 'https://angular.io', category: 'frontend' },
-  { name: 'Svelte',         icon: SvelteComponent,         url: 'https://svelte.dev', category: 'frontend' },
-  { name: 'Ember',          icon: EmberComponent,          url: 'https://emberjs.com', category: 'frontend' },
-  { name: 'Stylus',         icon: StylusComponent,         url: 'https://stylus-lang.com', category: 'language' },
-  { name: 'Tailwind',       icon: TailwindComponent,       url: 'https://tailwindcss.com', category: 'frontend' },
-  { name: 'Less',           icon: LessComponent,           url: 'https://lesscss.org', category: 'language' },
-  { name: 'Sass',           icon: SassComponent,           url: 'https://sass-lang.com', category: 'language' },
-  { name: 'Webpack',        icon: WebpackComponent,        url: 'https://webpack.js.org', category: 'tool' },
-  { name: 'Vite',           icon: ViteComponent,           url: 'https://vitejs.dev', category: 'tool' },
-  { name: 'Gulp',           icon: GulpComponent,           url: 'https://gulpjs.com', category: 'tool' },
-  { name: 'Jest',           icon: JestComponent,           url: 'https://jestjs.io/pt-BR', category: 'tool' },
-  { name: 'Karma',          icon: KarmaComponent,          url: 'https://karma-runner.github.io', category: 'tool' },
-  { name: 'Vitest',         icon: VitestComponent,         url: 'https://vitest.dev', category: 'tool' },
-  { name: 'Xcode',          icon: XcodeComponent,          url: 'https://developer.apple.com/xcode', category: 'tool' },
-  { name: 'Whatsapp',       icon: WhatsappComponent,       url: 'https://web.whatsapp.com', category: 'social' },
-  { name: 'Telegram',       icon: TelegramComponent,       url: 'https://web.telegram.org', category: 'social' },
-  { name: 'Cypress',        icon: CypressComponent,        url: 'https://www.cypress.io', category: 'tool' },
-  { name: 'Mozilla',        icon: MozillaComponent,        url: 'https://www.mozilla.org', category: 'browser' },
-  { name: 'Safari',         icon: SafariComponent,         url: 'https://www.apple.com/br/safari', category: 'browser' },
-  { name: 'Edge',           icon: EdgeComponent,           url: 'https://www.microsoft.com/pt-br/edge', category: 'browser' },
-  { name: 'Chrome',         icon: ChromeComponent,         url: 'https://www.google.com/intl/pt-BR/chrome', category: 'browser' },
-  { name: 'MySQL',          icon: MysqlComponent,          url: 'https://www.mysql.com', category: 'database' },
-  { name: 'Firebase',       icon: FirebaseComponent,       url: 'https://firebase.google.com', category: 'database' },
-  { name: 'Git',            icon: GitComponent,            url: 'https://git-scm.com', category: 'devops' },
-  { name: 'StackOverflow',  icon: StackoverflowComponent,  url: 'https://stackoverflow.com', category: 'tool' },
-  { name: 'ChatGPT',        icon: ChatgptComponent,        url: 'https://chat.openai.com', category: 'ai' },
-  { name: 'Facebook',       icon: FacebookComponent,       url: 'https://facebook.com', category: 'social' },
-  { name: 'X',              icon: XComponent,              url: 'https://x.com', category: 'social' },
-  { name: 'Google',         icon: GoogleComponent,         url: 'https://google.com', category: 'company' },
-  { name: 'IBM',            icon: IbmComponent,            url: 'https://ibm.com', category: 'company' },
-  { name: 'Linkedin',       icon: LinkedinComponent,       url: 'https://linkedin.com', category: 'social' },
-  { name: 'Cisco',          icon: CiscoComponent,          url: 'https://cisco.com', category: 'company' },
-  { name: 'TikTok',         icon: TiktokComponent,         url: 'https://tiktok.com', category: 'social' },
-  { name: 'RedHat',         icon: RedhatComponent,         url: 'https://redhat.com', category: 'os' },
-  { name: 'Opera',          icon: OperaComponent,          url: 'https://opera.com', category: 'browser' },
-  { name: 'HP',             icon: HpComponent,             url: 'https://hp.com', category: 'company' },
-  { name: 'Gitlab',         icon: GitlabComponent,         url: 'https://gitlab.com', category: 'devops' },
-  { name: 'Evernote',       icon: EvernoteComponent,       url: 'https://evernote.com', category: 'productivity' },
-  { name: 'DuckDuckGo',     icon: DuckduckgoComponent,     url: 'https://duckduckgo.com', category: 'browser' },
-  { name: 'Drupal',         icon: DrupalComponent,         url: 'https://drupal.com', category: 'backend' },
-  { name: 'Dropbox',        icon: DropboxComponent,        url: 'https://dropbox.com', category: 'productivity' },
-  { name: 'Baidu',          icon: BaiduComponent,          url: 'https://baidu.com', category: 'company' },
-  { name: 'Dribbble',       icon: DribbbleComponent,       url: 'https://dribbble.com', category: 'social' },
-  { name: 'Docker',         icon: DockerComponent,         url: 'https://docker.com', category: 'devops' },
-  { name: 'Discord',        icon: DiscordComponent,        url: 'https://discord.com', category: 'social' },
-  { name: 'DigitalOcean',   icon: DigitaloceanComponent,   url: 'https://digitalocean.com', category: 'cloud' },
-  { name: 'Expo',           icon: ExpoComponent,           url: 'https://expo.dev', category: 'mobile' },
-  { name: 'Bitbucket',      icon: BitbucketComponent,      url: 'https://bitbucket.org', category: 'devops' },
-  { name: 'Next.js',        icon: NextjsComponent,         url: 'https://nextjs.org', category: 'frontend' },
-  { name: 'Nuxt',           icon: NuxtComponent,           url: 'https://nuxt.com', category: 'frontend' },
-  { name: 'Qwik',           icon: QwikComponent,           url: 'https://qwik.dev', category: 'frontend' },
-  { name: 'Astro',          icon: AstroComponent,          url: 'https://astro.build', category: 'frontend' },
-  { name: 'Turbo',          icon: TurboComponent,          url: 'https://turbo.build', category: 'tool' },
-  { name: 'SpringBoot',     icon: SpringbootComponent,     url: 'https://spring.io', category: 'backend' },
-  { name: 'Vercel',         icon: VercelComponent,         url: 'https://vercel.com', category: 'cloud' },
-  { name: 'Pandas',         icon: PandasComponent,         url: 'https://pandas.pydata.org', category: 'ai' },
-  { name: 'AWS',            icon: AwsComponent,            url: 'https://aws.amazon.com', category: 'cloud' },
-  { name: 'Nvidia',         icon: NvidiaComponent,         url: 'https://www.nvidia.com', category: 'company' },
-  { name: 'TensorFlow',     icon: TensorflowComponent,     url: 'https://www.tensorflow.org', category: 'ai' },
-  { name: 'Gemini',         icon: GeminiComponent,         url: 'https://gemini.google.com', category: 'ai' },
-  { name: 'Shopify',        icon: ShopifyComponent,        url: 'https://www.shopify.com', category: 'company' },
-  { name: 'Steam',          icon: SteamComponent,          url: 'https://www.steam.com', category: 'games' },
-  { name: 'Go',             icon: GoComponent,             url: 'https://go.dev', category: 'language' },
-  { name: 'Rust',           icon: RustComponent,           url: 'https://www.rust-lang.org', category: 'language' },
-  { name: 'Redis',          icon: RedisComponent,          url: 'https://redis.io', category: 'database' },
-  { name: 'Kubernets',      icon: KubernetsComponent,      url: 'https://kubernetes.io', category: 'devops' },
-  { name: 'Postgresql',     icon: PostgresqlComponent,     url: 'https://www.postgresql.org', category: 'database' },
-  { name: 'MongoDB',        icon: MongodbComponent,        url: 'https://www.mongodb.com', category: 'database' },
-  { name: 'MariaDB',        icon: MariadbComponent,        url: 'https://mariadb.org', category: 'database' },
-  { name: 'Supabase',       icon: SupabaseComponent,       url: 'https://supabase.com', category: 'database' },
-  { name: 'AMD',            icon: AmdComponent,            url: 'https://www.amd.com', category: 'company' },
-  { name: 'SnapDragon',     icon: SnapdragonComponent,     url: 'https://www.qualcomm.com/snapdragon/overview', category: 'company' },
-  { name: 'Ubuntu',         icon: UbuntuComponent,         url: 'https://ubuntu.com', category: 'os' },
-  { name: 'ArchLinux',      icon: ArchlinuxComponent,      url: 'https://archlinux.org', category: 'os' },
-  { name: 'Fedora',         icon: FedoraComponent,         url: 'https://fedoraproject.org/', category: 'os' },
-  { name: 'Backbone',       icon: BackboneComponent,       url: 'https://backbonejs.org', category: 'frontend' },
-  { name: 'Mint',           icon: MintComponent,           url: 'https://linuxmint.com', category: 'os' },
-  { name: 'Deepin',         icon: DeepinComponent,         url: 'https://www.deepin.org', category: 'os' },
-  { name: 'Debian',         icon: DebianComponent,         url: 'https://www.debian.org', category: 'os' },
-  { name: 'openSUSE',       icon: OpensuseComponent,       url: 'https://www.opensuse.org', category: 'os' },
-  { name: 'CentOS',         icon: CentosComponent,         url: 'https://www.centos.org', category: 'os' },
-  { name: 'Slackware',      icon: SlackwareComponent,      url: 'http://www.slackware.com', category: 'os' },
-  { name: 'Oracle',         icon: OracleComponent,         url: 'https://www.oracle.com', category: 'company' },
-  { name: 'ElementaryOS',   icon: ElementaryosComponent,   url: 'https://elementary.io', category: 'os' },
-  { name: 'Copilot',        icon: CopilotComponent,        url: 'https://copilot.microsoft.com', category: 'ai' },
-  { name: 'Raspberry',      icon: RaspberryComponent,      url: 'https://www.raspberrypi.com', category: 'company' },
-  { name: 'KaliLinux',      icon: KalilinuxComponent,      url: 'https://www.kali.org', category: 'os' },
-  { name: 'Spotify',        icon: SpotifyComponent,        url: 'https://open.spotify.com', category: 'social' },
-  { name: 'SoundCloud',     icon: SoundcloudComponent,     url: 'https://soundcloud.com', category: 'social' },
-  { name: 'Deezer',         icon: DeezerComponent,         url: 'https://www.deezer.com', category: 'social' },
-  { name: 'Pinterest',      icon: PinterestComponent,      url: 'https://www.pinterest.com', category: 'social' },
-  { name: 'Instagram',      icon: InstagramComponent,      url: 'https://www.instagram.com', category: 'social' },
-  { name: 'VK',             icon: VkComponent,             url: 'https://www.vk.com', category: 'social' },
-  { name: 'Yandex',         icon: YandexComponent,         url: 'https://www.yandex.ru', category: 'company' },
-  { name: 'Firefox',        icon: FirefoxComponent,        url: 'https://www.mozilla.org/pt-BR/firefox/new', category: 'browser' },
-  { name: 'Manjaro',        icon: ManjaroComponent,        url: 'https://manjaro.org', category: 'os' },
-  { name: 'Netflix',        icon: NetflixComponent,        url: 'https://www.netflix.com', category: 'social' },
-  { name: 'PrimeVideo',     icon: PrimevideoComponent,     url: 'https://primevideo.com', category: 'social' },
-  { name: 'HBOMax',         icon: MaxComponent,            url: 'https://www.max.com', category: 'social' },
-  { name: 'Apache',         icon: ApacheComponent,         url: 'https://www.apache.org', category: 'backend' },
-  { name: 'Eclipse',        icon: EclipseComponent,        url: 'https://eclipseide.org', category: 'tool' },
-  { name: 'Tomcat',         icon: TomcatComponent,         url: 'https://tomcat.apache.org', category: 'backend' },
-  { name: 'JetBrains',      icon: JetbrainsComponent,      url: 'https://www.jetbrains.com', category: 'tool' },
-  { name: 'IntelliJ',       icon: IntellijComponent,       url: 'https://www.jetbrains.com/idea', category: 'tool' },
-  { name: 'Kotlin',         icon: KotlinComponent,         url: 'https://kotlinlang.org', category: 'language' },
-  { name: 'AndroidStudio',  icon: AndroidstudioComponent,  url: 'https://developer.android.com/studio', category: 'tool' },
-  { name: 'SpaceX',         icon: SpacexComponent,         url: 'https://www.spacex.com', category: 'company' },
-  { name: 'uTorrent',       icon: TorrentComponent,        url: 'https://www.utorrent.com', category: 'social' },
-  { name: 'Tor',            icon: TorComponent,            url: 'https://www.torproject.org', category: 'browser' },
-  { name: 'Lua',            icon: LuaComponent,            url: 'https://www.lua.org', category: 'language' },
-  { name: 'Fortran',        icon: FortranComponent,        url: 'https://fortran-lang.org', category: 'language' },
-  { name: 'Cobol',          icon: CobolComponent,          url: 'https://en.wikipedia.org/wiki/COBOL', category: 'language' },
-  { name: 'Azure',          icon: AzureComponent,          url: 'https://azure.microsoft.com', category: 'cloud' },
-  { name: 'Grafana',        icon: GrafanaComponent,        url: 'https://grafana.com', category: 'devops' },
-  { name: 'Ansible',        icon: AnsibleComponent,        url: 'https://www.ansible.com', category: 'devops' },
-  { name: 'Nginx',          icon: NginxComponent,          url: 'https://nginx.org', category: 'backend' },
-  { name: 'Graylog',        icon: GraylogComponent,        url: 'https://graylog.org', category: 'devops' },
-  { name: 'AppStore',       icon: AppStoreComponent,       url: 'https://www.apple.com/br/app-store', category: 'mobile' },
-  { name: 'CircleCI',       icon: CircleCiComponent,       url: 'https://circleci.com', category: 'devops' },
-  { name: 'D3',             icon: D3Component,             url: 'https://d3js.org', category: 'frontend' },
-  { name: 'Elo',            icon: EloComponent,            url: 'https://www.elo.com.br', category: 'brazil' },
-  { name: 'Claude',       icon: ClaudeComponent,         url: 'https://claude.ai', category: 'ai' },
-  { name: 'Anthropic',    icon: AnthropicComponent,      url: 'https://www.anthropic.com', category: 'ai' },
-  { name: 'OpenAI',       icon: OpenAIComponent,         url: 'https://openai.com', category: 'ai' },
-  { name: 'Meta',         icon: MetaComponent,           url: 'https://www.meta.com', category: 'company' },
-  { name: 'Mistral',      icon: MistralComponent,        url: 'https://mistral.ai', category: 'ai' },
-  { name: 'DeepSeek',     icon: DeepSeekComponent,       url: 'https://www.deepseek.com', category: 'ai' },
-  { name: 'Perplexity',   icon: PerplexityComponent,     url: 'https://www.perplexity.ai', category: 'ai' },
-  { name: 'HuggingFace',  icon: HuggingFaceComponent,    url: 'https://huggingface.co', category: 'ai' },
-  { name: 'Ollama',       icon: OllamaComponent,         url: 'https://ollama.com', category: 'ai' },
-  { name: 'Cursor',       icon: CursorComponent,         url: 'https://cursor.com', category: 'ai' },
-  { name: 'GitHubCopilot', icon: GitHubCopilotComponent,  url: 'https://github.com/features/copilot', category: 'ai' },
-  { name: 'Bun',          icon: BunComponent,            url: 'https://bun.sh', category: 'backend' },
-  { name: 'Deno',         icon: DenoComponent,           url: 'https://deno.com', category: 'backend' },
-  { name: 'PNPM',         icon: PNPMComponent,           url: 'https://pnpm.io', category: 'tool' },
-  { name: 'Yarn',         icon: YarnComponent,           url: 'https://yarnpkg.com', category: 'tool' },
-  { name: 'Biome',        icon: BiomeComponent,          url: 'https://biomejs.dev', category: 'tool' },
-  { name: 'ESLint',       icon: ESLintComponent,         url: 'https://eslint.org', category: 'tool' },
-  { name: 'Prettier',     icon: PrettierComponent,       url: 'https://prettier.io', category: 'tool' },
-  { name: 'Playwright',   icon: PlaywrightComponent,     url: 'https://playwright.dev', category: 'tool' },
-  { name: 'Storybook',    icon: StorybookComponent,      url: 'https://storybook.js.org', category: 'tool' },
-  { name: 'Prisma',       icon: PrismaComponent,         url: 'https://www.prisma.io', category: 'backend' },
-  { name: 'GraphQL',      icon: GraphQLComponent,        url: 'https://graphql.org', category: 'backend' },
-  { name: 'Redux',        icon: ReduxComponent,          url: 'https://redux.js.org', category: 'frontend' },
-  { name: 'Pinia',        icon: PiniaComponent,          url: 'https://pinia.vuejs.org', category: 'frontend' },
-  { name: 'Electron',     icon: ElectronComponent,       url: 'https://www.electronjs.org', category: 'mobile' },
-  { name: 'Tauri',        icon: TauriComponent,          url: 'https://tauri.app', category: 'mobile' },
-  { name: 'Solid',        icon: SolidComponent,          url: 'https://www.solidjs.com', category: 'frontend' },
-  { name: 'Nx',           icon: NxComponent,             url: 'https://nx.dev', category: 'tool' },
-  { name: 'HTMX',         icon: HTMXComponent,           url: 'https://htmx.org', category: 'frontend' },
-  { name: 'ThreeJS',      icon: ThreeJSComponent,        url: 'https://threejs.org', category: 'frontend' },
-  { name: 'Laravel',      icon: LaravelComponent,        url: 'https://laravel.com', category: 'backend' },
-  { name: 'Django',       icon: DjangoComponent,         url: 'https://www.djangoproject.com', category: 'backend' },
-  { name: 'FastAPI',      icon: FastAPIComponent,        url: 'https://fastapi.tiangolo.com', category: 'backend' },
-  { name: 'NestJS',       icon: NestJSComponent,         url: 'https://nestjs.com', category: 'backend' },
-  { name: 'Express',      icon: ExpressComponent,        url: 'https://expressjs.com', category: 'backend' },
-  { name: 'Zig',          icon: ZigComponent,            url: 'https://ziglang.org', category: 'language' },
-  { name: 'Elixir',       icon: ElixirComponent,         url: 'https://elixir-lang.org', category: 'language' },
-  { name: 'Flutter',      icon: FlutterComponent,        url: 'https://flutter.dev', category: 'mobile' },
-  { name: 'Dart',         icon: DartComponent,           url: 'https://dart.dev', category: 'language' },
-  { name: 'Ionic',        icon: IonicComponent,          url: 'https://ionicframework.com', category: 'mobile' },
-  { name: 'Capacitor',    icon: CapacitorComponent,      url: 'https://capacitorjs.com', category: 'mobile' },
-  { name: 'Cloudflare',   icon: CloudflareComponent,     url: 'https://www.cloudflare.com', category: 'cloud' },
-  { name: 'Netlify',      icon: NetlifyComponent,        url: 'https://www.netlify.com', category: 'cloud' },
-  { name: 'GoogleCloud',  icon: GoogleCloudComponent,    url: 'https://cloud.google.com', category: 'cloud' },
-  { name: 'Terraform',    icon: TerraformComponent,      url: 'https://www.terraform.io', category: 'devops' },
-  { name: 'Jenkins',      icon: JenkinsComponent,        url: 'https://www.jenkins.io', category: 'devops' },
-  { name: 'GitHubActions', icon: GitHubActionsComponent,  url: 'https://github.com/features/actions', category: 'devops' },
-  { name: 'Sentry',       icon: SentryComponent,         url: 'https://sentry.io', category: 'devops' },
-  { name: 'Postman',      icon: PostmanComponent,        url: 'https://www.postman.com', category: 'tool' },
-  { name: 'Stripe',       icon: StripeComponent,         url: 'https://stripe.com', category: 'finance' },
-  { name: 'Neovim',       icon: NeovimComponent,         url: 'https://neovim.io', category: 'tool' },
-  { name: 'Bootstrap',    icon: BootstrapComponent,      url: 'https://getbootstrap.com', category: 'frontend' },
-  { name: 'Figma',        icon: FigmaComponent,          url: 'https://www.figma.com', category: 'productivity' },
-  { name: 'Notion',       icon: NotionComponent,         url: 'https://www.notion.com', category: 'productivity' },
-  { name: 'Slack',        icon: SlackComponent,          url: 'https://slack.com', category: 'productivity' },
-  { name: 'Jira',         icon: JiraComponent,           url: 'https://www.atlassian.com/software/jira', category: 'productivity' },
-  { name: 'Trello',       icon: TrelloComponent,         url: 'https://trello.com', category: 'productivity' },
-  { name: 'Teams',        icon: TeamsComponent,          url: 'https://www.microsoft.com/microsoft-teams', category: 'productivity' },
-  { name: 'Windows',      icon: WindowsComponent,        url: 'https://www.microsoft.com/windows', category: 'os' },
-  { name: 'Bluesky',      icon: BlueskyComponent,        url: 'https://bsky.app', category: 'social' },
-  { name: 'Threads',      icon: ThreadsComponent,        url: 'https://www.threads.com', category: 'social' },
-  { name: 'Reddit',       icon: RedditComponent,         url: 'https://www.reddit.com', category: 'social' },
-  { name: 'Twitch',       icon: TwitchComponent,         url: 'https://www.twitch.tv', category: 'social' },
-  { name: 'Mastodon',     icon: MastodonComponent,       url: 'https://joinmastodon.org', category: 'social' },
-  { name: 'Unity',        icon: UnityComponent,          url: 'https://unity.com', category: 'games' },
-  { name: 'Unreal',       icon: UnrealComponent,         url: 'https://www.unrealengine.com', category: 'games' },
-  { name: 'Godot',        icon: GodotComponent,          url: 'https://godotengine.org', category: 'games' },
-  { name: 'Blender',      icon: BlenderComponent,        url: 'https://www.blender.org', category: 'games' },
-  { name: 'Arduino',      icon: ArduinoComponent,        url: 'https://www.arduino.cc', category: 'company' },
-  { name: 'Nubank',       icon: NubankComponent,         url: 'https://nubank.com.br', category: 'brazil' },
-  { name: 'PicPay',       icon: PicPayComponent,         url: 'https://picpay.com', category: 'brazil' },
-  { name: 'Pix',          icon: PixComponent,            url: 'https://www.bcb.gov.br/estabilidadefinanceira/pix', category: 'brazil' },
-  { name: 'MercadoPago',  icon: MercadoPagoComponent,    url: 'https://www.mercadopago.com.br', category: 'brazil' },
-  { name: 'PagSeguro',    icon: PagSeguroComponent,      url: 'https://pagseguro.uol.com.br', category: 'brazil' },
-  { name: 'iFood',        icon: IFoodComponent,          url: 'https://www.ifood.com.br', category: 'brazil' },
-  { name: 'TOTVS',        icon: TOTVSComponent,          url: 'https://www.totvs.com', category: 'brazil' },
-  { name: 'VTEX',         icon: VTEXComponent,           url: 'https://vtex.com', category: 'brazil' },
-  { name: 'Vivo',         icon: VivoComponent,           url: 'https://www.vivo.com.br', category: 'brazil' },
-  { name: 'EBANX',        icon: EBANXComponent,          url: 'https://www.ebanx.com', category: 'brazil' },
-  { name: 'Samsung',      icon: SamsungComponent,        url: 'https://www.samsung.com', category: 'company' },
-  { name: 'Sony',         icon: SonyComponent,           url: 'https://www.sony.com', category: 'company' },
-  { name: 'LG',           icon: LGComponent,             url: 'https://www.lg.com', category: 'company' },
-  { name: 'Dell',         icon: DellComponent,           url: 'https://www.dell.com', category: 'company' },
-  { name: 'Lenovo',       icon: LenovoComponent,         url: 'https://www.lenovo.com', category: 'company' },
-  { name: 'Asus',         icon: AsusComponent,           url: 'https://www.asus.com', category: 'company' },
-  { name: 'Acer',         icon: AcerComponent,           url: 'https://www.acer.com', category: 'company' },
-  { name: 'Intel',        icon: IntelComponent,          url: 'https://www.intel.com', category: 'company' },
-  { name: 'Qualcomm',     icon: QualcommComponent,       url: 'https://www.qualcomm.com', category: 'company' },
-  { name: 'Tesla',        icon: TeslaComponent,          url: 'https://www.tesla.com', category: 'company' },
-  { name: 'NASA',         icon: NASAComponent,           url: 'https://www.nasa.gov', category: 'company' },
-  { name: 'Uber',         icon: UberComponent,           url: 'https://www.uber.com', category: 'company' },
-  { name: 'Airbnb',       icon: AirbnbComponent,         url: 'https://www.airbnb.com', category: 'company' },
-  { name: 'Booking',      icon: BookingComponent,        url: 'https://www.booking.com', category: 'company' },
-  { name: 'Visa',         icon: VisaComponent,           url: 'https://www.visa.com', category: 'finance' },
-  { name: 'Mastercard',   icon: MastercardComponent,     url: 'https://www.mastercard.com', category: 'finance' },
-  { name: 'PayPal',       icon: PayPalComponent,         url: 'https://www.paypal.com', category: 'finance' },
-  { name: 'Amex',         icon: AmexComponent,           url: 'https://www.americanexpress.com', category: 'finance' },
-  { name: 'Wise',         icon: WiseComponent,           url: 'https://wise.com', category: 'finance' },
-  { name: 'Revolut',      icon: RevolutComponent,        url: 'https://www.revolut.com', category: 'finance' },
-  { name: 'Klarna',       icon: KlarnaComponent,         url: 'https://www.klarna.com', category: 'finance' },
-  { name: 'Adyen',        icon: AdyenComponent,          url: 'https://www.adyen.com', category: 'finance' },
-  { name: 'Coinbase',     icon: CoinbaseComponent,       url: 'https://www.coinbase.com', category: 'finance' },
-  { name: 'Binance',      icon: BinanceComponent,        url: 'https://www.binance.com', category: 'finance' },
-  { name: 'Bitcoin',      icon: BitcoinComponent,        url: 'https://bitcoin.org', category: 'finance' },
-  { name: 'Ethereum',     icon: EthereumComponent,       url: 'https://ethereum.org', category: 'finance' },
-  { name: 'Salesforce',   icon: SalesforceComponent,     url: 'https://www.salesforce.com', category: 'company' },
-  { name: 'SAP',          icon: SAPComponent,            url: 'https://www.sap.com', category: 'company' },
-  { name: 'Adobe',        icon: AdobeComponent,          url: 'https://www.adobe.com', category: 'company' },
-  { name: 'Zoom',         icon: ZoomComponent,           url: 'https://zoom.us', category: 'productivity' },
-  { name: 'Wix',          icon: WixComponent,            url: 'https://www.wix.com', category: 'company' },
-  { name: 'HubSpot',      icon: HubSpotComponent,        url: 'https://www.hubspot.com', category: 'company' },
-  { name: 'Mailchimp',    icon: MailchimpComponent,      url: 'https://mailchimp.com', category: 'company' },
-  { name: 'Twilio',       icon: TwilioComponent,         url: 'https://www.twilio.com', category: 'company' },
-  { name: 'Snapchat',     icon: SnapchatComponent,       url: 'https://www.snapchat.com', category: 'social' },
-  { name: 'Shopee',       icon: ShopeeComponent,         url: 'https://shopee.com.br', category: 'company' },
-  { name: 'AliExpress',   icon: AliExpressComponent,     url: 'https://www.aliexpress.com', category: 'company' },
-  { name: 'Nike',         icon: NikeComponent,           url: 'https://www.nike.com', category: 'company' },
-  { name: 'Adidas',       icon: AdidasComponent,         url: 'https://www.adidas.com', category: 'company' },
-  { name: 'Puma',         icon: PumaComponent,           url: 'https://www.puma.com', category: 'company' },
-  { name: 'Zara',         icon: ZaraComponent,           url: 'https://www.zara.com', category: 'company' },
-  { name: 'CocaCola',     icon: CocaColaComponent,       url: 'https://www.coca-cola.com', category: 'company' },
-  { name: 'McDonalds',    icon: McDonaldsComponent,      url: 'https://www.mcdonalds.com', category: 'company' },
-  { name: 'BurgerKing',   icon: BurgerKingComponent,     url: 'https://www.burgerking.com.br', category: 'company' },
-  { name: 'Starbucks',    icon: StarbucksComponent,      url: 'https://www.starbucks.com', category: 'company' },
-  { name: 'LangChain',    icon: LangChainComponent,      url: 'https://www.langchain.com', category: 'ai' },
-  { name: 'Grok',         icon: GrokComponent,           url: 'https://grok.com', category: 'ai' },
-  { name: 'Qwen',         icon: QwenComponent,           url: 'https://qwenlm.github.io', category: 'ai' },
-  { name: 'V0',           icon: V0Component,             url: 'https://v0.dev', category: 'ai' },
-  { name: 'Lovable',      icon: LovableComponent,        url: 'https://lovable.dev', category: 'ai' },
-  { name: 'Bolt',         icon: BoltComponent,           url: 'https://bolt.new', category: 'ai' },
-  { name: 'Replit',       icon: ReplitComponent,         url: 'https://replit.com', category: 'tool' },
-  { name: 'Windsurf',     icon: WindsurfComponent,       url: 'https://windsurf.com', category: 'ai' },
-  { name: 'Zed',          icon: ZedComponent,            url: 'https://zed.dev', category: 'tool' },
-  { name: 'WebStorm',     icon: WebStormComponent,       url: 'https://www.jetbrains.com/webstorm', category: 'tool' },
-  { name: 'Vim',          icon: VimComponent,            url: 'https://www.vim.org', category: 'tool' },
-  { name: 'Obsidian',     icon: ObsidianComponent,       url: 'https://obsidian.md', category: 'productivity' },
-  { name: 'Jupyter',      icon: JupyterComponent,        url: 'https://jupyter.org', category: 'ai' },
-  { name: 'NumPy',        icon: NumPyComponent,          url: 'https://numpy.org', category: 'ai' },
-  { name: 'PyTorch',      icon: PyTorchComponent,        url: 'https://pytorch.org', category: 'ai' },
-  { name: 'Kafka',        icon: KafkaComponent,          url: 'https://kafka.apache.org', category: 'backend' },
-  { name: 'RabbitMQ',     icon: RabbitMQComponent,       url: 'https://www.rabbitmq.com', category: 'backend' },
-  { name: 'Elasticsearch', icon: ElasticsearchComponent,  url: 'https://www.elastic.co', category: 'database' },
-  { name: 'Prometheus',   icon: PrometheusComponent,     url: 'https://prometheus.io', category: 'devops' },
-  { name: 'Datadog',      icon: DatadogComponent,        url: 'https://www.datadoghq.com', category: 'devops' },
-  { name: 'Helm',         icon: HelmComponent,           url: 'https://helm.sh', category: 'devops' },
-  { name: 'Argo',         icon: ArgoComponent,           url: 'https://argoproj.github.io', category: 'devops' },
-  { name: 'Heroku',       icon: HerokuComponent,         url: 'https://www.heroku.com', category: 'cloud' },
-  { name: 'Railway',      icon: RailwayComponent,        url: 'https://railway.com', category: 'cloud' },
-  { name: 'Homebrew',     icon: HomebrewComponent,       url: 'https://brew.sh', category: 'tool' },
-  { name: 'NixOS',        icon: NixOSComponent,          url: 'https://nixos.org', category: 'os' },
-  { name: 'FreeBSD',      icon: FreeBSDComponent,        url: 'https://www.freebsd.org', category: 'os' },
-  { name: 'C',            icon: CComponent,              url: 'https://www.iso.org/standard/74528.html', category: 'language' },
-  { name: 'Scala',        icon: ScalaComponent,          url: 'https://www.scala-lang.org', category: 'language' },
-  { name: 'Haskell',      icon: HaskellComponent,        url: 'https://www.haskell.org', category: 'language' },
-  { name: 'Clojure',      icon: ClojureComponent,        url: 'https://clojure.org', category: 'language' },
-  { name: 'Julia',        icon: JuliaComponent,          url: 'https://julialang.org', category: 'language' },
-  { name: 'R',            icon: RComponent,              url: 'https://www.r-project.org', category: 'language' },
-  { name: 'Perl',         icon: PerlComponent,           url: 'https://www.perl.org', category: 'language' },
-  { name: 'Rails',        icon: RailsComponent,          url: 'https://rubyonrails.org', category: 'backend' },
-  { name: 'DotNet',       icon: DotNetComponent,         url: 'https://dotnet.microsoft.com', category: 'backend' },
-  { name: 'WebAssembly',  icon: WebAssemblyComponent,    url: 'https://webassembly.org', category: 'language' },
-  { name: 'Vulkan',       icon: VulkanComponent,         url: 'https://www.vulkan.org', category: 'tool' },
-  { name: 'Remix',        icon: RemixComponent,          url: 'https://remix.run', category: 'frontend' },
-  { name: 'Gatsby',       icon: GatsbyComponent,         url: 'https://www.gatsbyjs.com', category: 'frontend' },
-  { name: 'Preact',       icon: PreactComponent,         url: 'https://preactjs.com', category: 'frontend' },
-  { name: 'jQuery',       icon: JQueryComponent,         url: 'https://jquery.com', category: 'frontend' },
-  { name: 'Lit',          icon: LitComponent,            url: 'https://lit.dev', category: 'frontend' },
-  { name: 'AlpineJS',     icon: AlpineJSComponent,       url: 'https://alpinejs.dev', category: 'frontend' },
-  { name: 'TanStack',     icon: TanStackComponent,       url: 'https://tanstack.com', category: 'frontend' },
-  { name: 'Shadcn',       icon: ShadcnComponent,         url: 'https://ui.shadcn.com', category: 'frontend' },
-  { name: 'MUI',          icon: MUIComponent,            url: 'https://mui.com', category: 'frontend' },
-  { name: 'Esbuild',      icon: EsbuildComponent,        url: 'https://esbuild.github.io', category: 'tool' },
-  { name: 'Babel',        icon: BabelComponent,          url: 'https://babeljs.io', category: 'tool' },
-  { name: 'Hono',         icon: HonoComponent,           url: 'https://hono.dev', category: 'backend' },
-  { name: 'Fastify',      icon: FastifyComponent,        url: 'https://fastify.dev', category: 'backend' },
-  { name: 'tRPC',         icon: TRPCComponent,           url: 'https://trpc.io', category: 'backend' },
-  { name: 'Drizzle',      icon: DrizzleComponent,        url: 'https://orm.drizzle.team', category: 'backend' },
-  { name: 'SQLite',       icon: SQLiteComponent,         url: 'https://www.sqlite.org', category: 'database' },
-  { name: 'Neo4j',        icon: Neo4jComponent,          url: 'https://neo4j.com', category: 'database' },
-  { name: 'Cassandra',    icon: CassandraComponent,      url: 'https://cassandra.apache.org', category: 'database' },
-  { name: 'Strapi',       icon: StrapiComponent,         url: 'https://strapi.io', category: 'backend' },
-  { name: 'Sanity',       icon: SanityComponent,         url: 'https://www.sanity.io', category: 'backend' },
-  { name: 'Auth0',        icon: Auth0Component,          url: 'https://auth0.com', category: 'backend' },
-  { name: 'Clerk',        icon: ClerkComponent,          url: 'https://clerk.com', category: 'backend' },
-  { name: 'N8n',          icon: N8nComponent,            url: 'https://n8n.io', category: 'productivity' },
-  { name: 'Zapier',       icon: ZapierComponent,         url: 'https://zapier.com', category: 'productivity' },
-  { name: 'Swagger',      icon: SwaggerComponent,        url: 'https://swagger.io', category: 'tool' },
-  { name: 'Insomnia',     icon: InsomniaComponent,       url: 'https://insomnia.rest', category: 'tool' },
-  { name: 'Markdown',     icon: MarkdownComponent,       url: 'https://commonmark.org', category: 'language' },
+  { name: 'Android',        load: () => import('./android/android.component').then((m) => m.AndroidComponent), url: 'https://www.android.com', category: 'mobile' },
+  { name: 'Apple',          load: () => import('./apple/apple.component').then((m) => m.AppleComponent), url: 'https://www.apple.com', category: 'company' },
+  { name: 'Linux',          load: () => import('./linux/linux.component').then((m) => m.LinuxComponent), url: 'https://www.kernel.org', category: 'os' },
+  { name: 'MacOS',          load: () => import('./macos/macos.component').then((m) => m.MacosComponent), url: 'https://www.apple.com/br/macos/sonoma', category: 'os' },
+  { name: 'Microsoft',      load: () => import('./microsoft/microsoft.component').then((m) => m.MicrosoftComponent), url: 'https://www.microsoft.com', category: 'company' },
+  { name: 'PlayStore',      load: () => import('./playstore/playstore.component').then((m) => m.PlaystoreComponent), url: 'https://play.google.com', category: 'mobile' },
+  { name: 'PWA',            load: () => import('./pwa/pwa.component').then((m) => m.PwaComponent), url: 'https://web.dev/progressive-web-apps', category: 'frontend' },
+  { name: 'HTML',           load: () => import('./html/html.component').then((m) => m.HtmlComponent), url: 'https://developer.mozilla.org/en-US/docs/Glossary/HTML5', category: 'language' },
+  { name: 'CSS',            load: () => import('./css/css.component').then((m) => m.CssComponent), url: 'https://developer.mozilla.org/en-US/docs/Glossary/CSS', category: 'language' },
+  { name: 'JavaScript',     load: () => import('./javascript/javascript.component').then((m) => m.JavascriptComponent), url: 'https://developer.mozilla.org/en-US/docs/Glossary/Javascript', category: 'language' },
+  { name: 'Typescript',     load: () => import('./typescript/typescript.component').then((m) => m.TypescriptComponent), url: 'https://www.typescriptlang.org/docs', category: 'language' },
+  { name: 'Node',           load: () => import('./node/node.component').then((m) => m.NodeComponent), url: 'https://nodejs.org/en', category: 'backend' },
+  { name: 'Java',           load: () => import('./java/java.component').then((m) => m.JavaComponent), url: 'https://www.java.com', category: 'language' },
+  { name: 'Ruby',           load: () => import('./ruby/ruby.component').then((m) => m.RubyComponent), url: 'https://www.ruby-lang.org/en', category: 'language' },
+  { name: 'Python',         load: () => import('./python/python.component').then((m) => m.PythonComponent), url: 'https://docs.python.org', category: 'language' },
+  { name: 'Swift',          load: () => import('./swift/swift.component').then((m) => m.SwiftComponent), url: 'https://developer.apple.com/swift', category: 'language' },
+  { name: 'PHP',            load: () => import('./php/php.component').then((m) => m.PhpComponent), url: 'https://www.php.net', category: 'language' },
+  { name: 'C#',             load: () => import('./csharp/csharp.component').then((m) => m.CsharpComponent), url: 'https://learn.microsoft.com/en-us/dotnet/csharp', category: 'language' },
+  { name: 'C++',            load: () => import('./cpp/cpp.component').then((m) => m.CppComponent), url: 'https://learn.microsoft.com/en-us/dotnet/csharp', category: 'language' },
+  { name: 'VisualCode',     load: () => import('./visualcode/visualcode.component').then((m) => m.VisualcodeComponent), url: 'https://code.visualstudio.com', category: 'tool' },
+  { name: 'Github',         load: () => import('./github/github.component').then((m) => m.GithubComponent), url: 'https://github.com/criar-art', category: 'devops' },
+  { name: 'NPM',            load: () => import('./npm/npm.component').then((m) => m.NpmComponent), url: 'npmjs.com/package/vue-techs-logos', category: 'tool' },
+  { name: 'YouTube',        load: () => import('./youtube/youtube.component').then((m) => m.YoutubeComponent), url: 'https://youtube.com', category: 'social' },
+  { name: 'Wordpress',      load: () => import('./wordpress/wordpress.component').then((m) => m.WordpressComponent), url: 'https://wordpress.com', category: 'backend' },
+  { name: 'Tumblr',         load: () => import('./tumblr/tumblr.component').then((m) => m.TumblrComponent), url: 'https://www.tumblr.com', category: 'social' },
+  { name: 'CodePen',        load: () => import('./codepen/codepen.component').then((m) => m.CodepenComponent), url: 'https://codepen.io', category: 'tool' },
+  { name: 'Vue',            load: () => import('./vue/vue.component').then((m) => m.VueComponent), url: 'https://vuejs.org', category: 'frontend' },
+  { name: 'React',          load: () => import('./react/react.component').then((m) => m.ReactComponent), url: 'https://reactjs.org', category: 'frontend' },
+  { name: 'Angular',        load: () => import('./angular/angular.component').then((m) => m.AngularComponent), url: 'https://angular.io', category: 'frontend' },
+  { name: 'Svelte',         load: () => import('./svelte/svelte.component').then((m) => m.SvelteComponent), url: 'https://svelte.dev', category: 'frontend' },
+  { name: 'Ember',          load: () => import('./ember/ember.component').then((m) => m.EmberComponent), url: 'https://emberjs.com', category: 'frontend' },
+  { name: 'Stylus',         load: () => import('./stylus/stylus.component').then((m) => m.StylusComponent), url: 'https://stylus-lang.com', category: 'language' },
+  { name: 'Tailwind',       load: () => import('./tailwind/tailwind.component').then((m) => m.TailwindComponent), url: 'https://tailwindcss.com', category: 'frontend' },
+  { name: 'Less',           load: () => import('./less/less.component').then((m) => m.LessComponent), url: 'https://lesscss.org', category: 'language' },
+  { name: 'Sass',           load: () => import('./sass/sass.component').then((m) => m.SassComponent), url: 'https://sass-lang.com', category: 'language' },
+  { name: 'Webpack',        load: () => import('./webpack/webpack.component').then((m) => m.WebpackComponent), url: 'https://webpack.js.org', category: 'tool' },
+  { name: 'Vite',           load: () => import('./vite/vite.component').then((m) => m.ViteComponent), url: 'https://vitejs.dev', category: 'tool' },
+  { name: 'Gulp',           load: () => import('./gulp/gulp.component').then((m) => m.GulpComponent), url: 'https://gulpjs.com', category: 'tool' },
+  { name: 'Jest',           load: () => import('./jest/jest.component').then((m) => m.JestComponent), url: 'https://jestjs.io/pt-BR', category: 'tool' },
+  { name: 'Karma',          load: () => import('./karma/karma.component').then((m) => m.KarmaComponent), url: 'https://karma-runner.github.io', category: 'tool' },
+  { name: 'Vitest',         load: () => import('./vitest/vitest.component').then((m) => m.VitestComponent), url: 'https://vitest.dev', category: 'tool' },
+  { name: 'Xcode',          load: () => import('./xcode/xcode.component').then((m) => m.XcodeComponent), url: 'https://developer.apple.com/xcode', category: 'tool' },
+  { name: 'Whatsapp',       load: () => import('./whatsapp/whatsapp.component').then((m) => m.WhatsappComponent), url: 'https://web.whatsapp.com', category: 'social' },
+  { name: 'Telegram',       load: () => import('./telegram/telegram.component').then((m) => m.TelegramComponent), url: 'https://web.telegram.org', category: 'social' },
+  { name: 'Cypress',        load: () => import('./cypress/cypress.component').then((m) => m.CypressComponent), url: 'https://www.cypress.io', category: 'tool' },
+  { name: 'Mozilla',        load: () => import('./mozilla/mozilla.component').then((m) => m.MozillaComponent), url: 'https://www.mozilla.org', category: 'browser' },
+  { name: 'Safari',         load: () => import('./safari/safari.component').then((m) => m.SafariComponent), url: 'https://www.apple.com/br/safari', category: 'browser' },
+  { name: 'Edge',           load: () => import('./edge/edge.component').then((m) => m.EdgeComponent), url: 'https://www.microsoft.com/pt-br/edge', category: 'browser' },
+  { name: 'Chrome',         load: () => import('./chrome/chrome.component').then((m) => m.ChromeComponent), url: 'https://www.google.com/intl/pt-BR/chrome', category: 'browser' },
+  { name: 'MySQL',          load: () => import('./mysql/mysql.component').then((m) => m.MysqlComponent), url: 'https://www.mysql.com', category: 'database' },
+  { name: 'Firebase',       load: () => import('./firebase/firebase.component').then((m) => m.FirebaseComponent), url: 'https://firebase.google.com', category: 'database' },
+  { name: 'Git',            load: () => import('./git/git.component').then((m) => m.GitComponent), url: 'https://git-scm.com', category: 'devops' },
+  { name: 'StackOverflow',  load: () => import('./stackoverflow/stackoverflow.component').then((m) => m.StackoverflowComponent), url: 'https://stackoverflow.com', category: 'tool' },
+  { name: 'ChatGPT',        load: () => import('./chatgpt/chatgpt.component').then((m) => m.ChatgptComponent), url: 'https://chat.openai.com', category: 'ai' },
+  { name: 'Facebook',       load: () => import('./facebook/facebook.component').then((m) => m.FacebookComponent), url: 'https://facebook.com', category: 'social' },
+  { name: 'X',              load: () => import('./x/x.component').then((m) => m.XComponent), url: 'https://x.com', category: 'social' },
+  { name: 'Google',         load: () => import('./google/google.component').then((m) => m.GoogleComponent), url: 'https://google.com', category: 'company' },
+  { name: 'IBM',            load: () => import('./ibm/ibm.component').then((m) => m.IbmComponent), url: 'https://ibm.com', category: 'company' },
+  { name: 'Linkedin',       load: () => import('./linkedin/linkedin.component').then((m) => m.LinkedinComponent), url: 'https://linkedin.com', category: 'social' },
+  { name: 'Cisco',          load: () => import('./cisco/cisco.component').then((m) => m.CiscoComponent), url: 'https://cisco.com', category: 'company' },
+  { name: 'TikTok',         load: () => import('./tiktok/tiktok.component').then((m) => m.TiktokComponent), url: 'https://tiktok.com', category: 'social' },
+  { name: 'RedHat',         load: () => import('./redhat/redhat.component').then((m) => m.RedhatComponent), url: 'https://redhat.com', category: 'os' },
+  { name: 'Opera',          load: () => import('./opera/opera.component').then((m) => m.OperaComponent), url: 'https://opera.com', category: 'browser' },
+  { name: 'HP',             load: () => import('./hp/hp.component').then((m) => m.HpComponent), url: 'https://hp.com', category: 'company' },
+  { name: 'Gitlab',         load: () => import('./gitlab/gitlab.component').then((m) => m.GitlabComponent), url: 'https://gitlab.com', category: 'devops' },
+  { name: 'Evernote',       load: () => import('./evernote/evernote.component').then((m) => m.EvernoteComponent), url: 'https://evernote.com', category: 'productivity' },
+  { name: 'DuckDuckGo',     load: () => import('./duckduckgo/duckduckgo.component').then((m) => m.DuckduckgoComponent), url: 'https://duckduckgo.com', category: 'browser' },
+  { name: 'Drupal',         load: () => import('./drupal/drupal.component').then((m) => m.DrupalComponent), url: 'https://drupal.com', category: 'backend' },
+  { name: 'Dropbox',        load: () => import('./dropbox/dropbox.component').then((m) => m.DropboxComponent), url: 'https://dropbox.com', category: 'productivity' },
+  { name: 'Baidu',          load: () => import('./baidu/baidu.component').then((m) => m.BaiduComponent), url: 'https://baidu.com', category: 'company' },
+  { name: 'Dribbble',       load: () => import('./dribbble/dribbble.component').then((m) => m.DribbbleComponent), url: 'https://dribbble.com', category: 'social' },
+  { name: 'Docker',         load: () => import('./docker/docker.component').then((m) => m.DockerComponent), url: 'https://docker.com', category: 'devops' },
+  { name: 'Discord',        load: () => import('./discord/discord.component').then((m) => m.DiscordComponent), url: 'https://discord.com', category: 'social' },
+  { name: 'DigitalOcean',   load: () => import('./digitalocean/digitalocean.component').then((m) => m.DigitaloceanComponent), url: 'https://digitalocean.com', category: 'cloud' },
+  { name: 'Expo',           load: () => import('./expo/expo.component').then((m) => m.ExpoComponent), url: 'https://expo.dev', category: 'mobile' },
+  { name: 'Bitbucket',      load: () => import('./bitbucket/bitbucket.component').then((m) => m.BitbucketComponent), url: 'https://bitbucket.org', category: 'devops' },
+  { name: 'Next.js',        load: () => import('./nextjs/nextjs.component').then((m) => m.NextjsComponent), url: 'https://nextjs.org', category: 'frontend' },
+  { name: 'Nuxt',           load: () => import('./nuxt/nuxt.component').then((m) => m.NuxtComponent), url: 'https://nuxt.com', category: 'frontend' },
+  { name: 'Qwik',           load: () => import('./qwik/qwik.component').then((m) => m.QwikComponent), url: 'https://qwik.dev', category: 'frontend' },
+  { name: 'Astro',          load: () => import('./astro/astro.component').then((m) => m.AstroComponent), url: 'https://astro.build', category: 'frontend' },
+  { name: 'Turbo',          load: () => import('./turbo/turbo.component').then((m) => m.TurboComponent), url: 'https://turbo.build', category: 'tool' },
+  { name: 'SpringBoot',     load: () => import('./springboot/springboot.component').then((m) => m.SpringbootComponent), url: 'https://spring.io', category: 'backend' },
+  { name: 'Vercel',         load: () => import('./vercel/vercel.component').then((m) => m.VercelComponent), url: 'https://vercel.com', category: 'cloud' },
+  { name: 'Pandas',         load: () => import('./pandas/pandas.component').then((m) => m.PandasComponent), url: 'https://pandas.pydata.org', category: 'ai' },
+  { name: 'AWS',            load: () => import('./aws/aws.component').then((m) => m.AwsComponent), url: 'https://aws.amazon.com', category: 'cloud' },
+  { name: 'Nvidia',         load: () => import('./nvidia/nvidia.component').then((m) => m.NvidiaComponent), url: 'https://www.nvidia.com', category: 'company' },
+  { name: 'TensorFlow',     load: () => import('./tensorflow/tensorflow.component').then((m) => m.TensorflowComponent), url: 'https://www.tensorflow.org', category: 'ai' },
+  { name: 'Gemini',         load: () => import('./gemini/gemini.component').then((m) => m.GeminiComponent), url: 'https://gemini.google.com', category: 'ai' },
+  { name: 'Shopify',        load: () => import('./shopify/shopify.component').then((m) => m.ShopifyComponent), url: 'https://www.shopify.com', category: 'company' },
+  { name: 'Steam',          load: () => import('./steam/steam.component').then((m) => m.SteamComponent), url: 'https://www.steam.com', category: 'games' },
+  { name: 'Go',             load: () => import('./go/go.component').then((m) => m.GoComponent), url: 'https://go.dev', category: 'language' },
+  { name: 'Rust',           load: () => import('./rust/rust.component').then((m) => m.RustComponent), url: 'https://www.rust-lang.org', category: 'language' },
+  { name: 'Redis',          load: () => import('./redis/redis.component').then((m) => m.RedisComponent), url: 'https://redis.io', category: 'database' },
+  { name: 'Kubernets',      load: () => import('./kubernets/kubernets.component').then((m) => m.KubernetsComponent), url: 'https://kubernetes.io', category: 'devops' },
+  { name: 'Postgresql',     load: () => import('./postgresql/postgresql.component').then((m) => m.PostgresqlComponent), url: 'https://www.postgresql.org', category: 'database' },
+  { name: 'MongoDB',        load: () => import('./mongodb/mongodb.component').then((m) => m.MongodbComponent), url: 'https://www.mongodb.com', category: 'database' },
+  { name: 'MariaDB',        load: () => import('./mariadb/mariadb.component').then((m) => m.MariadbComponent), url: 'https://mariadb.org', category: 'database' },
+  { name: 'Supabase',       load: () => import('./supabase/supabase.component').then((m) => m.SupabaseComponent), url: 'https://supabase.com', category: 'database' },
+  { name: 'AMD',            load: () => import('./amd/amd.component').then((m) => m.AmdComponent), url: 'https://www.amd.com', category: 'company' },
+  { name: 'SnapDragon',     load: () => import('./snapdragon/snapdragon.component').then((m) => m.SnapdragonComponent), url: 'https://www.qualcomm.com/snapdragon/overview', category: 'company' },
+  { name: 'Ubuntu',         load: () => import('./ubuntu/ubuntu.component').then((m) => m.UbuntuComponent), url: 'https://ubuntu.com', category: 'os' },
+  { name: 'ArchLinux',      load: () => import('./archlinux/archlinux.component').then((m) => m.ArchlinuxComponent), url: 'https://archlinux.org', category: 'os' },
+  { name: 'Fedora',         load: () => import('./fedora/fedora.component').then((m) => m.FedoraComponent), url: 'https://fedoraproject.org/', category: 'os' },
+  { name: 'Backbone',       load: () => import('./backbone/backbone.component').then((m) => m.BackboneComponent), url: 'https://backbonejs.org', category: 'frontend' },
+  { name: 'Mint',           load: () => import('./mint/mint.component').then((m) => m.MintComponent), url: 'https://linuxmint.com', category: 'os' },
+  { name: 'Deepin',         load: () => import('./deepin/deepin.component').then((m) => m.DeepinComponent), url: 'https://www.deepin.org', category: 'os' },
+  { name: 'Debian',         load: () => import('./debian/debian.component').then((m) => m.DebianComponent), url: 'https://www.debian.org', category: 'os' },
+  { name: 'openSUSE',       load: () => import('./opensuse/opensuse.component').then((m) => m.OpensuseComponent), url: 'https://www.opensuse.org', category: 'os' },
+  { name: 'CentOS',         load: () => import('./centos/centos.component').then((m) => m.CentosComponent), url: 'https://www.centos.org', category: 'os' },
+  { name: 'Slackware',      load: () => import('./slackware/slackware.component').then((m) => m.SlackwareComponent), url: 'http://www.slackware.com', category: 'os' },
+  { name: 'Oracle',         load: () => import('./oracle/oracle.component').then((m) => m.OracleComponent), url: 'https://www.oracle.com', category: 'company' },
+  { name: 'ElementaryOS',   load: () => import('./elementaryos/elementaryos.component').then((m) => m.ElementaryosComponent), url: 'https://elementary.io', category: 'os' },
+  { name: 'Copilot',        load: () => import('./copilot/copilot.component').then((m) => m.CopilotComponent), url: 'https://copilot.microsoft.com', category: 'ai' },
+  { name: 'Raspberry',      load: () => import('./raspberry/raspberry.component').then((m) => m.RaspberryComponent), url: 'https://www.raspberrypi.com', category: 'company' },
+  { name: 'KaliLinux',      load: () => import('./kalilinux/kalilinux.component').then((m) => m.KalilinuxComponent), url: 'https://www.kali.org', category: 'os' },
+  { name: 'Spotify',        load: () => import('./spotify/spotify.component').then((m) => m.SpotifyComponent), url: 'https://open.spotify.com', category: 'social' },
+  { name: 'SoundCloud',     load: () => import('./soundcloud/soundcloud.component').then((m) => m.SoundcloudComponent), url: 'https://soundcloud.com', category: 'social' },
+  { name: 'Deezer',         load: () => import('./deezer/deezer.component').then((m) => m.DeezerComponent), url: 'https://www.deezer.com', category: 'social' },
+  { name: 'Pinterest',      load: () => import('./pinterest/pinterest.component').then((m) => m.PinterestComponent), url: 'https://www.pinterest.com', category: 'social' },
+  { name: 'Instagram',      load: () => import('./instagram/instagram.component').then((m) => m.InstagramComponent), url: 'https://www.instagram.com', category: 'social' },
+  { name: 'VK',             load: () => import('./vk/vk.component').then((m) => m.VkComponent), url: 'https://www.vk.com', category: 'social' },
+  { name: 'Yandex',         load: () => import('./yandex/yandex.component').then((m) => m.YandexComponent), url: 'https://www.yandex.ru', category: 'company' },
+  { name: 'Firefox',        load: () => import('./firefox/firefox.component').then((m) => m.FirefoxComponent), url: 'https://www.mozilla.org/pt-BR/firefox/new', category: 'browser' },
+  { name: 'Manjaro',        load: () => import('./manjaro/manjaro.component').then((m) => m.ManjaroComponent), url: 'https://manjaro.org', category: 'os' },
+  { name: 'Netflix',        load: () => import('./netflix/netflix.component').then((m) => m.NetflixComponent), url: 'https://www.netflix.com', category: 'social' },
+  { name: 'PrimeVideo',     load: () => import('./primevideo/primevideo.component').then((m) => m.PrimevideoComponent), url: 'https://primevideo.com', category: 'social' },
+  { name: 'HBOMax',         load: () => import('./max/max.component').then((m) => m.MaxComponent), url: 'https://www.max.com', category: 'social' },
+  { name: 'Apache',         load: () => import('./apache/apache.component').then((m) => m.ApacheComponent), url: 'https://www.apache.org', category: 'backend' },
+  { name: 'Eclipse',        load: () => import('./eclipse/eclipse.component').then((m) => m.EclipseComponent), url: 'https://eclipseide.org', category: 'tool' },
+  { name: 'Tomcat',         load: () => import('./tomcat/tomcat.component').then((m) => m.TomcatComponent), url: 'https://tomcat.apache.org', category: 'backend' },
+  { name: 'JetBrains',      load: () => import('./jetbrains/jetbrains.component').then((m) => m.JetbrainsComponent), url: 'https://www.jetbrains.com', category: 'tool' },
+  { name: 'IntelliJ',       load: () => import('./intellij/intellij.component').then((m) => m.IntellijComponent), url: 'https://www.jetbrains.com/idea', category: 'tool' },
+  { name: 'Kotlin',         load: () => import('./kotlin/kotlin.component').then((m) => m.KotlinComponent), url: 'https://kotlinlang.org', category: 'language' },
+  { name: 'AndroidStudio',  load: () => import('./androidstudio/androidstudio.component').then((m) => m.AndroidstudioComponent), url: 'https://developer.android.com/studio', category: 'tool' },
+  { name: 'SpaceX',         load: () => import('./spacex/spacex.component').then((m) => m.SpacexComponent), url: 'https://www.spacex.com', category: 'company' },
+  { name: 'uTorrent',       load: () => import('./torrent/torrent.component').then((m) => m.TorrentComponent), url: 'https://www.utorrent.com', category: 'social' },
+  { name: 'Tor',            load: () => import('./tor/tor.component').then((m) => m.TorComponent), url: 'https://www.torproject.org', category: 'browser' },
+  { name: 'Lua',            load: () => import('./lua/lua.component').then((m) => m.LuaComponent), url: 'https://www.lua.org', category: 'language' },
+  { name: 'Fortran',        load: () => import('./fortran/fortran.component').then((m) => m.FortranComponent), url: 'https://fortran-lang.org', category: 'language' },
+  { name: 'Cobol',          load: () => import('./cobol/cobol.component').then((m) => m.CobolComponent), url: 'https://en.wikipedia.org/wiki/COBOL', category: 'language' },
+  { name: 'Azure',          load: () => import('./azure/azure.component').then((m) => m.AzureComponent), url: 'https://azure.microsoft.com', category: 'cloud' },
+  { name: 'Grafana',        load: () => import('./grafana/grafana.component').then((m) => m.GrafanaComponent), url: 'https://grafana.com', category: 'devops' },
+  { name: 'Ansible',        load: () => import('./ansible/ansible.component').then((m) => m.AnsibleComponent), url: 'https://www.ansible.com', category: 'devops' },
+  { name: 'Nginx',          load: () => import('./nginx/nginx.component').then((m) => m.NginxComponent), url: 'https://nginx.org', category: 'backend' },
+  { name: 'Graylog',        load: () => import('./graylog/graylog.component').then((m) => m.GraylogComponent), url: 'https://graylog.org', category: 'devops' },
+  { name: 'AppStore',       load: () => import('./appstore/appstore.component').then((m) => m.AppStoreComponent), url: 'https://www.apple.com/br/app-store', category: 'mobile' },
+  { name: 'CircleCI',       load: () => import('./circleci/circleci.component').then((m) => m.CircleCiComponent), url: 'https://circleci.com', category: 'devops' },
+  { name: 'D3',             load: () => import('./d3/d3.component').then((m) => m.D3Component), url: 'https://d3js.org', category: 'frontend' },
+  { name: 'Elo',            load: () => import('./elo/elo.component').then((m) => m.EloComponent), url: 'https://www.elo.com.br', category: 'brazil' },
+  { name: 'Claude',       load: () => import('./claude/claude.component').then((m) => m.ClaudeComponent), url: 'https://claude.ai', category: 'ai' },
+  { name: 'Anthropic',    load: () => import('./anthropic/anthropic.component').then((m) => m.AnthropicComponent), url: 'https://www.anthropic.com', category: 'ai' },
+  { name: 'OpenAI',       load: () => import('./openai/openai.component').then((m) => m.OpenAIComponent), url: 'https://openai.com', category: 'ai' },
+  { name: 'Meta',         load: () => import('./meta/meta.component').then((m) => m.MetaComponent), url: 'https://www.meta.com', category: 'company' },
+  { name: 'Mistral',      load: () => import('./mistral/mistral.component').then((m) => m.MistralComponent), url: 'https://mistral.ai', category: 'ai' },
+  { name: 'DeepSeek',     load: () => import('./deepseek/deepseek.component').then((m) => m.DeepSeekComponent), url: 'https://www.deepseek.com', category: 'ai' },
+  { name: 'Perplexity',   load: () => import('./perplexity/perplexity.component').then((m) => m.PerplexityComponent), url: 'https://www.perplexity.ai', category: 'ai' },
+  { name: 'HuggingFace',  load: () => import('./huggingface/huggingface.component').then((m) => m.HuggingFaceComponent), url: 'https://huggingface.co', category: 'ai' },
+  { name: 'Ollama',       load: () => import('./ollama/ollama.component').then((m) => m.OllamaComponent), url: 'https://ollama.com', category: 'ai' },
+  { name: 'Cursor',       load: () => import('./cursor/cursor.component').then((m) => m.CursorComponent), url: 'https://cursor.com', category: 'ai' },
+  { name: 'GitHubCopilot', load: () => import('./githubcopilot/githubcopilot.component').then((m) => m.GitHubCopilotComponent), url: 'https://github.com/features/copilot', category: 'ai' },
+  { name: 'Bun',          load: () => import('./bun/bun.component').then((m) => m.BunComponent), url: 'https://bun.sh', category: 'backend' },
+  { name: 'Deno',         load: () => import('./deno/deno.component').then((m) => m.DenoComponent), url: 'https://deno.com', category: 'backend' },
+  { name: 'PNPM',         load: () => import('./pnpm/pnpm.component').then((m) => m.PNPMComponent), url: 'https://pnpm.io', category: 'tool' },
+  { name: 'Yarn',         load: () => import('./yarn/yarn.component').then((m) => m.YarnComponent), url: 'https://yarnpkg.com', category: 'tool' },
+  { name: 'Biome',        load: () => import('./biome/biome.component').then((m) => m.BiomeComponent), url: 'https://biomejs.dev', category: 'tool' },
+  { name: 'ESLint',       load: () => import('./eslint/eslint.component').then((m) => m.ESLintComponent), url: 'https://eslint.org', category: 'tool' },
+  { name: 'Prettier',     load: () => import('./prettier/prettier.component').then((m) => m.PrettierComponent), url: 'https://prettier.io', category: 'tool' },
+  { name: 'Playwright',   load: () => import('./playwright/playwright.component').then((m) => m.PlaywrightComponent), url: 'https://playwright.dev', category: 'tool' },
+  { name: 'Storybook',    load: () => import('./storybook/storybook.component').then((m) => m.StorybookComponent), url: 'https://storybook.js.org', category: 'tool' },
+  { name: 'Prisma',       load: () => import('./prisma/prisma.component').then((m) => m.PrismaComponent), url: 'https://www.prisma.io', category: 'backend' },
+  { name: 'GraphQL',      load: () => import('./graphql/graphql.component').then((m) => m.GraphQLComponent), url: 'https://graphql.org', category: 'backend' },
+  { name: 'Redux',        load: () => import('./redux/redux.component').then((m) => m.ReduxComponent), url: 'https://redux.js.org', category: 'frontend' },
+  { name: 'Pinia',        load: () => import('./pinia/pinia.component').then((m) => m.PiniaComponent), url: 'https://pinia.vuejs.org', category: 'frontend' },
+  { name: 'Electron',     load: () => import('./electron/electron.component').then((m) => m.ElectronComponent), url: 'https://www.electronjs.org', category: 'mobile' },
+  { name: 'Tauri',        load: () => import('./tauri/tauri.component').then((m) => m.TauriComponent), url: 'https://tauri.app', category: 'mobile' },
+  { name: 'Solid',        load: () => import('./solid/solid.component').then((m) => m.SolidComponent), url: 'https://www.solidjs.com', category: 'frontend' },
+  { name: 'Nx',           load: () => import('./nx/nx.component').then((m) => m.NxComponent), url: 'https://nx.dev', category: 'tool' },
+  { name: 'HTMX',         load: () => import('./htmx/htmx.component').then((m) => m.HTMXComponent), url: 'https://htmx.org', category: 'frontend' },
+  { name: 'ThreeJS',      load: () => import('./threejs/threejs.component').then((m) => m.ThreeJSComponent), url: 'https://threejs.org', category: 'frontend' },
+  { name: 'Laravel',      load: () => import('./laravel/laravel.component').then((m) => m.LaravelComponent), url: 'https://laravel.com', category: 'backend' },
+  { name: 'Django',       load: () => import('./django/django.component').then((m) => m.DjangoComponent), url: 'https://www.djangoproject.com', category: 'backend' },
+  { name: 'FastAPI',      load: () => import('./fastapi/fastapi.component').then((m) => m.FastAPIComponent), url: 'https://fastapi.tiangolo.com', category: 'backend' },
+  { name: 'NestJS',       load: () => import('./nestjs/nestjs.component').then((m) => m.NestJSComponent), url: 'https://nestjs.com', category: 'backend' },
+  { name: 'Express',      load: () => import('./express/express.component').then((m) => m.ExpressComponent), url: 'https://expressjs.com', category: 'backend' },
+  { name: 'Zig',          load: () => import('./zig/zig.component').then((m) => m.ZigComponent), url: 'https://ziglang.org', category: 'language' },
+  { name: 'Elixir',       load: () => import('./elixir/elixir.component').then((m) => m.ElixirComponent), url: 'https://elixir-lang.org', category: 'language' },
+  { name: 'Flutter',      load: () => import('./flutter/flutter.component').then((m) => m.FlutterComponent), url: 'https://flutter.dev', category: 'mobile' },
+  { name: 'Dart',         load: () => import('./dart/dart.component').then((m) => m.DartComponent), url: 'https://dart.dev', category: 'language' },
+  { name: 'Ionic',        load: () => import('./ionic/ionic.component').then((m) => m.IonicComponent), url: 'https://ionicframework.com', category: 'mobile' },
+  { name: 'Capacitor',    load: () => import('./capacitor/capacitor.component').then((m) => m.CapacitorComponent), url: 'https://capacitorjs.com', category: 'mobile' },
+  { name: 'Cloudflare',   load: () => import('./cloudflare/cloudflare.component').then((m) => m.CloudflareComponent), url: 'https://www.cloudflare.com', category: 'cloud' },
+  { name: 'Netlify',      load: () => import('./netlify/netlify.component').then((m) => m.NetlifyComponent), url: 'https://www.netlify.com', category: 'cloud' },
+  { name: 'GoogleCloud',  load: () => import('./googlecloud/googlecloud.component').then((m) => m.GoogleCloudComponent), url: 'https://cloud.google.com', category: 'cloud' },
+  { name: 'Terraform',    load: () => import('./terraform/terraform.component').then((m) => m.TerraformComponent), url: 'https://www.terraform.io', category: 'devops' },
+  { name: 'Jenkins',      load: () => import('./jenkins/jenkins.component').then((m) => m.JenkinsComponent), url: 'https://www.jenkins.io', category: 'devops' },
+  { name: 'GitHubActions', load: () => import('./githubactions/githubactions.component').then((m) => m.GitHubActionsComponent), url: 'https://github.com/features/actions', category: 'devops' },
+  { name: 'Sentry',       load: () => import('./sentry/sentry.component').then((m) => m.SentryComponent), url: 'https://sentry.io', category: 'devops' },
+  { name: 'Postman',      load: () => import('./postman/postman.component').then((m) => m.PostmanComponent), url: 'https://www.postman.com', category: 'tool' },
+  { name: 'Stripe',       load: () => import('./stripe/stripe.component').then((m) => m.StripeComponent), url: 'https://stripe.com', category: 'finance' },
+  { name: 'Neovim',       load: () => import('./neovim/neovim.component').then((m) => m.NeovimComponent), url: 'https://neovim.io', category: 'tool' },
+  { name: 'Bootstrap',    load: () => import('./bootstrap/bootstrap.component').then((m) => m.BootstrapComponent), url: 'https://getbootstrap.com', category: 'frontend' },
+  { name: 'Figma',        load: () => import('./figma/figma.component').then((m) => m.FigmaComponent), url: 'https://www.figma.com', category: 'productivity' },
+  { name: 'Notion',       load: () => import('./notion/notion.component').then((m) => m.NotionComponent), url: 'https://www.notion.com', category: 'productivity' },
+  { name: 'Slack',        load: () => import('./slack/slack.component').then((m) => m.SlackComponent), url: 'https://slack.com', category: 'productivity' },
+  { name: 'Jira',         load: () => import('./jira/jira.component').then((m) => m.JiraComponent), url: 'https://www.atlassian.com/software/jira', category: 'productivity' },
+  { name: 'Trello',       load: () => import('./trello/trello.component').then((m) => m.TrelloComponent), url: 'https://trello.com', category: 'productivity' },
+  { name: 'Teams',        load: () => import('./teams/teams.component').then((m) => m.TeamsComponent), url: 'https://www.microsoft.com/microsoft-teams', category: 'productivity' },
+  { name: 'Windows',      load: () => import('./windows/windows.component').then((m) => m.WindowsComponent), url: 'https://www.microsoft.com/windows', category: 'os' },
+  { name: 'Bluesky',      load: () => import('./bluesky/bluesky.component').then((m) => m.BlueskyComponent), url: 'https://bsky.app', category: 'social' },
+  { name: 'Threads',      load: () => import('./threads/threads.component').then((m) => m.ThreadsComponent), url: 'https://www.threads.com', category: 'social' },
+  { name: 'Reddit',       load: () => import('./reddit/reddit.component').then((m) => m.RedditComponent), url: 'https://www.reddit.com', category: 'social' },
+  { name: 'Twitch',       load: () => import('./twitch/twitch.component').then((m) => m.TwitchComponent), url: 'https://www.twitch.tv', category: 'social' },
+  { name: 'Mastodon',     load: () => import('./mastodon/mastodon.component').then((m) => m.MastodonComponent), url: 'https://joinmastodon.org', category: 'social' },
+  { name: 'Unity',        load: () => import('./unity/unity.component').then((m) => m.UnityComponent), url: 'https://unity.com', category: 'games' },
+  { name: 'Unreal',       load: () => import('./unreal/unreal.component').then((m) => m.UnrealComponent), url: 'https://www.unrealengine.com', category: 'games' },
+  { name: 'Godot',        load: () => import('./godot/godot.component').then((m) => m.GodotComponent), url: 'https://godotengine.org', category: 'games' },
+  { name: 'Blender',      load: () => import('./blender/blender.component').then((m) => m.BlenderComponent), url: 'https://www.blender.org', category: 'games' },
+  { name: 'Arduino',      load: () => import('./arduino/arduino.component').then((m) => m.ArduinoComponent), url: 'https://www.arduino.cc', category: 'company' },
+  { name: 'Nubank',       load: () => import('./nubank/nubank.component').then((m) => m.NubankComponent), url: 'https://nubank.com.br', category: 'brazil' },
+  { name: 'PicPay',       load: () => import('./picpay/picpay.component').then((m) => m.PicPayComponent), url: 'https://picpay.com', category: 'brazil' },
+  { name: 'Pix',          load: () => import('./pix/pix.component').then((m) => m.PixComponent), url: 'https://www.bcb.gov.br/estabilidadefinanceira/pix', category: 'brazil' },
+  { name: 'MercadoPago',  load: () => import('./mercadopago/mercadopago.component').then((m) => m.MercadoPagoComponent), url: 'https://www.mercadopago.com.br', category: 'brazil' },
+  { name: 'PagSeguro',    load: () => import('./pagseguro/pagseguro.component').then((m) => m.PagSeguroComponent), url: 'https://pagseguro.uol.com.br', category: 'brazil' },
+  { name: 'iFood',        load: () => import('./ifood/ifood.component').then((m) => m.IFoodComponent), url: 'https://www.ifood.com.br', category: 'brazil' },
+  { name: 'TOTVS',        load: () => import('./totvs/totvs.component').then((m) => m.TOTVSComponent), url: 'https://www.totvs.com', category: 'brazil' },
+  { name: 'VTEX',         load: () => import('./vtex/vtex.component').then((m) => m.VTEXComponent), url: 'https://vtex.com', category: 'brazil' },
+  { name: 'Vivo',         load: () => import('./vivo/vivo.component').then((m) => m.VivoComponent), url: 'https://www.vivo.com.br', category: 'brazil' },
+  { name: 'EBANX',        load: () => import('./ebanx/ebanx.component').then((m) => m.EBANXComponent), url: 'https://www.ebanx.com', category: 'brazil' },
+  { name: 'Samsung',      load: () => import('./samsung/samsung.component').then((m) => m.SamsungComponent), url: 'https://www.samsung.com', category: 'company' },
+  { name: 'Sony',         load: () => import('./sony/sony.component').then((m) => m.SonyComponent), url: 'https://www.sony.com', category: 'company' },
+  { name: 'LG',           load: () => import('./lg/lg.component').then((m) => m.LGComponent), url: 'https://www.lg.com', category: 'company' },
+  { name: 'Dell',         load: () => import('./dell/dell.component').then((m) => m.DellComponent), url: 'https://www.dell.com', category: 'company' },
+  { name: 'Lenovo',       load: () => import('./lenovo/lenovo.component').then((m) => m.LenovoComponent), url: 'https://www.lenovo.com', category: 'company' },
+  { name: 'Asus',         load: () => import('./asus/asus.component').then((m) => m.AsusComponent), url: 'https://www.asus.com', category: 'company' },
+  { name: 'Acer',         load: () => import('./acer/acer.component').then((m) => m.AcerComponent), url: 'https://www.acer.com', category: 'company' },
+  { name: 'Intel',        load: () => import('./intel/intel.component').then((m) => m.IntelComponent), url: 'https://www.intel.com', category: 'company' },
+  { name: 'Qualcomm',     load: () => import('./qualcomm/qualcomm.component').then((m) => m.QualcommComponent), url: 'https://www.qualcomm.com', category: 'company' },
+  { name: 'Tesla',        load: () => import('./tesla/tesla.component').then((m) => m.TeslaComponent), url: 'https://www.tesla.com', category: 'company' },
+  { name: 'NASA',         load: () => import('./nasa/nasa.component').then((m) => m.NASAComponent), url: 'https://www.nasa.gov', category: 'company' },
+  { name: 'Uber',         load: () => import('./uber/uber.component').then((m) => m.UberComponent), url: 'https://www.uber.com', category: 'company' },
+  { name: 'Airbnb',       load: () => import('./airbnb/airbnb.component').then((m) => m.AirbnbComponent), url: 'https://www.airbnb.com', category: 'company' },
+  { name: 'Booking',      load: () => import('./booking/booking.component').then((m) => m.BookingComponent), url: 'https://www.booking.com', category: 'company' },
+  { name: 'Visa',         load: () => import('./visa/visa.component').then((m) => m.VisaComponent), url: 'https://www.visa.com', category: 'finance' },
+  { name: 'Mastercard',   load: () => import('./mastercard/mastercard.component').then((m) => m.MastercardComponent), url: 'https://www.mastercard.com', category: 'finance' },
+  { name: 'PayPal',       load: () => import('./paypal/paypal.component').then((m) => m.PayPalComponent), url: 'https://www.paypal.com', category: 'finance' },
+  { name: 'Amex',         load: () => import('./amex/amex.component').then((m) => m.AmexComponent), url: 'https://www.americanexpress.com', category: 'finance' },
+  { name: 'Wise',         load: () => import('./wise/wise.component').then((m) => m.WiseComponent), url: 'https://wise.com', category: 'finance' },
+  { name: 'Revolut',      load: () => import('./revolut/revolut.component').then((m) => m.RevolutComponent), url: 'https://www.revolut.com', category: 'finance' },
+  { name: 'Klarna',       load: () => import('./klarna/klarna.component').then((m) => m.KlarnaComponent), url: 'https://www.klarna.com', category: 'finance' },
+  { name: 'Adyen',        load: () => import('./adyen/adyen.component').then((m) => m.AdyenComponent), url: 'https://www.adyen.com', category: 'finance' },
+  { name: 'Coinbase',     load: () => import('./coinbase/coinbase.component').then((m) => m.CoinbaseComponent), url: 'https://www.coinbase.com', category: 'finance' },
+  { name: 'Binance',      load: () => import('./binance/binance.component').then((m) => m.BinanceComponent), url: 'https://www.binance.com', category: 'finance' },
+  { name: 'Bitcoin',      load: () => import('./bitcoin/bitcoin.component').then((m) => m.BitcoinComponent), url: 'https://bitcoin.org', category: 'finance' },
+  { name: 'Ethereum',     load: () => import('./ethereum/ethereum.component').then((m) => m.EthereumComponent), url: 'https://ethereum.org', category: 'finance' },
+  { name: 'Salesforce',   load: () => import('./salesforce/salesforce.component').then((m) => m.SalesforceComponent), url: 'https://www.salesforce.com', category: 'company' },
+  { name: 'SAP',          load: () => import('./sap/sap.component').then((m) => m.SAPComponent), url: 'https://www.sap.com', category: 'company' },
+  { name: 'Adobe',        load: () => import('./adobe/adobe.component').then((m) => m.AdobeComponent), url: 'https://www.adobe.com', category: 'company' },
+  { name: 'Zoom',         load: () => import('./zoom/zoom.component').then((m) => m.ZoomComponent), url: 'https://zoom.us', category: 'productivity' },
+  { name: 'Wix',          load: () => import('./wix/wix.component').then((m) => m.WixComponent), url: 'https://www.wix.com', category: 'company' },
+  { name: 'HubSpot',      load: () => import('./hubspot/hubspot.component').then((m) => m.HubSpotComponent), url: 'https://www.hubspot.com', category: 'company' },
+  { name: 'Mailchimp',    load: () => import('./mailchimp/mailchimp.component').then((m) => m.MailchimpComponent), url: 'https://mailchimp.com', category: 'company' },
+  { name: 'Twilio',       load: () => import('./twilio/twilio.component').then((m) => m.TwilioComponent), url: 'https://www.twilio.com', category: 'company' },
+  { name: 'Snapchat',     load: () => import('./snapchat/snapchat.component').then((m) => m.SnapchatComponent), url: 'https://www.snapchat.com', category: 'social' },
+  { name: 'Shopee',       load: () => import('./shopee/shopee.component').then((m) => m.ShopeeComponent), url: 'https://shopee.com.br', category: 'company' },
+  { name: 'AliExpress',   load: () => import('./aliexpress/aliexpress.component').then((m) => m.AliExpressComponent), url: 'https://www.aliexpress.com', category: 'company' },
+  { name: 'Nike',         load: () => import('./nike/nike.component').then((m) => m.NikeComponent), url: 'https://www.nike.com', category: 'company' },
+  { name: 'Adidas',       load: () => import('./adidas/adidas.component').then((m) => m.AdidasComponent), url: 'https://www.adidas.com', category: 'company' },
+  { name: 'Puma',         load: () => import('./puma/puma.component').then((m) => m.PumaComponent), url: 'https://www.puma.com', category: 'company' },
+  { name: 'Zara',         load: () => import('./zara/zara.component').then((m) => m.ZaraComponent), url: 'https://www.zara.com', category: 'company' },
+  { name: 'CocaCola',     load: () => import('./cocacola/cocacola.component').then((m) => m.CocaColaComponent), url: 'https://www.coca-cola.com', category: 'company' },
+  { name: 'McDonalds',    load: () => import('./mcdonalds/mcdonalds.component').then((m) => m.McDonaldsComponent), url: 'https://www.mcdonalds.com', category: 'company' },
+  { name: 'BurgerKing',   load: () => import('./burgerking/burgerking.component').then((m) => m.BurgerKingComponent), url: 'https://www.burgerking.com.br', category: 'company' },
+  { name: 'Starbucks',    load: () => import('./starbucks/starbucks.component').then((m) => m.StarbucksComponent), url: 'https://www.starbucks.com', category: 'company' },
+  { name: 'LangChain',    load: () => import('./langchain/langchain.component').then((m) => m.LangChainComponent), url: 'https://www.langchain.com', category: 'ai' },
+  { name: 'Grok',         load: () => import('./grok/grok.component').then((m) => m.GrokComponent), url: 'https://grok.com', category: 'ai' },
+  { name: 'Qwen',         load: () => import('./qwen/qwen.component').then((m) => m.QwenComponent), url: 'https://qwenlm.github.io', category: 'ai' },
+  { name: 'V0',           load: () => import('./v0/v0.component').then((m) => m.V0Component), url: 'https://v0.dev', category: 'ai' },
+  { name: 'Lovable',      load: () => import('./lovable/lovable.component').then((m) => m.LovableComponent), url: 'https://lovable.dev', category: 'ai' },
+  { name: 'Bolt',         load: () => import('./bolt/bolt.component').then((m) => m.BoltComponent), url: 'https://bolt.new', category: 'ai' },
+  { name: 'Replit',       load: () => import('./replit/replit.component').then((m) => m.ReplitComponent), url: 'https://replit.com', category: 'tool' },
+  { name: 'Windsurf',     load: () => import('./windsurf/windsurf.component').then((m) => m.WindsurfComponent), url: 'https://windsurf.com', category: 'ai' },
+  { name: 'Zed',          load: () => import('./zed/zed.component').then((m) => m.ZedComponent), url: 'https://zed.dev', category: 'tool' },
+  { name: 'WebStorm',     load: () => import('./webstorm/webstorm.component').then((m) => m.WebStormComponent), url: 'https://www.jetbrains.com/webstorm', category: 'tool' },
+  { name: 'Vim',          load: () => import('./vim/vim.component').then((m) => m.VimComponent), url: 'https://www.vim.org', category: 'tool' },
+  { name: 'Obsidian',     load: () => import('./obsidian/obsidian.component').then((m) => m.ObsidianComponent), url: 'https://obsidian.md', category: 'productivity' },
+  { name: 'Jupyter',      load: () => import('./jupyter/jupyter.component').then((m) => m.JupyterComponent), url: 'https://jupyter.org', category: 'ai' },
+  { name: 'NumPy',        load: () => import('./numpy/numpy.component').then((m) => m.NumPyComponent), url: 'https://numpy.org', category: 'ai' },
+  { name: 'PyTorch',      load: () => import('./pytorch/pytorch.component').then((m) => m.PyTorchComponent), url: 'https://pytorch.org', category: 'ai' },
+  { name: 'Kafka',        load: () => import('./kafka/kafka.component').then((m) => m.KafkaComponent), url: 'https://kafka.apache.org', category: 'backend' },
+  { name: 'RabbitMQ',     load: () => import('./rabbitmq/rabbitmq.component').then((m) => m.RabbitMQComponent), url: 'https://www.rabbitmq.com', category: 'backend' },
+  { name: 'Elasticsearch', load: () => import('./elasticsearch/elasticsearch.component').then((m) => m.ElasticsearchComponent), url: 'https://www.elastic.co', category: 'database' },
+  { name: 'Prometheus',   load: () => import('./prometheus/prometheus.component').then((m) => m.PrometheusComponent), url: 'https://prometheus.io', category: 'devops' },
+  { name: 'Datadog',      load: () => import('./datadog/datadog.component').then((m) => m.DatadogComponent), url: 'https://www.datadoghq.com', category: 'devops' },
+  { name: 'Helm',         load: () => import('./helm/helm.component').then((m) => m.HelmComponent), url: 'https://helm.sh', category: 'devops' },
+  { name: 'Argo',         load: () => import('./argo/argo.component').then((m) => m.ArgoComponent), url: 'https://argoproj.github.io', category: 'devops' },
+  { name: 'Heroku',       load: () => import('./heroku/heroku.component').then((m) => m.HerokuComponent), url: 'https://www.heroku.com', category: 'cloud' },
+  { name: 'Railway',      load: () => import('./railway/railway.component').then((m) => m.RailwayComponent), url: 'https://railway.com', category: 'cloud' },
+  { name: 'Homebrew',     load: () => import('./homebrew/homebrew.component').then((m) => m.HomebrewComponent), url: 'https://brew.sh', category: 'tool' },
+  { name: 'NixOS',        load: () => import('./nixos/nixos.component').then((m) => m.NixOSComponent), url: 'https://nixos.org', category: 'os' },
+  { name: 'FreeBSD',      load: () => import('./freebsd/freebsd.component').then((m) => m.FreeBSDComponent), url: 'https://www.freebsd.org', category: 'os' },
+  { name: 'C',            load: () => import('./c/c.component').then((m) => m.CComponent), url: 'https://www.iso.org/standard/74528.html', category: 'language' },
+  { name: 'Scala',        load: () => import('./scala/scala.component').then((m) => m.ScalaComponent), url: 'https://www.scala-lang.org', category: 'language' },
+  { name: 'Haskell',      load: () => import('./haskell/haskell.component').then((m) => m.HaskellComponent), url: 'https://www.haskell.org', category: 'language' },
+  { name: 'Clojure',      load: () => import('./clojure/clojure.component').then((m) => m.ClojureComponent), url: 'https://clojure.org', category: 'language' },
+  { name: 'Julia',        load: () => import('./julia/julia.component').then((m) => m.JuliaComponent), url: 'https://julialang.org', category: 'language' },
+  { name: 'R',            load: () => import('./r/r.component').then((m) => m.RComponent), url: 'https://www.r-project.org', category: 'language' },
+  { name: 'Perl',         load: () => import('./perl/perl.component').then((m) => m.PerlComponent), url: 'https://www.perl.org', category: 'language' },
+  { name: 'Rails',        load: () => import('./rails/rails.component').then((m) => m.RailsComponent), url: 'https://rubyonrails.org', category: 'backend' },
+  { name: 'DotNet',       load: () => import('./dotnet/dotnet.component').then((m) => m.DotNetComponent), url: 'https://dotnet.microsoft.com', category: 'backend' },
+  { name: 'WebAssembly',  load: () => import('./webassembly/webassembly.component').then((m) => m.WebAssemblyComponent), url: 'https://webassembly.org', category: 'language' },
+  { name: 'Vulkan',       load: () => import('./vulkan/vulkan.component').then((m) => m.VulkanComponent), url: 'https://www.vulkan.org', category: 'tool' },
+  { name: 'Remix',        load: () => import('./remix/remix.component').then((m) => m.RemixComponent), url: 'https://remix.run', category: 'frontend' },
+  { name: 'Gatsby',       load: () => import('./gatsby/gatsby.component').then((m) => m.GatsbyComponent), url: 'https://www.gatsbyjs.com', category: 'frontend' },
+  { name: 'Preact',       load: () => import('./preact/preact.component').then((m) => m.PreactComponent), url: 'https://preactjs.com', category: 'frontend' },
+  { name: 'jQuery',       load: () => import('./jquery/jquery.component').then((m) => m.JQueryComponent), url: 'https://jquery.com', category: 'frontend' },
+  { name: 'Lit',          load: () => import('./lit/lit.component').then((m) => m.LitComponent), url: 'https://lit.dev', category: 'frontend' },
+  { name: 'AlpineJS',     load: () => import('./alpinejs/alpinejs.component').then((m) => m.AlpineJSComponent), url: 'https://alpinejs.dev', category: 'frontend' },
+  { name: 'TanStack',     load: () => import('./tanstack/tanstack.component').then((m) => m.TanStackComponent), url: 'https://tanstack.com', category: 'frontend' },
+  { name: 'Shadcn',       load: () => import('./shadcnui/shadcnui.component').then((m) => m.ShadcnComponent), url: 'https://ui.shadcn.com', category: 'frontend' },
+  { name: 'MUI',          load: () => import('./mui/mui.component').then((m) => m.MUIComponent), url: 'https://mui.com', category: 'frontend' },
+  { name: 'Esbuild',      load: () => import('./esbuild/esbuild.component').then((m) => m.EsbuildComponent), url: 'https://esbuild.github.io', category: 'tool' },
+  { name: 'Babel',        load: () => import('./babel/babel.component').then((m) => m.BabelComponent), url: 'https://babeljs.io', category: 'tool' },
+  { name: 'Hono',         load: () => import('./hono/hono.component').then((m) => m.HonoComponent), url: 'https://hono.dev', category: 'backend' },
+  { name: 'Fastify',      load: () => import('./fastify/fastify.component').then((m) => m.FastifyComponent), url: 'https://fastify.dev', category: 'backend' },
+  { name: 'tRPC',         load: () => import('./trpc/trpc.component').then((m) => m.TRPCComponent), url: 'https://trpc.io', category: 'backend' },
+  { name: 'Drizzle',      load: () => import('./drizzle/drizzle.component').then((m) => m.DrizzleComponent), url: 'https://orm.drizzle.team', category: 'backend' },
+  { name: 'SQLite',       load: () => import('./sqlite/sqlite.component').then((m) => m.SQLiteComponent), url: 'https://www.sqlite.org', category: 'database' },
+  { name: 'Neo4j',        load: () => import('./neo4j/neo4j.component').then((m) => m.Neo4jComponent), url: 'https://neo4j.com', category: 'database' },
+  { name: 'Cassandra',    load: () => import('./cassandra/cassandra.component').then((m) => m.CassandraComponent), url: 'https://cassandra.apache.org', category: 'database' },
+  { name: 'Strapi',       load: () => import('./strapi/strapi.component').then((m) => m.StrapiComponent), url: 'https://strapi.io', category: 'backend' },
+  { name: 'Sanity',       load: () => import('./sanity/sanity.component').then((m) => m.SanityComponent), url: 'https://www.sanity.io', category: 'backend' },
+  { name: 'Auth0',        load: () => import('./auth0/auth0.component').then((m) => m.Auth0Component), url: 'https://auth0.com', category: 'backend' },
+  { name: 'Clerk',        load: () => import('./clerk/clerk.component').then((m) => m.ClerkComponent), url: 'https://clerk.com', category: 'backend' },
+  { name: 'N8n',          load: () => import('./n8n/n8n.component').then((m) => m.N8nComponent), url: 'https://n8n.io', category: 'productivity' },
+  { name: 'Zapier',       load: () => import('./zapier/zapier.component').then((m) => m.ZapierComponent), url: 'https://zapier.com', category: 'productivity' },
+  { name: 'Swagger',      load: () => import('./swagger/swagger.component').then((m) => m.SwaggerComponent), url: 'https://swagger.io', category: 'tool' },
+  { name: 'Insomnia',     load: () => import('./insomnia/insomnia.component').then((m) => m.InsomniaComponent), url: 'https://insomnia.rest', category: 'tool' },
+  { name: 'Markdown',     load: () => import('./markdown/markdown.component').then((m) => m.MarkdownComponent), url: 'https://commonmark.org', category: 'language' },
 ];

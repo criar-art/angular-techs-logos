@@ -1,7 +1,7 @@
 import { Component, ChangeDetectionStrategy } from '@angular/core';
 
 @Component({
-    selector: 'i.tech-icon.logo-steam, logo-steam',
+    selector: 'i.tech-icon.logo-steam',
     templateUrl: './steam.component.svg',
     changeDetection: ChangeDetectionStrategy.Eager
 })

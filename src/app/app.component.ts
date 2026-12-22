@@ -84,22 +84,15 @@ export class AppComponent {
 <angular-techs-logos category="brazil" raw />`,
         },
         {
-          name: 'Individual logos',
-          language: 'tsx',
-          content: `// Standalone logos: only the imported ones end up in your bundle
-import { ClaudeLogo, AngularLogo } from 'angular-techs-logos';
-
-// imports: [ClaudeLogo, AngularLogo]
-<logo-claude />
-<logo-angular style="font-size: 48px" />`,
-        },
-        {
           name: 'Helpers',
           language: 'tsx',
           content: `import { filterTechs, getTech, techCategories } from 'angular-techs-logos';
 
 filterTechs({ category: 'brazil', search: 'pay' }); // PicPay
-getTech('claude')?.url; // https://claude.ai`,
+getTech('claude')?.url; // https://claude.ai
+
+// Each logo is a separate file, downloaded only when shown:
+// <angular-techs-logos name="claude" /> loads just the Claude logo`,
         },
       ],
     };
