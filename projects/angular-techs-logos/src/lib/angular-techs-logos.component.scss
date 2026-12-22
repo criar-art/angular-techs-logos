@@ -26,6 +26,13 @@ figure.tech-container {
     max-inline-size: 86%;
     overflow-wrap: anywhere;
     line-height: 1.2;
+    &:not(.tooltip) {
+      display: -webkit-box;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 2;
+      line-clamp: 2;
+      overflow: hidden;
+    }
   }
 
   &:hover {
@@ -35,7 +42,7 @@ figure.tech-container {
   }
   .tech-icon svg {
     width: auto;
-    max-width: calc(var(--vtl-size, 120px) * .7);
+    max-width: calc(var(--vtl-size, 120px) * .52);
     height: calc(var(--vtl-size, 120px) * .42);
   }
   .tech-icon-placeholder {
@@ -173,6 +180,7 @@ body.darkmode {
   --vtl-text: #fff;
   --vtl-background-svg: #fff;
   --vtl-background-svg-invert: #000;
+  --vtl-svg-dark: #fff;
   --vtl-background-gradient: linear-gradient(228deg, rgb(24, 24, 24) 0%, rgb(38, 38, 38) 60%);
 }
 

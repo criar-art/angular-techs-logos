@@ -138,10 +138,13 @@ techCategories; // [{ id: 'ai', label: 'AI & Data' }, ...]
 | --- | --- | --- |
 | `--vtl-background-svg` | `#000` / `#fff` | Monochrome parts of the logos |
 | `--vtl-background-svg-invert` | `#fff` / `#000` | Details drawn over them |
+| `--vtl-svg-dark` | unset / `#fff` | Dark brand parts (black text, navy marks) on dark backgrounds. Unset keeps the original brand color |
 | `--vtl-background` | translucent | Circle border and hover |
 | `--vtl-size` | `120px` | Circle size (set by the `size` prop) |
 
 Dark mode follows `prefers-color-scheme` or a `darkmode` class on `body`.
+
+With your own theme, set the variables in its dark mode, for example `[data-theme='dark'] { --vtl-background-svg: #fff; --vtl-background-svg-invert: #000; --vtl-svg-dark: #fff; }`. `--vtl-svg-dark` is only applied by the `darkmode` class (not by `prefers-color-scheme`), so a light site never gets white logos.
 
 ## Available logos (1556)
 
