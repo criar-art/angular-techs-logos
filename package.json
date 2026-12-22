@@ -1,6 +1,6 @@
 {
   "name": "angular-techs-logos-spa",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "author": "lucasferreiralimax (https://github.com/lucasferreiralimax)",
   "repository": "https://github.com/criar-art/angular-techs-logos",
   "bugs": {
@@ -51,11 +51,11 @@
     "@angular/forms": "^22.3.4",
     "@angular/platform-browser": "^22.3.4",
     "@angular/router": "^22.3.4",
-    "angular-techs-logos": "^1.0.5",
-    "darkmode-angular": "^1.0.2",
+    "angular-techs-logos": "^2.0.1",
+    "darkmode-angular": "^2.0.1",
     "highlight.js": "^11.10.0",
     "jsonminify": "^0.4.2",
-    "nucleus-angular": "^1.0.5",
+    "nucleus-angular": "^2.0.1",
     "rxjs": "~7.8.0",
     "tslib": "^2.8.0",
     "zone.js": "~0.15.0"
@@ -75,19 +75,5 @@
     "karma-jasmine-html-reporter": "~2.1.0",
     "terser": "^5.36.0",
     "typescript": "^6.0.3"
-  },
-  "overrides": {
-    "nucleus-angular": {
-      "@angular/common": "$@angular/common",
-      "@angular/core": "$@angular/core"
-    },
-    "darkmode-angular": {
-      "@angular/common": "$@angular/common",
-      "@angular/core": "$@angular/core"
-    },
-    "angular-techs-logos": {
-      "@angular/common": "$@angular/common",
-      "@angular/core": "$@angular/core"
-    }
   }
 }
