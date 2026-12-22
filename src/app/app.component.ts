@@ -42,50 +42,50 @@ export class AppComponent {
         },
         {
           name: 'Usage',
-          language: 'tsx',
+          language: 'typescript',
           content: ExampleComponent,
         },
         {
           name: 'Single logo',
-          language: 'tsx',
+          language: 'html',
           content: `<angular-techs-logos name="angular" />
 <angular-techs-logos name="angular" label="Angular 22" />`,
         },
         {
           name: 'list',
-          language: 'tsx',
+          language: 'html',
           content: `<angular-techs-logos [list]="['vue', 'react', 'angular', 'svelte']" />`,
         },
         {
           name: 'hiddenLogos',
-          language: 'tsx',
+          language: 'html',
           content: `<angular-techs-logos [hiddenLogos]="['android', 'apple', 'windows']" />`,
         },
         {
           name: 'category and search',
-          language: 'tsx',
+          language: 'html',
           content: `<angular-techs-logos category="ai" />
 <angular-techs-logos [category]="['frontend', 'backend']" search="js" />`,
         },
         {
           name: 'link, mono and size',
-          language: 'tsx',
+          language: 'html',
           content: `<angular-techs-logos [list]="['angular', 'vite', 'vitest']" link mono size="80px" />`,
         },
         {
           name: 'hiddenLabel',
-          language: 'tsx',
+          language: 'html',
           content: `<angular-techs-logos name="angular" hiddenLabel />`,
         },
         {
           name: 'raw',
-          language: 'tsx',
+          language: 'html',
           content: `<angular-techs-logos name="angular" raw />
 <angular-techs-logos category="brazil" raw />`,
         },
         {
           name: 'Helpers',
-          language: 'tsx',
+          language: 'typescript',
           content: `import { filterTechs, getTech, techCategories } from 'angular-techs-logos';
 
 filterTechs({ category: 'brazil', search: 'pay' }); // PicPay
